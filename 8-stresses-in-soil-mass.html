@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stresses in Soil Mass – Soil Mechanics, Unit 8 · The Soil Lab</title>
+<meta name="description" content="Interactive Soil Mechanics presentation: Stresses in Soil Mass.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B140F'/%3E%3Cpath d='M8 30q12-6 24 0t24 0v8H8z' fill='%23F2CD8E'/%3E%3Cpath d='M8 38q12-5 24 0t24 0v9H8z' fill='%23D9793B'/%3E%3Cpath d='M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z' fill='%236B3E22'/%3E%3Cpath d='M32 29V15' stroke='%239DC45F' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z' fill='%239DC45F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css"></head>
+<body>
+<div id="prog"></div><main id="deck">
+<section class="slide d" data-t="Title"><div class="in hero">
+<p class="kicker">Soil Mechanics · Unit 8 · Stress distribution</p>
+<h1>Stresses in Soil Mass</h1>
+<p class="sub">Where does the weight of a building go once it enters the ground?</p>
+<p>Self-weight stresses, Boussinesq's theory and pressure bulbs under loaded areas.<br><span class="cap">Напряжения в массиве грунта · Grunt massividagi kuchlanishlar</span></p>
+<p><button class="btn" onclick="go(1)">Begin the unit →</button></p></div></section>
+
+<section class="slide l" data-t="Introduction"><div class="in"><span class="tag">Introduction</span><h2>Why we need stresses in soil</h2>
+<p class="lead">Stress in soil is caused by <b>(a) the self-weight of the soil</b> and <b>(b) structural loads</b> applied at or below the surface.</p>
+<p>Examples: wheel loads reaching culverts through embankments, footing pressures reaching the strata below, pressures from footings acting on nearby retaining walls. The stresses spread <b>downwards and sideways</b>.</p>
+<div class="g2"><div class="c"><h3>Purpose</h3><p>The vertical stress increase at depth is needed to predict the <b>settlement</b> of buildings, bridges and embankments (Units 9 and 10).</p></div>
+<div class="c wt"><h3>Why elastic theory works</h3><p>The theory of elasticity assumes constant ratios between stress and strain. Soil is only proportional at small stresses, but the stresses from structures are also small, so the results are reasonably valid.</p></div></div></div></section>
+
+<section class="slide d" data-t="Geostatic & effective stress"><div class="in"><span class="tag">Self-weight</span><h2>Geostatic stress and effective stress</h2>
+<div class="g2"><div class="c"><h3>Geostatic (overburden) stress</h3><span class="eq"><b>σ<sub>z</sub> = γ · z</b> &nbsp;(layered: σ<sub>z</sub> = Σ γ<sub>i</sub> h<sub>i</sub>)</span><p>The total vertical stress from the weight of the soil above.</p></div>
+<div class="c wt"><h3>Terzaghi's effective stress principle</h3><span class="eq"><b>σ′ = σ − u</b></span><p>u = pore water pressure = γw × depth below the water table. Only the <b>effective</b> stress, carried grain to grain, controls strength and compression.</p></div></div>
+<div class="c ms"><p><b>Profile:</b> 3 m of sand (γ = 18 kN/m³) above the water table, then 5 m of clay (γsat = 19 kN/m³). At 8 m depth:</p><button class="btn" data-show>Compute σ, u and σ′</button><div class="rev">σ = 3 × 18 + 5 × 19 = <b>149 kPa</b> · u = 5 × 9.81 = <b>49.1 kPa</b> · σ′ = <b>99.9 kPa</b>. Total stress from structures is added on top of this.</div></div></div></section>
+
+<section class="slide l" data-t="Boussinesq assumptions"><div class="in"><span class="tag">Point load</span><h2>Boussinesq's solution (1885): assumptions</h2>
+<p>A point load is hypothetical, but its solution is the building block for every real loading (strip, circular and rectangular areas are obtained by integration).</p>
+<ol><li>The soil is an <b>elastic, homogeneous, isotropic, semi-infinite</b> medium bounded by a horizontal surface.</li><li>It obeys <b>Hooke's law</b>.</li><li>The <b>self-weight</b> of the soil is ignored.</li><li>The soil is initially unstressed.</li><li>Volume change under the load is neglected.</li><li>The surface is free of shear stress and carries only the point load.</li><li>Stress is continuous in the medium.</li><li>Stresses are symmetrical about the vertical (z) axis.</li></ol></div></section>
+
+<section class="slide d" data-t="Boussinesq formula"><div class="in"><span class="tag">The formula</span><h2>Vertical stress under a point load</h2>
+<div class="g2" style="align-items:center"><svg class="fig" viewBox="0 0 300 230" role="img" aria-label="Point load Q, depth z and radial distance r">
+<path d="M10 40H290" stroke="#B9A48D" stroke-width="2"/><path d="M90 0V36" stroke="#D9793B" stroke-width="4"/><path d="M82 26l8 12 8-12z" fill="#D9793B"/><text x="100" y="18" fill="#D9793B" font-size="14">Q</text>
+<path d="M90 40V190" stroke="#B9A48D" stroke-dasharray="4 4"/><path d="M90 190H210" stroke="#B9A48D" stroke-dasharray="4 4"/><path d="M90 40L210 190" stroke="#5DB4DB" stroke-width="1.5"/>
+<circle cx="210" cy="190" r="6" fill="#F2CD8E"/><text x="220" y="194" fill="#F2CD8E" font-size="13">A</text><text x="72" y="120" fill="#F3E9DC" font-size="13">z</text><text x="146" y="208" fill="#F3E9DC" font-size="13">r</text><text x="160" y="108" fill="#5DB4DB" font-size="13">R</text><path d="M210 150v30" stroke="#F2CD8E" stroke-width="2"/><path d="M204 172l6 10 6-10z" fill="#F2CD8E"/><text x="216" y="160" fill="#F2CD8E" font-size="12">σz</text></svg>
+<div><span class="eq" style="font-size:1.05rem"><b>σ<sub>z</sub> = (3Q / 2πz²) · [1 / (1 + (r/z)²)]<sup>5/2</sup> = I<sub>B</sub> · Q / z²</b></span>
+<p>I<sub>B</sub> is the Boussinesq influence factor. Directly below the load (r = 0): <b>I<sub>B</sub> = 3/2π = 0.4775</b>.</p>
+<p>Shear stress: <span class="f">τ<sub>rz</sub> = (3Q / 2π) · r z² / R⁵</span>, with R = √(r² + z²).</p>
+<p class="q">Below the load, stress falls with the square of depth: double the depth, a quarter of the stress.</p></div></div></div></section>
+
+<section class="slide l" data-t="Westergaard"><div class="in"><span class="tag">Layered soils</span><h2>Westergaard's solution</h2>
+<p>Westergaard assumed an elastic soil reinforced by many thin, rigid horizontal sheets that prevent lateral strain, a model of <b>stratified</b> deposits such as varved clays. For Poisson's ratio μ = 0:</p>
+<span class="eq" style="font-size:1.05rem"><b>σ<sub>z</sub> = (Q / πz²) · [1 / (1 + 2(r/z)²)]<sup>3/2</sup></b></span>
+<div class="g2"><div class="c"><p>Below the load: I<sub>W</sub> = 1/π = <b>0.3183</b>, about two-thirds of Boussinesq's value.</p></div><div class="c wt"><p>Boussinesq is the usual, more conservative choice for homogeneous soils; Westergaard is preferred for layered sediments.</p></div></div></div></section>
+
+<section class="slide d" data-t="Stress explorer"><div class="in"><span class="tag">Interactive tool</span><h2>Stress explorer</h2>
+<div class="g2" style="align-items:start"><div>
+<div class="ctl"><label for="sq">Point load Q (kN)</label><input type="range" id="sq" min="50" max="2000" step="50" value="500"><output id="osq"></output></div>
+<div class="ctl"><label for="sz">Depth z (m)</label><input type="range" id="sz" min=".5" max="15" step=".5" value="5"><output id="osz"></output></div>
+<div class="ctl"><label for="sr">Radial distance r (m)</label><input type="range" id="sr" min="0" max="15" step=".5" value="0"><output id="osr"></output></div>
+<div class="res" id="sres"></div></div>
+<svg class="fig" id="scv" viewBox="0 0 400 250" role="img" aria-label="Vertical stress against radial distance"></svg></div></div></section>
+
+<section class="slide l" data-t="Pressure bulbs"><div class="in"><span class="tag">Isobars</span><h2>Pressure bulbs</h2>
+<div class="g2" style="align-items:center"><svg class="fig" id="bulb" viewBox="0 0 400 300" role="img" aria-label="Pressure bulbs under a point load"></svg>
+<div><p>An <b>isobar</b> joins points of equal vertical stress. The isobars under a load look like bulbs: the <b>pressure bulb</b>.</p><p>The zone inside the 0.1q–0.2q isobar is the <b>significant depth</b> where most settlement happens. For footings, the 0.2q bulb reaches about <b>1.5B</b> below a square footing and about <b>3B</b> below a strip footing.</p><p class="cap">Drawn here from Boussinesq for Q = 1000 kN; labels are σz in kPa.</p>
+<div class="c wt"><p>Two footings close together have overlapping bulbs: the soil between them carries both loads and settles more.</p></div></div></div></div></section>
+
+<section class="slide d" data-t="Loaded areas"><div class="in"><span class="tag">Real loads</span><h2>Stresses under loaded areas</h2>
+<div class="g"><div class="c"><h3>Circular area (centre)</h3><span class="eq">σ<sub>z</sub> = q [1 − (1 / (1 + (a/z)²))<sup>3/2</sup>]</span><p>a = radius, q = uniform pressure. Obtained by integrating Boussinesq.</p></div>
+<div class="c wt"><h3>Rectangular area</h3><p>Corner solution σ<sub>z</sub> = q · I (Fadum's charts); other points by superposition of rectangles. <b>Newmark's chart</b> handles any shape.</p></div>
+<div class="c ms"><h3>2 : 1 approximate method</h3><span class="eq">Δσ = q · B · L / [(B + z)(L + z)]</span><p>Load spreads at 2 vertical to 1 horizontal. Quick and good for hand checks.</p></div></div>
+<div class="c"><p><b>Check:</b> a 2 m × 2 m footing carries 200 kPa. Δσ at 2 m depth by the 2 : 1 method?</p><button class="btn" data-show>Show</button><div class="rev">200 × 2 × 2 / (4 × 4) = <b>50 kPa</b>, a quarter of the contact pressure.</div></div></div></section>
+
+<section class="slide l" data-t="Homework"><div class="in"><span class="tag">Practice</span><h2>Homework assignment</h2>
+<div class="g"><div class="c"><h3>Problem 1</h3><p>Q = 500 kN. Boussinesq σz at z = 5 m, r = 0 and r = 3 m.</p><button class="btn" data-show>Show answer</button><div class="rev">r = 0: 0.4775 × 500 / 25 = <b>9.55 kPa</b> · r = 3: I<sub>B</sub> = 0.4775 × 1.36<sup>−2.5</sup> = 0.221 → <b>4.43 kPa</b></div></div>
+<div class="c wt"><h3>Problem 2</h3><p>Same load, Westergaard at z = 5 m, r = 0.</p><button class="btn" data-show>Show answer</button><div class="rev">0.3183 × 500 / 25 = <b>6.37 kPa</b></div></div>
+<div class="c ms"><h3>Problem 3</h3><p>A circular tank, radius 3 m, applies 100 kPa. σz under the centre at 3 m depth?</p><button class="btn" data-show>Show answer</button><div class="rev">a/z = 1 → 100 × [1 − (1/2)<sup>1.5</sup>] = 100 × (1 − 0.354) = <b>64.6 kPa</b></div></div></div></div></section>
+
+<section class="slide d" data-t="References"><div class="in"><h2>References and further reading</h2><ol class="ref">
+<li>Prof. Sree. <i>Soil Mechanics, Unit 8: Stresses in Soil Mass</i>. Lecture slides, Ajou University in Tashkent.</li>
+<li>Boussinesq, J. (1885). <i>Application des potentiels à l'étude de l'équilibre et du mouvement des solides élastiques</i>. Paris.</li>
+<li>Westergaard, H. M. (1938). A problem of elasticity suggested by a problem in soil mechanics: soft material reinforced by numerous strong horizontal sheets.</li>
+<li>Murthy, V. N. S. <i>Geotechnical Engineering</i>. CRC Press.</li></ol></div></section>
+
+<section class="slide l" data-t="Learning lab"><div class="in"><h2>Interactive learning lab</h2><div id="quiz"></div></div></section>
+</main>
+<div id="menu" role="menu"></div>
+<nav id="bar" aria-label="Presentation controls">
+<a href="index.html" title="Back to The Soil Lab">⛰ Soil Lab</a><button onclick="go(i-1)" aria-label="Previous slide">◀</button><span id="num">1 / 1</span><button onclick="go(i+1)" aria-label="Next slide">▶</button>
+<button onclick="menu.classList.toggle('open')">☰ Slides</button><button class="hide-s" onclick="fs()">⛶ Full</button>
+<button class="hide-s" onclick="snd=!snd;this.textContent='Sound '+(snd?'on':'off')">Sound off</button><a class="hide-s" href="soil-calculator.html">🧮 Calculator</a><span class="sp"></span>
+<button onclick="narr()">🔊 Narrate</button><span id="nar"><button onclick="speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()" aria-label="Pause or resume">⏯</button><button onclick="stopN()" aria-label="Stop">■</button>
+<select id="vs" aria-label="Voice"></select><input id="sp" type="range" min=".6" max="1.4" step=".1" value="1" aria-label="Speed"></span>
+<a href="9-compressibility-of-soil.html">Next unit →</a></nav>
+<script src="assets/deck.js"></script>
+<script>const Bq=(Q,z,r)=>3*Q/(2*Math.PI*z*z)*Math.pow(1/(1+(r/z)**2),2.5),Wq=(Q,z,r)=>Q/(Math.PI*z*z)*Math.pow(1/(1+2*(r/z)**2),1.5);
+function se(){const Q=+$('#sq').value,z=+$('#sz').value,r=+$('#sr').value;$('#osq').textContent=Q;$('#osz').textContent=z;$('#osr').textContent=r;const b=Bq(Q,z,r),w=Wq(Q,z,r);
+$('#sres').innerHTML=[['Boussinesq σz',fx(b,2)+' kPa'],['Westergaard σz',fx(w,2)+' kPa'],['I<sub>B</sub>',fx(b*z*z/Q,4)],['r/z',fx(r/z,2)]].map(x=>`<div><small>${x[0]}</small><b>${x[1]}</b></div>`).join('');
+const m=Bq(Q,z,0)*1.1,X=v=>40+(v+15)/30*350,Y=v=>220-v/m*190;let s=`<rect x="40" y="20" width="350" height="200" fill="none" stroke="#4a3828"/>`;[-15,-10,-5,0,5,10,15].forEach(v=>s+=`<text x="${X(v)}" y="236" font-size="10" text-anchor="middle" fill="#B9A48D">${v}</text>`);
+const pl=(f,c,da)=>{let p=[];for(let v=-15;v<=15;v+=.2)p.push(X(v)+','+Y(f(Q,z,Math.abs(v))));return `<polyline points="${p.join(' ')}" fill="none" stroke="${c}" stroke-width="2.5" ${da?'stroke-dasharray="6 4"':''}/>`};
+s+=pl(Bq,'#D9793B')+pl(Wq,'#5DB4DB',1)+`<circle cx="${X(r)}" cy="${Y(b)}" r="5" fill="#F2CD8E"/><text x="385" y="36" font-size="11" text-anchor="end" fill="#D9793B">Boussinesq</text><text x="385" y="52" font-size="11" text-anchor="end" fill="#5DB4DB">Westergaard</text><text x="215" y="250" font-size="10" text-anchor="middle" fill="#B9A48D">radial distance r (m) at depth z = ${z} m</text><text x="46" y="34" font-size="10" fill="#B9A48D">σz max ${fx(Bq(Q,z,0),1)} kPa</text>`;$('#scv').innerHTML=s}
+['sq','sz','sr'].forEach(k=>$('#'+k).oninput=se);se();
+(()=>{const Q=1000,X=v=>200+v*16,Y=v=>30+v*16;let s=`<path d="M10 30H390" stroke="#8a6a46" stroke-width="2"/><path d="M200 0V26" stroke="#A4501C" stroke-width="4"/><path d="M193 18l7 10 7-10z" fill="#A4501C"/>`;
+const cols=['#A4501C','#C9773C','#C99A3A','#6E7F3A','#3F86A8'];[50,20,10,5,2].forEach((sg,k)=>{const zmax=Math.sqrt(.4775*Q/sg);const pts=[];for(let i=0;i<=60;i++){const z=zmax*i/60;const t=Math.pow(3*Q/(2*Math.PI*z*z*sg),.4)-1;const r=z>0&&t>0?z*Math.sqrt(t):0;pts.push([r,z])}
+const P=pts.map(p=>X(p[0])+','+Y(p[1])).concat(pts.slice().reverse().map(p=>X(-p[0])+','+Y(p[1])));s+=`<polygon points="${P.join(' ')}" fill="${cols[k]}18" stroke="${cols[k]}" stroke-width="2"/><text x="${X(0)}" y="${Y(zmax)+14}" font-size="11" text-anchor="middle" fill="${cols[k]}">${sg}</text>`});
+for(let z=0;z<=16;z+=4)s+=`<text x="14" y="${Y(z)+4}" font-size="10" fill="#7a6650">${z} m</text>`;$('#bulb').innerHTML=s})();
+quiz('#quiz',[['Effective stress is…',['σ − u','σ + u','u − σ','σ × u'],0,'Terzaghi’s principle.'],['Boussinesq assumed the soil is…',['elastic, homogeneous, isotropic and semi-infinite','layered and rigid','fully plastic','weightless water'],0,'Plus Hooke’s law and no self-weight.'],['Directly below a point load, I_B equals…',['0.4775','0.3183','1.0','0.25'],0,'3/(2π).'],['If depth doubles directly below a point load, σz becomes…',['one quarter','one half','double','unchanged'],0,'σz ∝ 1/z².'],['Westergaard’s solution suits…',['layered (varved) deposits','homogeneous sands','rock','water'],0,'Thin rigid sheets prevent lateral strain.'],['The 2:1 method spreads the load at…',['2 vertical to 1 horizontal','1 vertical to 2 horizontal','45° only','no spread'],0,'Δσ = qBL/((B+z)(L+z)).']]);
+</script>
+</body></html>

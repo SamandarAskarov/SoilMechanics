@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soil Compaction Theory – Soil Mechanics, Unit 5 · The Soil Lab</title>
+<meta name="description" content="Interactive Soil Mechanics presentation: Soil Compaction Theory.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B140F'/%3E%3Cpath d='M8 30q12-6 24 0t24 0v8H8z' fill='%23F2CD8E'/%3E%3Cpath d='M8 38q12-5 24 0t24 0v9H8z' fill='%23D9793B'/%3E%3Cpath d='M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z' fill='%236B3E22'/%3E%3Cpath d='M32 29V15' stroke='%239DC45F' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z' fill='%239DC45F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css"></head>
+<body>
+<div id="prog"></div><main id="deck">
+<section class="slide d" data-t="Title"><div class="in hero">
+<p class="kicker">Soil Mechanics · Unit 5 · Compaction</p>
+<h1>Soil Compaction Theory</h1>
+<p class="sub">Squeezing out the air to make the ground stronger.</p>
+<p>Proctor theory, compaction curves, the zero-air-voids line and field control.<br><span class="cap">Уплотнение грунтов · Gruntni zichlash</span></p>
+<p><button class="btn" onclick="go(1)">Begin the unit →</button></p></div></section>
+
+<section class="slide l" data-t="What is compaction?"><div class="in"><span class="tag">Introduction</span><h2>What is compaction?</h2>
+<p class="lead"><b>Compaction</b> presses soil particles closer together by <b>mechanical</b> means. Air is expelled from the voids, so the <b>dry density increases</b>.</p>
+<div class="g"><div class="c"><h3>Increases</h3><p>Shear strength, stability and bearing capacity.</p></div><div class="c wt"><h3>Reduces</h3><p>Compressibility (settlement) and permeability.</p></div><div class="c ms"><h3>Used for</h3><p>Embankments, road subgrades, earth dams, backfill behind walls, building platforms.</p></div></div>
+<table class="t"><tr><th>Compaction</th><th>Consolidation (Units 9–10)</th></tr><tr><td>Expulsion of <b>air</b></td><td>Expulsion of <b>water</b></td></tr><tr><td>Dynamic, quick: rolling, tamping, vibration</td><td>Static, long-term load</td></tr><tr><td>Partially saturated soil</td><td>Saturated soil</td></tr><tr><td>Done deliberately to improve soil</td><td>Happens under buildings over years</td></tr></table></div></section>
+
+<section class="slide d" data-t="Proctor tests"><div class="in"><span class="tag">Laboratory</span><h2>Standard and modified Proctor tests</h2>
+<p>R. R. Proctor (1933) showed that dry density depends on water content. His mould was 4 in. in diameter (1/30 ft³), with 3 layers of 25 blows of a 5.5 lb rammer falling 12 in.</p>
+<div class="tw"><table class="t"><tr><th></th><th>Standard Proctor (IS light)</th><th>Modified Proctor (IS heavy)</th></tr>
+<tr><td>Mould</td><td colspan="2">100 mm diameter, 127.3 mm high, 1000 ml, collar 60 mm</td></tr>
+<tr><td>Rammer mass</td><td>2.6 kg</td><td>4.89 kg</td></tr><tr><td>Free drop</td><td>310 mm</td><td>450 mm</td></tr><tr><td>Layers × blows</td><td>3 × 25</td><td>5 × 25</td></tr>
+<tr><td>Energy per m³</td><td>≈ 593 kJ/m³</td><td>≈ 2700 kJ/m³ (≈ 4.5×)</td></tr><tr><td>Typical use</td><td>Ordinary fills and embankments</td><td>Airfields, heavy highways, modern heavy rollers</td></tr></table></div>
+<span class="eq">E = layers × blows × m × g × h / V &nbsp;=&nbsp; 3 × 25 × 2.6 × 9.81 × 0.31 / 0.001 ≈ <b>593 kJ/m³</b></span></div></section>
+
+<section class="slide l" data-t="Test procedure"><div class="in"><span class="tag">Procedure</span><h2>Standard Proctor test, step by step</h2>
+<ol><li>Take about <b>3 kg</b> of air-dried soil passing the <b>4.75 mm</b> sieve. Add water to about 4% (coarse) or 8% (fine), well below the optimum. Mix and leave to mature for 15–30 minutes.</li>
+<li>Clean, dry and lightly grease the mould; weigh it with the base plate; fit the collar.</li>
+<li>Fill to one third and give <b>25 blows</b> from 310 mm, spread evenly. Scratch the surface and repeat for the second and third layers. The last layer may project into the collar by no more than 6 mm.</li>
+<li>Remove the collar, trim flush and weigh: bulk density ρ = mass / 1000 ml.</li>
+<li>Take water-content samples from the top, middle and bottom: <b>ρd = ρ / (1 + w)</b>.</li>
+<li>Break up the soil, add 2–3% more water and repeat until the density clearly falls (5–6 points).</li></ol></div></section>
+
+<section class="slide d" data-t="Compaction curve"><div class="in"><span class="tag">Theory</span><h2>Why the curve rises and falls</h2>
+<div class="tw"><table class="t"><tr><th>Stage</th><th>Water content</th><th>What happens to the particles</th><th>Result</th></tr>
+<tr><td>Dry side</td><td>Below OMC</td><td>Soil is stiff with many air voids; water <b>lubricates</b> the particles so they slip into denser positions</td><td>ρd increases</td></tr>
+<tr><td>Optimum</td><td>At OMC</td><td>Particles packed as tightly as possible for this effort</td><td><b>Maximum dry density</b></td></tr>
+<tr><td>Wet side</td><td>Above OMC</td><td>Extra water occupies space that solids could have filled</td><td>ρd decreases</td></tr></table></div>
+<p>The water content at the peak is the <b>optimum moisture content (OMC)</b> or optimum water content (OWC). A typical example: <b>MDD = 1.85 g/cm³ at OMC = 14%</b>.</p></div></section>
+
+<section class="slide l" data-t="Proctor lab"><div class="in"><span class="tag">Interactive tool</span><h2>Proctor lab: plot your own test</h2>
+<div class="g2" style="align-items:start"><div><table class="t" id="ptab" style="font-size:.86rem"></table><p>Gs <input class="ins" id="pgs" type="number" step=".01" value="2.70"> · mould volume <input class="ins" id="pvol" type="number" value="1000"> ml</p></div>
+<div><svg class="fig" id="pcv" viewBox="0 0 420 290" role="img" aria-label="Compaction curve with zero air voids line"></svg><div class="res" id="pres"></div></div></div></div></section>
+
+<section class="slide d" data-t="Zero air voids line"><div class="in"><span class="tag">Theory</span><h2>The zero-air-voids (saturation) line</h2>
+<p>If all air could be removed (S = 100%), the dry density at water content w would be the theoretical maximum:</p>
+<span class="eq" style="font-size:1.15rem"><b>ρd,ZAV = Gs · ρw / (1 + w · Gs)</b></span>
+<span class="eq">With a percentage of air voids nₐ: &nbsp;<b>ρd = (1 − nₐ) · Gs · ρw / (1 + w · Gs)</b></span>
+<div class="g"><div class="c wt"><p>The compaction curve <b>always lies below</b> the ZAV line and approaches it on the wet side; it never crosses it.</p></div><div class="c"><p>At the OMC most soils still contain about 3–5% air voids (S ≈ 80–90%).</p></div><div class="c ms"><p>A point above the ZAV line means an error in Gs, water content or the mould volume.</p></div></div></div></section>
+
+<section class="slide l" data-t="Factors affecting compaction"><div class="in"><span class="tag">Factors</span><h2>Factors affecting compaction</h2>
+<div class="g"><div class="c"><h3>Water content</h3><p>The single most important factor: below the OMC density rises, above it density falls.</p></div>
+<div class="c wt"><h3>Compactive effort</h3><p>More energy gives a <b>higher MDD at a lower OMC</b>; the peak moves up and to the left, towards the ZAV line.</p></div>
+<div class="c ms"><h3>Type of soil</h3><p>Well-graded sands and gravels reach the highest densities (≈ 2.0–2.2 g/cm³); clays reach lower densities at higher OMC. Uniform sands give a flat curve.</p></div>
+<div class="c"><h3>Method of compaction</h3><p>Kneading, static, impact or vibration give different curves for the same energy; vibration suits sands, kneading suits clays.</p></div>
+<div class="c wt"><h3>Admixtures</h3><p>Lime, cement or bitumen change both density and strength (soil stabilisation).</p></div></div></div></section>
+
+<section class="slide d" data-t="Effect on structure"><div class="in"><span class="tag">Engineering properties</span><h2>Effect of compaction on soil structure</h2>
+<div class="g2"><div class="c"><h3>Dry of optimum</h3><p><b>Flocculated</b> structure: particles in random edge-to-face contact.</p></div><div class="c wt"><h3>Wet of optimum</h3><p><b>Dispersed</b> structure: particles more parallel (face-to-face).</p></div></div>
+<div class="tw"><table class="t"><tr><th>Property</th><th>Compacted dry of OMC</th><th>Compacted wet of OMC</th></tr>
+<tr><td>Strength (as compacted)</td><td>Higher, brittle</td><td>Lower, ductile</td></tr><tr><td>Permeability</td><td>Higher</td><td>Lower: preferred for dam cores and liners</td></tr>
+<tr><td>Compressibility at low stress</td><td>Lower</td><td>Higher</td></tr><tr><td>Swelling on wetting</td><td>Greater</td><td>Smaller</td></tr><tr><td>Shrinkage on drying</td><td>Smaller</td><td>Greater</td></tr></table></div></div></section>
+
+<section class="slide l" data-t="Field equipment"><div class="in"><span class="tag">Field</span><h2>Field compaction equipment</h2>
+<div class="tw"><table class="t"><tr><th>Equipment</th><th>Action</th><th>Best for</th></tr>
+<tr><td>Hand / mechanical tampers (3–5 kg; 30–150 kg)</td><td>Impact</td><td>Trenches, behind abutments, near structures: all soils, low output</td></tr>
+<tr><td>Smooth-wheel rollers</td><td>Static pressure</td><td>Finishing subgrades, crushed rock, sand–gravel</td></tr>
+<tr><td>Sheepsfoot rollers</td><td>Kneading with high contact pressure</td><td>Clays and silty clays</td></tr>
+<tr><td>Pneumatic-tyred rollers</td><td>Pressure + kneading</td><td>Sands, gravels, silty and clayey soils</td></tr>
+<tr><td>Vibratory rollers and plates</td><td>Vibration</td><td>Clean sands and gravels</td></tr></table></div>
+<h3>Roller factors</h3><p><b>Contact pressure</b> (more pressure, more compaction) · <b>number of passes</b> (usually 5–15, beyond that little gain) · <b>layer thickness</b> (thinner is better, rarely below 15 cm) · <b>speed</b> adjusted for the best effect.</p></div></section>
+
+<section class="slide d" data-t="Field density control"><div class="in"><span class="tag">Quality control</span><h2>In-situ density control</h2>
+<span class="eq" style="font-size:1.1rem"><b>Relative compaction RC = ρd,field / ρd,max (lab) × 100%</b></span>
+<p>Specifications typically require <b>RC ≥ 95%</b> of the standard Proctor MDD, with water content within about ±2% of the OMC.</p>
+<div class="g"><div class="c"><h3>Sand replacement (sand cone)</h3><p>Dig a hole, weigh the soil, fill the hole with calibrated sand to find its volume.</p></div><div class="c wt"><h3>Core cutter</h3><p>Drive a steel cylinder of known volume into soft, cohesive soil.</p></div><div class="c ms"><h3>Nuclear density gauge</h3><p>Rapid, non-destructive density and moisture from gamma and neutron radiation.</p></div></div>
+<div class="c"><p><b>Check:</b> field ρd = 1.78 g/cm³, lab MDD = 1.85 g/cm³.</p><button class="btn" data-show>Does it pass?</button><div class="rev">RC = 1.78 / 1.85 = <b>96.2%</b> ≥ 95% → <b>accepted</b>.</div></div></div></section>
+
+<section class="slide l" data-t="Homework"><div class="in"><span class="tag">Practice</span><h2>Homework assignment</h2>
+<div class="g"><div class="c"><h3>Problem 1</h3><p>A compacted sample in a 1000 ml mould weighs 2050 g at w = 15%. Find ρ and ρd.</p><button class="btn" data-show>Show answer</button><div class="rev">ρ = <b>2.05 g/cm³</b> · ρd = 2.05 / 1.15 = <b>1.78 g/cm³</b></div></div>
+<div class="c wt"><h3>Problem 2</h3><p>Gs = 2.68. Find the ZAV dry density at w = 18%.</p><button class="btn" data-show>Show answer</button><div class="rev">ρd = 2.68 / (1 + 0.18 × 2.68) = 2.68 / 1.482 = <b>1.81 g/cm³</b></div></div>
+<div class="c ms"><h3>Problem 3</h3><p>Compute the energy of the modified test.</p><button class="btn" data-show>Show answer</button><div class="rev">5 × 25 × 4.89 × 9.81 × 0.45 / 0.001 ≈ <b>2698 kJ/m³</b></div></div></div></div></section>
+
+<section class="slide d" data-t="References"><div class="in"><h2>References and further reading</h2><ol class="ref">
+<li>Prof. Sree. <i>Soil Mechanics, Unit 5: Soil Compaction Theory</i>. Lecture slides, Ajou University in Tashkent.</li>
+<li>Proctor, R. R. (1933). Fundamental principles of soil compaction. <i>Engineering News-Record</i>, 111.</li>
+<li>IS 2720 (Part 7 and Part 8): Water content–dry density relation. Bureau of Indian Standards.</li>
+<li>ASTM D698 (standard effort) and D1557 (modified effort).</li></ol></div></section>
+
+<section class="slide l" data-t="Learning lab"><div class="in"><h2>Interactive learning lab</h2><div id="quiz"></div></div></section>
+</main>
+<div id="menu" role="menu"></div>
+<nav id="bar" aria-label="Presentation controls">
+<a href="index.html" title="Back to The Soil Lab">⛰ Soil Lab</a><button onclick="go(i-1)" aria-label="Previous slide">◀</button><span id="num">1 / 1</span><button onclick="go(i+1)" aria-label="Next slide">▶</button>
+<button onclick="menu.classList.toggle('open')">☰ Slides</button><button class="hide-s" onclick="fs()">⛶ Full</button>
+<button class="hide-s" onclick="snd=!snd;this.textContent='Sound '+(snd?'on':'off')">Sound off</button><a class="hide-s" href="soil-calculator.html">🧮 Calculator</a><span class="sp"></span>
+<button onclick="narr()">🔊 Narrate</button><span id="nar"><button onclick="speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()" aria-label="Pause or resume">⏯</button><button onclick="stopN()" aria-label="Stop">■</button>
+<select id="vs" aria-label="Voice"></select><input id="sp" type="range" min=".6" max="1.4" step=".1" value="1" aria-label="Speed"></span>
+<a href="6-permeability-and-seepage.html">Next unit →</a></nav>
+<script src="assets/deck.js"></script>
+<script>const PW=[8,10,12,14,16,18],PM=[1793,1914,2027,2109,2111,2065];
+$('#ptab').innerHTML='<tr><th>w (%)</th><th>Mass of soil (g)</th><th>ρd (g/cm³)</th></tr>'+PW.map((w,k)=>`<tr><td><input class="ins" style="width:70px;padding:4px 6px" type="number" step=".1" value="${w}" data-w="${k}"></td><td><input class="ins" style="width:90px;padding:4px 6px" type="number" value="${PM[k]}" data-m="${k}"></td><td id="rd${k}"></td></tr>`).join('');
+function pr(){const G=+$('#pgs').value,V=+$('#pvol').value||1000,w=[...document.querySelectorAll('[data-w]')].map(x=>+x.value),m=[...document.querySelectorAll('[data-m]')].map(x=>+x.value),d=w.map((x,k)=>m[k]/V/(1+x/100));d.forEach((v,k)=>$('#rd'+k).textContent=v.toFixed(3));
+let j=d.indexOf(Math.max(...d));j=Math.min(Math.max(j,1),d.length-2);const [x1,x2,x3]=[w[j-1],w[j],w[j+1]],[y1,y2,y3]=[d[j-1],d[j],d[j+1]];const den=(x1-x2)*(x1-x3)*(x2-x3),A=(x3*(y2-y1)+x2*(y1-y3)+x1*(y3-y2))/den,B=(x3*x3*(y1-y2)+x2*x2*(y3-y1)+x1*x1*(y2-y3))/den,C=(x2*x3*(x2-x3)*y1+x3*x1*(x3-x1)*y2+x1*x2*(x1-x2)*y3)/den;
+let omc=-B/(2*A),mdd=A*omc*omc+B*omc+C;if(!(A<0)||omc<x1||omc>x3){omc=w[d.indexOf(Math.max(...d))];mdd=Math.max(...d)}
+const wmin=Math.min(...w)-2,wmax=Math.max(...w)+4,dmin=Math.floor((Math.min(...d)-.08)*10)/10,dmax=Math.max(Math.ceil((G/(1+wmin/100*G))*10)/10,mdd+.1);const X=v=>50+(v-wmin)/(wmax-wmin)*350,Y=v=>255-(v-dmin)/(dmax-dmin)*235;
+let s=`<rect x="50" y="20" width="350" height="235" fill="#fffaf3" stroke="#bba"/>`;for(let v=Math.ceil(wmin);v<=wmax;v+=2)s+=`<text x="${X(v)}" y="270" font-size="10" text-anchor="middle" fill="#7a6650">${v}</text>`;for(let v=dmin;v<=dmax+1e-9;v+=.1)s+=`<line x1="50" x2="400" y1="${Y(v)}" y2="${Y(v)}" stroke="#eee2cf"/><text x="44" y="${Y(v)+4}" font-size="10" text-anchor="end" fill="#7a6650">${v.toFixed(1)}</text>`;
+const line=(f,c,da)=>{let p=[];for(let v=wmin;v<=wmax;v+=.25){const y=f(v);if(y<=dmax&&y>=dmin)p.push(X(v)+','+Y(y))}return `<polyline points="${p.join(' ')}" fill="none" stroke="${c}" stroke-width="2" ${da?'stroke-dasharray="6 4"':''}/>`};
+s+=line(v=>G/(1+v/100*G),'#B43A3A')+line(v=>G/(1+v/100*G/.8),'#5DB4DB',1);
+const sm=[];for(let v=Math.min(...w);v<=Math.max(...w);v+=.2){let k=0;while(k<w.length-2&&v>w[k+1])k++;k=Math.min(k,w.length-3);const xs=[w[k],w[k+1],w[k+2]],ys=[d[k],d[k+1],d[k+2]];const L=(i)=>xs.reduce((p,xx,jj)=>jj==i?p:p*(v-xx)/(xs[i]-xx),1);sm.push(X(v)+','+Y(ys[0]*L(0)+ys[1]*L(1)+ys[2]*L(2)))}
+s+=`<polyline points="${sm.join(' ')}" fill="none" stroke="#D9793B" stroke-width="3"/>`+w.map((v,k)=>`<circle cx="${X(v)}" cy="${Y(d[k])}" r="4" fill="#A4501C"/>`).join('')+`<path d="M${X(omc)} 255V${Y(mdd)}H50" stroke="#6E7F3A" stroke-dasharray="4 3" fill="none"/>
+<text x="398" y="34" font-size="11" text-anchor="end" fill="#B43A3A">ZAV (S = 100%)</text><text x="398" y="48" font-size="11" text-anchor="end" fill="#5DB4DB">S = 80%</text><text x="225" y="285" font-size="10" text-anchor="middle" fill="#7a6650">water content w (%)</text>`;$('#pcv').innerHTML=s;
+const S=omc/100*G/(G/mdd-1);$('#pres').innerHTML=[['MDD',mdd.toFixed(3)+' g/cm³'],['OMC',omc.toFixed(1)+' %'],['S at optimum',(S*100).toFixed(0)+' %'],['ZAV at OMC',(G/(1+omc/100*G)).toFixed(3)+' g/cm³']].map(r=>`<div><small>${r[0]}</small><b>${r[1]}</b></div>`).join('')}
+document.querySelectorAll('#ptab input,#pgs,#pvol').forEach(x=>x.oninput=pr);pr();
+quiz('#quiz',[['Compaction mainly expels…',['air','water','solids','clay minerals'],0,'Consolidation expels water.'],['In the standard Proctor test (IS), the rammer mass and drop are…',['2.6 kg and 310 mm','4.89 kg and 450 mm','5.5 kg and 12 mm','1 kg and 1 m'],0,'The modified test uses 4.89 kg and 450 mm.'],['Increasing the compactive effort…',['raises MDD and lowers OMC','lowers MDD and raises OMC','changes nothing','only changes OMC'],0,'The peak moves up and to the left.'],['The ZAV line corresponds to…',['S = 100%','w = 0','na = 50%','the OMC'],0,'All air voids removed.'],['Which roller suits clay best?',['Sheepsfoot roller','Vibratory roller','Smooth-wheel roller','None'],0,'Kneading action with high contact pressure.'],['Field ρd = 1.70 g/cm³, MDD = 1.90 g/cm³. Relative compaction is…',['89.5%','95%','111.8%','70%'],0,'1.70/1.90 = 0.895: fails a 95% specification.']]);
+</script>
+</body></html>

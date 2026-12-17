@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Consolidation Theory – Soil Mechanics, Unit 10 · The Soil Lab</title>
+<meta name="description" content="Interactive Soil Mechanics presentation: Consolidation Theory.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B140F'/%3E%3Cpath d='M8 30q12-6 24 0t24 0v8H8z' fill='%23F2CD8E'/%3E%3Cpath d='M8 38q12-5 24 0t24 0v9H8z' fill='%23D9793B'/%3E%3Cpath d='M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z' fill='%236B3E22'/%3E%3Cpath d='M32 29V15' stroke='%239DC45F' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z' fill='%239DC45F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css"></head>
+<body>
+<div id="prog"></div><main id="deck">
+<section class="slide d" data-t="Title"><div class="in hero">
+<p class="kicker">Soil Mechanics · Unit 10 · Time rate of settlement</p>
+<h1>Consolidation Theory</h1>
+<p class="sub">Terzaghi's 1D consolidation and the oedometer test.</p>
+<p>How long a clay takes to settle, and how we measure it in the laboratory.<br><span class="cap">Теория консолидации · Konsolidatsiya nazariyasi</span></p>
+<p><button class="btn" onclick="go(1)">Begin the unit →</button></p></div></section>
+
+<section class="slide l" data-t="Terzaghi's assumptions"><div class="in"><span class="tag">Theory (1925)</span><h2>Terzaghi's assumptions</h2>
+<p>Terzaghi (1925) gave the theory for the <b>rate</b> of consolidation of a saturated soil under a static, steady load. It assumes:</p>
+<div class="g"><div class="c"><p><b>Homogeneous &amp; isotropic</b> soil, the same everywhere and in all directions.</p></div><div class="c wt"><p><b>Fully saturated</b>: no air in the voids.</p></div><div class="c"><p><b>Incompressible grains and water</b>: settlement only as water is squeezed out.</p></div><div class="c wt"><p><b>Constant permeability</b> throughout the process.</p></div><div class="c"><p><b>Darcy's law</b> applies to the flow of pore water.</p></div><div class="c ms"><p><b>One-dimensional</b>: compression and flow are vertical only.</p></div><div class="c ms"><p><b>Delay due only to drainage</b>, not to resistance of the soil skeleton.</p></div><div class="c"><p><b>Linear compression</b>: m<sub>v</sub> is constant over the load step.</p></div></div></div></section>
+
+<section class="slide d" data-t="Governing equation"><div class="in"><span class="tag">Mathematics</span><h2>The consolidation equation</h2>
+<p>Combining continuity, Darcy's law and the compressibility of the skeleton gives a diffusion equation for the excess pore pressure u:</p>
+<span class="eq" style="font-size:1.2rem"><b>∂u / ∂t = c<sub>v</sub> · ∂²u / ∂z²</b></span>
+<div class="g"><div class="c"><h3>Coefficient of consolidation</h3><span class="eq">c<sub>v</sub> = k / (m<sub>v</sub> · γw)</span><p>Units m²/year or cm²/min. High k, fast consolidation.</p></div>
+<div class="c wt"><h3>Time factor</h3><span class="eq">T<sub>v</sub> = c<sub>v</sub> · t / H<sub>dr</sub>²</span><p>A dimensionless measure of time.</p></div>
+<div class="c ms"><h3>Drainage path</h3><p><b>Double drainage</b> (sand above and below): H<sub>dr</sub> = H/2. <b>Single drainage</b> (impervious base): H<sub>dr</sub> = H.</p></div></div>
+<p class="q">Time grows with the square of the drainage path: halve H<sub>dr</sub> and the clay settles four times faster. That is why sand drains work.</p></div></section>
+
+<section class="slide l" data-t="Isochrones"><div class="in"><span class="tag">Interactive</span><h2>Isochrones: pore pressure over depth and time</h2>
+<div class="g2" style="align-items:start"><svg class="fig" id="iso" viewBox="0 0 360 300" role="img" aria-label="Isochrones of excess pore pressure"></svg>
+<div><div class="ctl"><label for="tv">Time factor T<sub>v</sub></label><input type="range" id="tv" min="0" max="100" value="30"><output id="otv"></output></div><div class="res" id="ires"></div>
+<p>Each curve is an <b>isochrone</b>: excess pore pressure u / u₀ across a doubly drained layer at one instant. Water escapes first near the drainage boundaries (top and bottom), last from the middle.</p></div></div></div></section>
+
+<section class="slide d" data-t="U and Tv"><div class="in"><span class="tag">Design charts</span><h2>Average degree of consolidation, U</h2>
+<div class="g2"><div><span class="eq">U &lt; 60%: &nbsp;<b>T<sub>v</sub> = (π/4) · U²</b></span><span class="eq">U &gt; 60%: &nbsp;<b>T<sub>v</sub> = 1.781 − 0.933 · log₁₀(100 − U%)</b></span>
+<table class="t"><tr><th>U (%)</th><td>10</td><td>30</td><td>50</td><td>70</td><td>90</td><td>95</td></tr><tr><th>T<sub>v</sub></th><td>0.008</td><td>0.071</td><td><b>0.197</b></td><td>0.403</td><td><b>0.848</b></td><td>1.129</td></tr></table></div>
+<div class="panel"><h3>Time calculator</h3>
+<div class="ctl"><label>c<sub>v</sub> (m²/year)</label><input class="ins" id="cv" type="number" step="any" value="2"><span></span></div>
+<div class="ctl"><label>Layer thickness H (m)</label><input class="ins" id="hh" type="number" step="any" value="4"><span></span></div>
+<div class="ctl"><label>Drainage</label><select class="ins" id="dr"><option value="2">Double (top and bottom)</option><option value="1">Single</option></select><span></span></div>
+<div class="ctl"><label for="uu">Target U (%)</label><input type="range" id="uu" min="5" max="99" value="90"><output id="ouu"></output></div><div id="tout"></div></div></div></div></section>
+
+<section class="slide l" data-t="Oedometer apparatus"><div class="in"><span class="tag">Laboratory</span><h2>The consolidometer (oedometer)</h2>
+<div class="g2" style="align-items:center"><svg class="fig" viewBox="0 0 320 260" role="img" aria-label="Oedometer cross-section"><rect x="40" y="200" width="240" height="20" fill="#7a6650"/><rect x="70" y="110" width="180" height="90" fill="none" stroke="#2A1D13" stroke-width="4"/>
+<rect x="80" y="180" width="160" height="16" fill="#C9B79E"/><rect x="80" y="130" width="160" height="50" fill="#9C5B3B"/><rect x="80" y="114" width="160" height="16" fill="#C9B79E"/><rect x="95" y="96" width="130" height="18" fill="#5E6B7A"/>
+<path d="M160 96V30" stroke="#A4501C" stroke-width="6"/><path d="M150 44l10-14 10 14" fill="#A4501C"/><text x="176" y="50" font-size="12" fill="#A4501C">load</text><rect x="210" y="20" width="40" height="30" rx="15" fill="none" stroke="#2A1D13" stroke-width="2"/><text x="256" y="40" font-size="11" fill="#2A1D13">dial gauge</text>
+<g font-size="11" fill="#2A1D13"><text x="252" y="124">porous stone</text><text x="252" y="158">soil specimen</text><text x="252" y="192">porous stone</text><text x="100" y="92">loading cap</text></g><path d="M40 196h30M250 196h30" stroke="#5DB4DB" stroke-width="4"/></svg>
+<div><h3>Apparatus</h3><ul><li>Consolidometer: ring, porous stones, loading cap, water reservoir</li><li>Loading frame with a set of weights</li><li>Dial gauge (to 0.002 mm) for compression</li><li>Balance, drying oven, moisture cans</li><li>Stop watch, filter paper, vernier caliper, distilled water</li></ul><p class="cap">The ring stops lateral strain, so the test is one-dimensional, as Terzaghi assumed.</p></div></div></div></section>
+
+<section class="slide d" data-t="Principles"><div class="in"><span class="tag">Principles</span><h2>Principles of the oedometer test</h2>
+<div class="g2"><div class="c"><h3>Compression and compressibility</h3><p>Decrease in volume under stress is <b>compression</b>; the tendency to decrease in volume under pressure is <b>compressibility</b>.</p></div>
+<div class="c wt"><h3>Consolidation</h3><p>Compression of a saturated soil under a long-term static load, as pore water escapes.</p></div></div>
+<div class="flow"><span>Load applied</span><i>→</i><span>Water carries it all (excess u)</span><i>→</i><span>Water drains out</span><i>→</i><span>Load moves to the solids (σ′ ↑)</span><i>→</i><span>Volume decreases</span></div>
+<p>The <b>rate</b> at which water escapes depends on the permeability of the soil.</p>
+<h3>Specimen preparation</h3><div class="g2"><div class="c ms"><p><b>Undisturbed:</b> eject the sample from the tube into the ring, let it project about 1 cm, trim flush top and bottom, clean and weigh.</p></div><div class="c"><p><b>Remoulded:</b> choose density and water content from the compaction curve, mix, compact in three layers, eject and trim.</p></div></div></div></section>
+
+<section class="slide l" data-t="Test procedure"><div class="in"><span class="tag">Procedure</span><h2>Test procedure</h2>
+<ol><li>Saturate two porous stones (boil 15 min or soak 4–8 h); moisten the fittings.</li><li>Assemble: porous stone, filter paper, specimen, filter paper, porous stone, pressure pad centred on top.</li><li>Mount on the loading frame so the load is axial; set the dial gauge with room for swelling.</li><li>Connect the water reservoir (level with the specimen) and let the sample saturate.</li><li>Apply a seating load (≥ 50 g/cm², or 25 g/cm² for very soft soils) until readings are steady (2 h, max 24 h).</li><li>Apply <b>0.1 kg/cm²</b>, start the watch; read the dial at 0.25, 0.5, 0.75, 1, 2, 3, 4, 5, 10, 15, 20, 25, 30, 40, 50 min, 1, 2, 3, 4, 8, 12, 18 and 24 h.</li><li><b>Double the load</b> each step: 0.1, 0.2, 0.5, 1, 2, 4, 8 kg/cm².</li><li>Unload in the same steps; take the final reading, weigh, oven-dry and weigh again.</li><li>Plot dial reading against √t for each step, and e against log σ′.</li></ol></div></section>
+
+<section class="slide d" data-t="Finding cv"><div class="in"><span class="tag">Curve fitting</span><h2>Finding c<sub>v</sub> from the test</h2>
+<div class="g2"><div class="c"><h3>Taylor's √t method</h3><p>Plot dial reading against √t. Draw the initial straight line; a second line with abscissas <b>1.15 times</b> larger cuts the curve at <b>√t₉₀</b>.</p><span class="eq"><b>c<sub>v</sub> = 0.848 · H<sub>dr</sub>² / t₉₀</b></span></div>
+<div class="c wt"><h3>Casagrande's log t method</h3><p>Plot dial reading against log t. Find d₀ and d₁₀₀ from the curve; the midpoint gives <b>t₅₀</b>.</p><span class="eq"><b>c<sub>v</sub> = 0.197 · H<sub>dr</sub>² / t₅₀</b></span></div></div>
+<div class="c ms"><p><b>Example:</b> 20 mm specimen, double drainage, √t₉₀ = 3.0 √min.</p><button class="btn" data-show>Compute c<sub>v</sub></button><div class="rev">H<sub>dr</sub> = 1.0 cm, t₉₀ = 9 min → c<sub>v</sub> = 0.848 × 1² / 9 = <b>0.094 cm²/min</b> ≈ 4.95 m²/year</div></div></div></section>
+
+<section class="slide l" data-t="Lab to field"><div class="in"><span class="tag">Application</span><h2>From the laboratory to the field</h2>
+<p>The same c<sub>v</sub> applies to the thin lab specimen and the thick field layer, so for the same U:</p>
+<span class="eq" style="font-size:1.1rem"><b>t<sub>field</sub> / t<sub>lab</sub> = (H<sub>dr,field</sub> / H<sub>dr,lab</sub>)²</b></span>
+<div class="g2"><div class="c"><p><b>Example:</b> a 4 m clay layer, double drainage, c<sub>v</sub> = 2 m²/year. How long for 50% and 90% of the settlement?</p><button class="btn" data-show>Show</button><div class="rev">H<sub>dr</sub> = 2 m · t₅₀ = 0.197 × 4 / 2 = <b>0.39 year ≈ 4.7 months</b> · t₉₀ = 0.848 × 4 / 2 = <b>1.70 years</b></div></div>
+<div class="c wt"><p>If the base of the same layer were impervious (single drainage, H<sub>dr</sub> = 4 m), every time would be <b>four times</b> longer: t₉₀ ≈ 6.8 years.</p></div></div></div></section>
+
+<section class="slide d" data-t="Homework"><div class="in"><span class="tag">Practice</span><h2>Homework assignment</h2>
+<div class="g"><div class="c"><h3>Problem 1</h3><p>A lab specimen 25 mm thick (double drainage) reaches 50% consolidation in 12 min. Find c<sub>v</sub>.</p><button class="btn" data-show>Show answer</button><div class="rev">H<sub>dr</sub> = 1.25 cm → c<sub>v</sub> = 0.197 × 1.5625 / 12 = <b>0.0257 cm²/min</b></div></div>
+<div class="c wt"><h3>Problem 2</h3><p>For U = 40%, find T<sub>v</sub>.</p><button class="btn" data-show>Show answer</button><div class="rev">T<sub>v</sub> = π/4 × 0.40² = <b>0.126</b></div></div>
+<div class="c ms"><h3>Problem 3</h3><p>The lab test above took 12 min for 50%. How long for a 5 m field layer, drained top and bottom?</p><button class="btn" data-show>Show answer</button><div class="rev">Ratio (250 / 1.25)² = 40 000 → 480 000 min ≈ <b>333 days</b></div></div></div></div></section>
+
+<section class="slide l" data-t="References"><div class="in"><h2>References and further reading</h2><ol class="ref">
+<li>Prof. Sree. <i>Soil Mechanics, Unit 10: Consolidation Theory, Terzaghi's 1D Consolidation and Oedometer Theory</i>. Lecture slides, Ajou University in Tashkent.</li>
+<li>Terzaghi, K. (1925). <i>Erdbaumechanik auf bodenphysikalischer Grundlage</i>. Vienna: Deuticke.</li>
+<li>IS 2720 (Part 15): Determination of consolidation properties. ASTM D2435.</li>
+<li>Taylor, D. W. (1948). <i>Fundamentals of Soil Mechanics</i>. Wiley.</li></ol></div></section>
+
+<section class="slide d" data-t="Learning lab"><div class="in"><h2>Interactive learning lab</h2><div id="quiz"></div></div></section>
+</main>
+<div id="menu" role="menu"></div>
+<nav id="bar" aria-label="Presentation controls">
+<a href="index.html" title="Back to The Soil Lab">⛰ Soil Lab</a><button onclick="go(i-1)" aria-label="Previous slide">◀</button><span id="num">1 / 1</span><button onclick="go(i+1)" aria-label="Next slide">▶</button>
+<button onclick="menu.classList.toggle('open')">☰ Slides</button><button class="hide-s" onclick="fs()">⛶ Full</button>
+<button class="hide-s" onclick="snd=!snd;this.textContent='Sound '+(snd?'on':'off')">Sound off</button><a class="hide-s" href="soil-calculator.html">🧮 Calculator</a><span class="sp"></span>
+<button onclick="narr()">🔊 Narrate</button><span id="nar"><button onclick="speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()" aria-label="Pause or resume">⏯</button><button onclick="stopN()" aria-label="Stop">■</button>
+<select id="vs" aria-label="Voice"></select><input id="sp" type="range" min=".6" max="1.4" step=".1" value="1" aria-label="Speed"></span>
+<a href="11-shear-strength-and-earth-pressure.html">Next unit →</a></nav>
+<script src="assets/deck.js"></script>
+<script>const uz=(Z,T)=>{let s=0;for(let m=0;m<60;m++){const M=Math.PI*(2*m+1)/2;s+=2/M*Math.sin(M*Z)*Math.exp(-M*M*T)}return s},Uav=T=>{if(T<=0)return 0;let s=0;for(let m=0;m<60;m++){const M=Math.PI*(2*m+1)/2;s+=2/(M*M)*Math.exp(-M*M*T)}return 1-s};
+const tvOf=U=>U<60?Math.PI/4*(U/100)**2:1.781-.933*Math.log10(100-U);
+function iso(){const T=(+$('#tv').value/100)**2*1.5;$('#otv').textContent=T.toFixed(3);const X=v=>50+v*280,Y=z=>20+z/2*250;let s=`<rect x="50" y="20" width="280" height="250" fill="#fffaf3" stroke="#bba"/><path d="M50 20H330M50 270H330" stroke="#5DB4DB" stroke-width="5"/><text x="190" y="14" font-size="10" text-anchor="middle" fill="#3F86A8">drainage boundary (sand)</text><text x="190" y="285" font-size="10" text-anchor="middle" fill="#3F86A8">drainage boundary (sand)</text>`;
+[0,.5,1].forEach(v=>s+=`<text x="${X(v)}" y="298" font-size="10" text-anchor="middle" fill="#7a6650">${v}</text>`);s+=`<text x="40" y="${Y(1)+4}" font-size="10" text-anchor="end" fill="#7a6650">H/2</text>`;
+[.005,.02,.05,.1,.2,.3,.5,.8].forEach(t=>{const p=[];for(let z=0;z<=2.0001;z+=.04)p.push(X(t?uz(z,t):1)+','+Y(z));s+=`<polyline points="${p.join(' ')}" fill="none" stroke="#C9B79E" stroke-width="1"/>`});
+const p=[];for(let z=0;z<=2.0001;z+=.02)p.push(X(T>0?Math.max(0,uz(z,T)):(z>0&&z<2?1:0))+','+Y(z));s+=`<polyline points="${p.join(' ')}" fill="${'#5DB4DB33'}" stroke="#3F86A8" stroke-width="3"/><text x="330" y="${Y(1)}" font-size="10" text-anchor="end" fill="#7a6650">u / u₀ →</text>`;$('#iso').innerHTML=s;
+const U=Uav(T);$('#ires').innerHTML=`<div><small>Average degree of consolidation</small><b>U = ${(U*100).toFixed(1)}%</b></div><div><small>Pore pressure at mid-depth</small><b>${(T>0?uz(1,T):1).toFixed(2)} u₀</b></div>`}
+$('#tv').oninput=iso;iso();
+function tc(){const cv=+$('#cv').value,H=+$('#hh').value,d=+$('#dr').value,U=+$('#uu').value;$('#ouu').textContent=U+'%';const Hd=H/d,T=tvOf(U),t=T*Hd*Hd/cv;
+$('#tout').innerHTML=`<div class="res"><div><small>H<sub>dr</sub></small><b>${fx(Hd,2)} m</b></div><div><small>T<sub>v</sub></small><b>${fx(T,3)}</b></div><div><small>Time</small><b>${t<1?fx(t*12,1)+' months':fx(t,2)+' years'}</b></div></div><p class="cap">t = T<sub>v</sub> · H<sub>dr</sub>² / c<sub>v</sub> = ${fx(T,3)} × ${fx(Hd,2)}² / ${cv}</p>`}
+['cv','hh','dr','uu'].forEach(k=>$('#'+k).oninput=tc);tc();
+quiz('#quiz',[['Terzaghi’s theory assumes the soil is…',['fully saturated','dry','partly saturated','frozen'],0,'All voids are filled with water.'],['The coefficient of consolidation equals…',['k / (mv·γw)','mv·γw / k','k·mv','Cc / e₀'],0,'cv = k/(mv γw).'],['For a layer drained top and bottom, Hdr is…',['H/2','H','2H','H/4'],0,'Water travels at most half the thickness.'],['Tv for 50% consolidation is…',['0.197','0.848','1.0','0.5'],0,'Tv50 = π/4 × 0.5² = 0.196 ≈ 0.197.'],['Taylor’s method uses a plot of dial reading against…',['√t','log t','t²','e'],0,'With the 1.15 factor to find t90.'],['In the oedometer, each load increment is usually…',['double the previous one','half the previous one','the same','ten times the previous one'],0,'0.1, 0.2, 0.5, 1, 2, 4, 8 kg/cm².']]);
+</script>
+</body></html>

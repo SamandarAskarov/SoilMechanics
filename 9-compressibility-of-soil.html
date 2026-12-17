@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compressibility of Soil – Soil Mechanics, Unit 9 · The Soil Lab</title>
+<meta name="description" content="Interactive Soil Mechanics presentation: Compressibility of Soil.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B140F'/%3E%3Cpath d='M8 30q12-6 24 0t24 0v8H8z' fill='%23F2CD8E'/%3E%3Cpath d='M8 38q12-5 24 0t24 0v9H8z' fill='%23D9793B'/%3E%3Cpath d='M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z' fill='%236B3E22'/%3E%3Cpath d='M32 29V15' stroke='%239DC45F' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z' fill='%239DC45F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css"></head>
+<body>
+<div id="prog"></div><main id="deck">
+<section class="slide d" data-t="Title"><div class="in hero">
+<p class="kicker">Soil Mechanics · Unit 9 · Settlement</p>
+<h1>Compressibility of Soil</h1>
+<p class="sub">Why buildings sink, and how much.</p>
+<p>Elastic settlement versus consolidation, the three stages of compression and the settlement equations.<br><span class="cap">Сжимаемость грунтов · Gruntning siqiluvchanligi</span></p>
+<p><button class="btn" onclick="go(1)">Begin the unit →</button></p></div></section>
+
+<section class="slide l" data-t="Why soil compresses"><div class="in"><span class="tag">Introduction</span><h2>Why does soil compress?</h2>
+<p class="lead"><b>Compressibility</b> is the property of soil that causes a <b>decrease in volume</b> under compressive force. It can come from three causes:</p>
+<div class="g"><div class="c"><h3>1. Compression of solids and water</h3><p>Negligible: grains and water are almost incompressible at the stresses used in soil engineering.</p></div>
+<div class="c"><h3>2. Compression and expulsion of air</h3><p>Rapid; only in dry and partially saturated soils.</p></div>
+<div class="c wt"><h3>3. Expulsion of water from the voids</h3><p>The main cause in saturated soils. This is <b>consolidation</b>.</p></div></div>
+<p class="q">Like squeezing a saturated sponge: the volume falls because particles roll and slide into closer packing as water escapes, not because the grains themselves shrink.</p></div></section>
+
+<section class="slide d" data-t="Settlement"><div class="in"><span class="tag">Settlement</span><h2>Settlement of a structure</h2>
+<p><b>Settlement</b> is the vertical downward movement of a structure caused by the volume decrease of the soil beneath it. Studying consolidation lets us forecast both <b>how much</b> and <b>how fast</b>.</p>
+<span class="eq" style="font-size:1.15rem"><b>S<sub>total</sub> = S<sub>i</sub> + S<sub>c</sub> + S<sub>s</sub></b></span>
+<div class="g"><div class="c"><h3>S<sub>i</sub> · immediate (elastic)</h3><p>Happens as the load is applied, by distortion at constant volume in saturated clay, or by compression of sands. Calculated with elastic theory.</p></div>
+<div class="c wt"><h3>S<sub>c</sub> · primary consolidation</h3><p>Time-dependent, as excess pore water drains out. Dominant in saturated clays.</p></div>
+<div class="c ms"><h3>S<sub>s</sub> · secondary compression</h3><p>Slow creep after the excess pore pressure has gone. Important in organic soils and peat.</p></div></div>
+<p class="cap">Compression by expelling air with rolling or tamping is <b>compaction</b> (Unit 5), not consolidation.</p></div></section>
+
+<section class="slide l" data-t="Spring analogy"><div class="in"><span class="tag">Interactive model</span><h2>Terzaghi's spring analogy</h2>
+<p>A cylinder of water with a spring (the soil skeleton) and a piston with a small hole (permeability). Apply a load, then let time pass.</p>
+<div class="g2" style="align-items:center"><svg class="fig" id="spr" viewBox="0 0 300 300" style="max-width:320px" role="img" aria-label="Piston, spring and water model"></svg>
+<div><div class="ctl"><label for="tt">Time after loading</label><input type="range" id="tt" min="0" max="100" value="0"><output id="ott"></output></div><div class="res" id="sres"></div><p id="stx"></p></div></div></div></section>
+
+<section class="slide d" data-t="Three stages"><div class="in"><span class="tag">Stages</span><h2>Initial, primary and secondary consolidation</h2>
+<div class="g2" style="align-items:center"><div>
+<div class="c"><h3>1. Initial consolidation</h3><p>Immediately after loading: air is expelled and compressed in partially saturated soil; in saturated soil it is due mainly to compression of solid particles.</p></div>
+<div class="c wt"><h3>2. Primary consolidation</h3><p>All the applied pressure is first taken by the water as <b>excess pore water pressure</b>. Water flows out, load transfers to the solids and <b>effective stress rises</b>. Slow in clays, quick in sands.</p></div>
+<div class="c ms"><h3>3. Secondary consolidation</h3><p>Continues very slowly after excess pore pressure has dissipated, due to plastic readjustment of particles and adsorbed water. Small in most inorganic soils.</p></div></div>
+<svg class="fig" viewBox="0 0 340 240" role="img" aria-label="Settlement against log time"><path d="M40 20V210H330" stroke="#B9A48D" fill="none"/><path d="M40 40C70 42 80 46 100 55S160 140 200 165S270 180 330 190" stroke="#D9793B" stroke-width="3" fill="none"/>
+<path d="M40 30V55" stroke="#F2CD8E" stroke-width="2"/><text x="48" y="36" font-size="11" fill="#F2CD8E">initial</text><text x="140" y="105" font-size="11" fill="#5DB4DB">primary</text><text x="250" y="168" font-size="11" fill="#9DC45F">secondary</text><text x="185" y="228" font-size="11" text-anchor="middle" fill="#B9A48D">log time →</text><text x="20" y="120" font-size="11" fill="#B9A48D" transform="rotate(-90 20 120)" text-anchor="middle">settlement ↓</text></svg></div></div></section>
+
+<section class="slide l" data-t="Elastic settlement"><div class="in"><span class="tag">Immediate settlement</span><h2>Elastic (immediate) settlement</h2>
+<span class="eq" style="font-size:1.15rem"><b>S<sub>i</sub> = q · B · (1 − μ²) · I<sub>f</sub> / E<sub>s</sub></b></span>
+<p>q = net contact pressure, B = width, μ = Poisson's ratio, E<sub>s</sub> = modulus of elasticity of soil, I<sub>f</sub> = influence factor for shape and rigidity.</p>
+<div class="g2"><table class="t"><tr><th>Footing</th><th>I<sub>f</sub> (centre, flexible)</th><th>Rigid</th></tr><tr><td>Circle</td><td>1.00</td><td>0.79</td></tr><tr><td>Square</td><td>1.12</td><td>0.82</td></tr><tr><td>Rectangle L/B = 2</td><td>1.53</td><td>1.12</td></tr></table>
+<table class="t"><tr><th>Soil</th><th>E<sub>s</sub> (MPa)</th><th>μ</th></tr><tr><td>Soft clay</td><td>2 – 15</td><td>0.4 – 0.5</td></tr><tr><td>Stiff clay</td><td>15 – 50</td><td>0.2 – 0.4</td></tr><tr><td>Loose sand</td><td>10 – 25</td><td>0.2 – 0.4</td></tr><tr><td>Dense sand</td><td>50 – 80</td><td>0.3 – 0.45</td></tr></table></div>
+<div class="c"><p><b>Example:</b> flexible square footing B = 2 m, q = 150 kPa, E<sub>s</sub> = 20 MPa, μ = 0.3.</p><button class="btn" data-show>Compute S<sub>i</sub></button><div class="rev">150 × 2 × (1 − 0.09) × 1.12 / 20 000 = <b>0.0153 m ≈ 15 mm</b> at the centre.</div></div></div></section>
+
+<section class="slide d" data-t="Compressibility parameters"><div class="in"><span class="tag">Parameters</span><h2>The e – log σ′ curve and its parameters</h2>
+<div class="g2" style="align-items:center"><svg class="fig" viewBox="0 0 340 250" role="img" aria-label="Void ratio against log effective stress"><path d="M40 20V220H330" stroke="#B9A48D" fill="none"/>
+<path d="M50 50C90 56 120 62 150 75C175 90 200 115 320 200" stroke="#D9793B" stroke-width="3" fill="none"/><path d="M320 200C260 185 200 175 150 168" stroke="#5DB4DB" stroke-width="2.5" fill="none" stroke-dasharray="6 4"/>
+<path d="M160 80V220" stroke="#F2CD8E" stroke-dasharray="3 3"/><text x="165" y="214" font-size="11" fill="#F2CD8E">σ′c</text><text x="60" y="44" font-size="11" fill="#D9793B">recompression (Cr)</text><text x="230" y="130" font-size="11" fill="#D9793B">virgin line (Cc)</text><text x="160" y="160" font-size="11" fill="#5DB4DB">unloading</text>
+<text x="185" y="240" font-size="11" text-anchor="middle" fill="#B9A48D">log σ′</text><text x="22" y="120" font-size="11" fill="#B9A48D" transform="rotate(-90 22 120)" text-anchor="middle">void ratio e</text></svg>
+<div><ul><li>Coefficient of compressibility: <span class="f">a<sub>v</sub> = −Δe / Δσ′</span></li><li>Coefficient of volume change: <span class="f">m<sub>v</sub> = a<sub>v</sub> / (1 + e₀)</span></li><li><b>Compression index</b>: <span class="f">C<sub>c</sub> = Δe / log(σ′₂ / σ′₁)</span> on the straight virgin line</li><li>Recompression (swell) index C<sub>r</sub> ≈ C<sub>c</sub>/5 to C<sub>c</sub>/10</li><li>Skempton: <span class="f">C<sub>c</sub> ≈ 0.009 (LL − 10)</span> for undisturbed clays of low to medium sensitivity</li></ul></div></div></div></section>
+
+<section class="slide l" data-t="NC and OC clays"><div class="in"><span class="tag">Stress history</span><h2>Normally and over-consolidated clays</h2>
+<p>The <b>preconsolidation pressure σ′<sub>c</sub></b> is the largest effective stress the clay has ever carried (found from the e–log σ′ curve by Casagrande's construction).</p>
+<span class="eq"><b>OCR = σ′<sub>c</sub> / σ′₀</b></span>
+<div class="g2"><div class="c"><h3>Normally consolidated (OCR = 1)</h3><p>Never loaded more than today. Any new load moves along the steep <b>virgin line</b>: large settlement.</p></div>
+<div class="c wt"><h3>Over-consolidated (OCR &gt; 1)</h3><p>Once loaded more heavily (eroded overburden, glacier, dried crust). Reloading follows the flat recompression line until σ′<sub>c</sub>: much smaller settlement.</p></div></div></div></section>
+
+<section class="slide d" data-t="Settlement calculator"><div class="in"><span class="tag">Interactive tool</span><h2>Consolidation settlement calculator</h2>
+<div class="g2" style="align-items:start"><div class="panel" id="scin"></div><div id="scout"></div></div></div></section>
+
+<section class="slide l" data-t="Worked example"><div class="in"><span class="tag">Worked example</span><h2>Settlement of a clay layer</h2>
+<p>A normally consolidated clay layer is <b>4 m</b> thick with e₀ = <b>1.0</b> and LL = <b>45%</b>. At its mid-depth σ′₀ = <b>80 kPa</b>; a new building adds Δσ = <b>60 kPa</b>.</p>
+<div class="g"><div class="c"><p><b>Step 1 · Cc</b></p><button class="btn" data-show>Show</button><div class="rev">C<sub>c</sub> = 0.009 × (45 − 10) = <b>0.315</b></div></div>
+<div class="c wt"><p><b>Step 2 · settlement</b></p><button class="btn" data-show>Show</button><div class="rev">S<sub>c</sub> = 0.315 × 4 / 2 × log(140 / 80) = 0.63 × 0.243 = <b>0.153 m ≈ 153 mm</b></div></div>
+<div class="c ms"><p><b>Step 3 · how long?</b></p><p>That question needs Terzaghi's theory and c<sub>v</sub>: Unit 10.</p></div></div></div></section>
+
+<section class="slide d" data-t="Homework"><div class="in"><span class="tag">Practice</span><h2>Homework assignment</h2>
+<div class="g"><div class="c"><h3>Problem 1</h3><p>e drops from 0.92 to 0.86 when σ′ rises from 100 to 200 kPa. Find Cc and a<sub>v</sub>.</p><button class="btn" data-show>Show answer</button><div class="rev">C<sub>c</sub> = 0.06 / log 2 = <b>0.199</b> · a<sub>v</sub> = 0.06 / 100 = <b>6 × 10⁻⁴ m²/kN</b></div></div>
+<div class="c wt"><h3>Problem 2</h3><p>m<sub>v</sub> = 4 × 10⁻⁴ m²/kN, H = 5 m, Δσ = 50 kPa. Settlement?</p><button class="btn" data-show>Show answer</button><div class="rev">S = m<sub>v</sub> H Δσ = 4 × 10⁻⁴ × 5 × 50 = <b>0.10 m</b></div></div>
+<div class="c ms"><h3>Problem 3</h3><p>σ′<sub>c</sub> = 150 kPa, σ′₀ = 60 kPa. OCR? NC or OC?</p><button class="btn" data-show>Show answer</button><div class="rev">OCR = <b>2.5</b> → over-consolidated</div></div></div></div></section>
+
+<section class="slide l" data-t="References"><div class="in"><h2>References and further reading</h2><ol class="ref">
+<li>Prof. Sree. <i>Soil Mechanics, Unit 9: Compressibility of Soil</i>. Lecture slides, Ajou University in Tashkent.</li>
+<li>Skempton, A. W. (1944). Notes on the compressibility of clays. <i>Quarterly Journal of the Geological Society</i>, 100.</li>
+<li>Bowles, J. E. <i>Foundation Analysis and Design</i>. McGraw-Hill.</li>
+<li>Arora, K. R. <i>Soil Mechanics and Foundation Engineering</i>. Standard Publishers, Delhi.</li></ol></div></section>
+
+<section class="slide d" data-t="Learning lab"><div class="in"><h2>Interactive learning lab</h2><div id="quiz"></div></div></section>
+</main>
+<div id="menu" role="menu"></div>
+<nav id="bar" aria-label="Presentation controls">
+<a href="index.html" title="Back to The Soil Lab">⛰ Soil Lab</a><button onclick="go(i-1)" aria-label="Previous slide">◀</button><span id="num">1 / 1</span><button onclick="go(i+1)" aria-label="Next slide">▶</button>
+<button onclick="menu.classList.toggle('open')">☰ Slides</button><button class="hide-s" onclick="fs()">⛶ Full</button>
+<button class="hide-s" onclick="snd=!snd;this.textContent='Sound '+(snd?'on':'off')">Sound off</button><a class="hide-s" href="soil-calculator.html">🧮 Calculator</a><span class="sp"></span>
+<button onclick="narr()">🔊 Narrate</button><span id="nar"><button onclick="speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()" aria-label="Pause or resume">⏯</button><button onclick="stopN()" aria-label="Stop">■</button>
+<select id="vs" aria-label="Voice"></select><input id="sp" type="range" min=".6" max="1.4" step=".1" value="1" aria-label="Speed"></span>
+<a href="10-consolidation-theory.html">Next unit →</a></nav>
+<script src="assets/deck.js"></script>
+<script>function sp(){const t=+$('#tt').value/100,U=1-Math.exp(-4*t),uw=100*(1-U),sk=100*U;$('#ott').textContent=t==0?'0 (just loaded)':Math.round(t*100)+'%';
+const top=60+U*50,h=220-top;let coils='';const n=7;for(let k=0;k<=n;k++){const y=top+20+k*(h-30)/n;coils+=`${k%2?190:110},${y} `}
+$('#spr').innerHTML=`<rect x="80" y="30" width="140" height="230" fill="none" stroke="#7a6650" stroke-width="3"/><rect x="83" y="${top}" width="134" height="${257-top}" fill="#5DB4DB" fill-opacity="${.25+.5*(1-U)}"/>
+<rect x="80" y="${top-12}" width="140" height="12" fill="#8a6a46"/><path d="M150 ${top-12}V10" stroke="#A4501C" stroke-width="5"/><path d="M142 20l8 -12 8 12" fill="none"/><text x="160" y="22" font-size="13" fill="#A4501C">load 100</text>
+<polyline points="150,${top} ${coils} 150,257" fill="none" stroke="#2A1D13" stroke-width="3"/>${U<.98?`<path d="M150 ${top-12}v-4" stroke="#5DB4DB"/><circle cx="160" cy="${top-20}" r="3" fill="#5DB4DB" opacity="${1-U}"/>`:''}`;
+$('#sres').innerHTML=`<div><small>Pore water carries</small><b>u = ${uw.toFixed(0)}</b></div><div><small>Spring (soil) carries</small><b>σ′ = ${sk.toFixed(0)}</b></div><div><small>Degree of consolidation</small><b>U = ${(U*100).toFixed(0)}%</b></div>`;
+$('#stx').innerHTML=t==0?'At the instant of loading the water takes <b>all</b> the load: the spring has not moved.':U>.98?'Excess pore pressure has gone; the soil skeleton carries the whole load. <b>Primary consolidation is complete.</b>':'Water escapes through the small hole; the piston sinks and the spring picks up the load.'}
+$('#tt').oninput=sp;sp();
+const SI=[['H','Layer thickness H (m)',4],['e0','Initial void ratio e₀',1.0],['Cc','Compression index Cc',.315],['Cr','Recompression index Cr',.05],['s0','σ′₀ at mid-layer (kPa)',80],['ds','Added stress Δσ (kPa)',60],['sc','Preconsolidation σ′c (kPa)',80]];
+$('#scin').innerHTML=SI.map(f=>`<div class="ctl"><label>${f[1]}</label><input class="ins" data-s="${f[0]}" type="number" step="any" value="${f[2]}"><span></span></div>`).join('');
+function sc(){const v={};document.querySelectorAll('[data-s]').forEach(x=>v[x.dataset.s]=+x.value);const f=v.s0+v.ds,k=v.H/(1+v.e0);let S,how;
+if(v.sc<=v.s0*1.0001){S=v.Cc*k*Math.log10(f/v.s0);how=`Normally consolidated (OCR = ${fx(v.sc/v.s0,2)}):<br>S = Cc·H/(1+e₀)·log(σ′f/σ′₀) = ${v.Cc} × ${fx(k,3)} × log(${fx(f,1)}/${v.s0})`}
+else if(f<=v.sc){S=v.Cr*k*Math.log10(f/v.s0);how=`Over-consolidated, σ′f ≤ σ′c: only recompression.<br>S = Cr·H/(1+e₀)·log(σ′f/σ′₀) = ${v.Cr} × ${fx(k,3)} × log(${fx(f,1)}/${v.s0})`}
+else{S=k*(v.Cr*Math.log10(v.sc/v.s0)+v.Cc*Math.log10(f/v.sc));how=`Over-consolidated, σ′f > σ′c: recompression to σ′c, then the virgin line.<br>S = H/(1+e₀)·[Cr·log(σ′c/σ′₀) + Cc·log(σ′f/σ′c)]`}
+$('#scout').innerHTML=`<div class="res"><div><small>Final stress σ′f</small><b>${fx(f,1)} kPa</b></div><div><small>OCR</small><b>${fx(Math.max(v.sc,v.s0)/v.s0,2)}</b></div><div><small>Settlement</small><b>${fx(S*1000,1)} mm</b></div></div><p>${how}</p><p class="cap">Tip: set σ′c higher than σ′₀ to see how much less an over-consolidated clay settles.</p>`}
+document.querySelectorAll('[data-s]').forEach(x=>x.oninput=sc);sc();
+quiz('#quiz',[['In a saturated soil, compression is mainly due to…',['expulsion of water from the voids','compression of solid grains','compression of water','chemical reactions'],0,'That process is consolidation.'],['Just after a load is applied to a saturated clay, the load is carried by…',['the pore water','the soil skeleton','the air','nobody'],0,'Excess pore pressure equals the applied stress at t = 0.'],['Secondary consolidation happens…',['after excess pore pressure has dissipated','before any load is applied','only in sands','instantly'],0,'It is slow creep.'],['Skempton’s formula for Cc is…',['0.009(LL − 10)','0.73(LL − 20)','LL − PL','0.5 LL'],0,'For undisturbed clays.'],['A clay with OCR = 1 is…',['normally consolidated','over-consolidated','under-consolidated by definition','not a clay'],0,'Present stress equals the maximum past stress.'],['Elastic settlement is calculated with…',['Es and Poisson’s ratio','Cc and e₀','cv and t','k and i'],0,'Si = qB(1 − μ²)If/Es.']]);
+</script>
+</body></html>

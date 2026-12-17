@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shear Strength & Lateral Earth Pressure – Soil Mechanics, Unit 11 · The Soil Lab</title>
+<meta name="description" content="Interactive Soil Mechanics presentation: Shear Strength & Lateral Earth Pressure.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B140F'/%3E%3Cpath d='M8 30q12-6 24 0t24 0v8H8z' fill='%23F2CD8E'/%3E%3Cpath d='M8 38q12-5 24 0t24 0v9H8z' fill='%23D9793B'/%3E%3Cpath d='M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z' fill='%236B3E22'/%3E%3Cpath d='M32 29V15' stroke='%239DC45F' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z' fill='%239DC45F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css"></head>
+<body>
+<div id="prog"></div><main id="deck">
+<section class="slide d" data-t="Title"><div class="in hero">
+<p class="kicker">Soil Mechanics · Unit 11 · Strength and retaining walls</p>
+<h1>Shear Strength &amp; Earth Pressure</h1>
+<p class="sub">How strong is soil, and how hard does it push on a wall?</p>
+<p>Mohr–Coulomb failure, the direct shear and triaxial tests, and Rankine's active and passive pressures.<br><span class="cap">Прочность грунта на сдвиг и боковое давление · Siljishga mustahkamlik va yon bosim</span></p>
+<p><button class="btn" onclick="go(1)">Begin the unit →</button></p></div></section>
+
+<section class="slide l" data-t="Shear strength"><div class="in"><span class="tag">Introduction</span><h2>What is shear strength?</h2>
+<p class="lead">The <b>shear strength</b> of soil is its ability to resist <b>sliding along internal surfaces</b> within the mass. It is one of the most important, and most debated, engineering properties of soil.</p>
+<div class="g"><div class="c"><h3>Slopes and dams</h3><p>Stability of cuts, earth-dam slopes and natural hillsides.</p></div><div class="c wt"><h3>Foundations</h3><p>Bearing capacity: soil under a footing fails in shear.</p></div><div class="c ms"><h3>Retaining structures</h3><p>Earth pressure on walls depends on the soil's strength.</p></div></div>
+<p>Soils fail in <b>shear</b>, not by crushing of grains: even a sample loaded only in compression fails along an inclined plane.</p></div></section>
+
+<section class="slide d" data-t="Mohr–Coulomb"><div class="in"><span class="tag">Failure criterion</span><h2>The Mohr–Coulomb strength law</h2>
+<span class="eq" style="font-size:1.25rem"><b>τ<sub>f</sub> = c + σ · tan φ</b> &nbsp;&nbsp;·&nbsp;&nbsp; effective: <b>τ<sub>f</sub> = c′ + σ′ · tan φ′</b></span>
+<div class="g"><div class="c"><h3>c · cohesion</h3><p>Strength at zero normal stress: the intercept. From clay minerals and cementation.</p></div><div class="c wt"><h3>φ · angle of shearing resistance</h3><p>The slope: friction and interlocking between grains.</p></div><div class="c ms"><h3>σ · normal stress</h3><p>More confinement, more strength, for frictional soils.</p></div></div>
+<table class="t"><tr><th>Soil</th><th>c′ (kPa)</th><th>φ′</th></tr><tr><td>Loose sand</td><td>0</td><td>28° – 32°</td></tr><tr><td>Dense sand</td><td>0</td><td>35° – 45°</td></tr><tr><td>Normally consolidated clay</td><td>≈ 0</td><td>20° – 30°</td></tr><tr><td>Saturated clay, undrained</td><td>c<sub>u</sub></td><td>φ<sub>u</sub> = 0</td></tr></table></div></section>
+
+<section class="slide l" data-t="Test methods"><div class="in"><span class="tag">Testing</span><h2>Methods of determining c and φ</h2>
+<div class="g2"><div class="c"><h3>Laboratory</h3><p>(a) Direct (box) shear test<br>(b) Triaxial compression test<br>(also unconfined compression for clays)</p></div><div class="c wt"><h3>Field</h3><p>Vane shear test, or indirect methods (SPT, CPT correlations).</p></div></div>
+<div class="g2"><div class="c ms"><h3>Soil in situ</h3><p>The choice depends on soil type and the accuracy needed. Laboratory tests are fine if <b>undisturbed samples</b> can be taken from the stratum.</p></div>
+<div class="c"><h3>Compacted fills</h3><p>Fills still to be built (embankments) are tested in the lab on <b>remoulded</b> samples at the proposed density and water content. Existing fills may need lab or field tests.</p></div></div></div></section>
+
+<section class="slide d" data-t="Direct shear test"><div class="in"><span class="tag">Laboratory</span><h2>The direct shear test</h2>
+<div class="g2" style="align-items:center"><svg class="fig" viewBox="0 0 340 220" role="img" aria-label="Direct shear box"><rect x="70" y="60" width="160" height="60" fill="none" stroke="#F3E9DC" stroke-width="3"/><rect x="100" y="120" width="160" height="60" fill="none" stroke="#F3E9DC" stroke-width="3"/>
+<rect x="104" y="74" width="122" height="98" fill="#9C5B3B"/><rect x="104" y="64" width="122" height="10" fill="#C9B79E"/><rect x="104" y="172" width="122" height="8" fill="#C9B79E"/><path d="M60 120H280" stroke="#F2CD8E" stroke-dasharray="6 4"/>
+<path d="M165 10V58" stroke="#D9793B" stroke-width="4"/><path d="M157 46l8 12 8-12z" fill="#D9793B"/><text x="176" y="30" fill="#D9793B" font-size="13">N (constant)</text><path d="M300 150H264" stroke="#5DB4DB" stroke-width="4"/><path d="M274 142l-12 8 12 8z" fill="#5DB4DB"/><text x="282" y="140" fill="#5DB4DB" font-size="13">T</text><text x="62" y="114" fill="#F2CD8E" font-size="11">shear plane</text></svg>
+<div><ul><li>A square box split horizontally at mid-height; the sample sits between grilles and porous stones.</li><li>Box usually <b>6 × 6 cm</b>, sample <b>2 cm</b> thick; <b>30 × 30 cm</b>, 15 cm thick for gravelly soils.</li><li>Apply a constant normal load N, then shear at a constant rate of strain until failure.</li><li>σ = N / A and τ<sub>f</sub> = T<sub>max</sub> / A. Repeat with 3 or more identical samples at different N.</li><li>Plot τ<sub>f</sub> against σ: the best straight line gives <b>c</b> (intercept) and <b>φ</b> (slope).</li></ul></div></div></div></section>
+
+<section class="slide l" data-t="Direct shear lab"><div class="in"><span class="tag">Interactive tool</span><h2>Direct shear lab: find c and φ</h2>
+<div class="g2" style="align-items:start"><div><p>Box 6 × 6 cm (A = 36 cm²). Enter the normal load and the peak shear load of each test.</p><table class="t" id="dtab"></table></div><div><svg class="fig" id="dcv" viewBox="0 0 380 260" role="img" aria-label="Shear strength envelope"></svg><div class="res" id="dres"></div></div></div></div></section>
+
+<section class="slide d" data-t="Triaxial test"><div class="in"><span class="tag">Laboratory</span><h2>The triaxial compression test</h2>
+<p>A cylindrical sample sealed in a rubber membrane is surrounded by fluid at <b>cell pressure σ₃</b>, then loaded axially until it fails. Although only compressive load is applied, the sample <b>fails in shear</b> on an inclined plane. Three or more identical samples are tested.</p>
+<div class="g"><div class="c"><h3>UU · unconsolidated undrained</h3><p>Quick; no drainage at any stage. Gives c<sub>u</sub> for short-term stability.</p></div><div class="c wt"><h3>CU · consolidated undrained</h3><p>Consolidate under σ₃, then shear without drainage, measuring pore pressure.</p></div><div class="c ms"><h3>CD · consolidated drained</h3><p>Drainage allowed throughout; slow. Gives c′, φ′ for long-term stability.</p></div></div>
+<span class="eq"><b>σ₁ = σ₃ · tan²(45° + φ/2) + 2c · tan(45° + φ/2)</b> &nbsp;·&nbsp; failure plane at <b>θ = 45° + φ/2</b> to the horizontal</span></div></section>
+
+<section class="slide l" data-t="Mohr circle lab"><div class="in"><span class="tag">Interactive tool</span><h2>Mohr circle lab: safe or failing?</h2>
+<div class="g2" style="align-items:start"><div>
+<div class="ctl"><label for="m3">Cell pressure σ₃ (kPa)</label><input type="range" id="m3" min="0" max="300" step="5" value="100"><output id="om3"></output></div>
+<div class="ctl"><label for="m1">Axial stress σ₁ (kPa)</label><input type="range" id="m1" min="0" max="900" step="5" value="300"><output id="om1"></output></div>
+<div class="ctl"><label for="mc">Cohesion c (kPa)</label><input type="range" id="mc" min="0" max="80" value="10"><output id="omc"></output></div>
+<div class="ctl"><label for="mp">Friction angle φ (°)</label><input type="range" id="mp" min="0" max="45" value="30"><output id="omp"></output></div><div id="mout"></div></div>
+<svg class="fig" id="mcv" viewBox="0 0 400 240" role="img" aria-label="Mohr circle and failure envelope"></svg></div></div></section>
+
+<section class="slide d" data-t="Advantages"><div class="in"><span class="tag">Comparison</span><h2>Triaxial vs direct shear</h2>
+<div class="g2"><div><h3>Advantages of the triaxial test</h3><table class="t" style="font-size:.88rem"><tr><td>Uniform stress distribution</td><td>Cell pressure and axial load spread evenly</td></tr><tr><td>Accurate volume change</td><td>Sealed cell and drainage lines</td></tr><tr><td>Complete stress state known</td><td>Principal stresses at every stage</td></tr><tr><td>Natural failure plane</td><td>Fails on the weakest inclined plane</td></tr><tr><td>Pore pressure measured</td><td>Drainage controlled: UU, CU, CD</td></tr><tr><td>Adaptable</td><td>Clays, silts, sands, gravels</td></tr></table></div>
+<div><h3>Advantages of the direct shear test</h3><table class="t" style="font-size:.88rem"><tr><td>Simple and fast</td><td>Cheaper, easier, quicker</td></tr><tr><td>Good for coarse soils</td><td>Sands and gravels drain quickly</td></tr><tr><td>Tests a chosen plane</td><td>A known weak seam or soil–structure interface</td></tr></table>
+<div class="c wt"><p><b>Its weakness:</b> the failure plane is forced, stresses on it are not uniform, and drainage and pore pressure cannot be controlled well.</p></div></div></div></div></section>
+
+<section class="slide l" data-t="Vane shear"><div class="in"><span class="tag">Field test</span><h2>The vane shear test</h2>
+<p>A four-bladed vane is pushed into soft clay and rotated; the maximum torque T gives the undrained shear strength directly, without taking a sample.</p>
+<span class="eq" style="font-size:1.1rem"><b>s<sub>u</sub> = T / [π D² (H/2 + D/6)]</b></span>
+<div class="g2"><div class="c"><p>D = vane diameter, H = vane height (both ends shearing). Ideal for <b>soft, sensitive clays</b> that would be disturbed by sampling.</p></div>
+<div class="c wt"><p><b>Example:</b> D = 50 mm, H = 100 mm, T = 30 N·m.</p><button class="btn" data-show>Find s<sub>u</sub></button><div class="rev">π × 0.05² × (0.05 + 0.00833) = 4.58 × 10⁻⁴ m³ → s<sub>u</sub> = 30 / 4.58 × 10⁻⁴ = <b>65.5 kPa</b></div></div></div></div></section>
+
+<section class="slide d" data-t="Retaining walls"><div class="in"><span class="tag">Lateral earth pressure</span><h2>Retaining walls</h2>
+<p>Structures built to retain vertical or nearly vertical banks of earth or other material are <b>retaining walls</b>. The soil behind them pushes sideways: the <b>lateral earth pressure</b>.</p>
+<div class="g"><div class="c"><h3>Gravity wall</h3><p>Mass concrete or masonry; its own weight resists the push. Low walls.</p></div>
+<div class="c wt"><h3>Cantilever wall</h3><p>A thin reinforced-concrete stem cast into a base slab, shaped like an <b>inverted T</b>; the soil on the heel helps stability. Must be well engineered.</p></div>
+<div class="c ms"><h3>Counterfort wall</h3><p>A cantilever wall stiffened by cross-walls; for heights above about 6–8 m.</p></div><div class="c"><h3>Sheet-pile wall</h3><p>Driven steel or concrete piles; waterfronts and excavations.</p></div></div>
+<p>Classical theories: <b>Coulomb (1776)</b>, a wedge analysis with wall friction, and <b>Rankine (1857)</b>, a stress-state analysis for a smooth vertical wall.</p></div></section>
+
+<section class="slide l" data-t="Active and passive"><div class="in"><span class="tag">Rankine theory</span><h2>At-rest, active and passive pressure</h2>
+<div class="g"><div class="c"><h3>At rest · K₀</h3><p>The wall does not move.</p><span class="eq">K₀ = 1 − sin φ′ &nbsp;(Jaky)</span></div>
+<div class="c wt"><h3>Active · K<sub>a</sub></h3><p>The wall moves slightly <b>away</b> from the soil; pressure drops to a minimum.</p><span class="eq">K<sub>a</sub> = (1 − sin φ)/(1 + sin φ) = tan²(45° − φ/2)</span></div>
+<div class="c ms"><h3>Passive · K<sub>p</sub></h3><p>The wall is pushed <b>into</b> the soil; resistance rises to a maximum after much larger movement.</p><span class="eq">K<sub>p</sub> = tan²(45° + φ/2) = 1 / K<sub>a</sub></span></div></div>
+<span class="eq"><b>p<sub>a</sub> = K<sub>a</sub> γ z − 2c√K<sub>a</sub></b> &nbsp;·&nbsp; cohesionless: <b>P<sub>a</sub> = ½ K<sub>a</sub> γ H²</b> acting at <b>H/3</b> above the base</span>
+<p>Always K<sub>a</sub> &lt; K₀ &lt; K<sub>p</sub>. For φ = 30°: K<sub>a</sub> = 0.333, K₀ = 0.5, K<sub>p</sub> = 3.0.</p></div></section>
+
+<section class="slide d" data-t="Wall pressure lab"><div class="in"><span class="tag">Interactive tool</span><h2>Rankine wall-pressure lab</h2>
+<div class="g2" style="align-items:start"><div>
+<div class="ctl"><label for="wh">Wall height H (m)</label><input type="range" id="wh" min="1" max="12" step=".5" value="6"><output id="owh"></output></div>
+<div class="ctl"><label for="wg">Unit weight γ (kN/m³)</label><input type="range" id="wg" min="14" max="22" step=".5" value="18"><output id="owg"></output></div>
+<div class="ctl"><label for="wp">φ (°)</label><input type="range" id="wp" min="0" max="45" value="30"><output id="owp"></output></div>
+<div class="ctl"><label for="wc">c (kPa)</label><input type="range" id="wc" min="0" max="40" value="0"><output id="owc"></output></div>
+<div class="ctl"><label for="wq">Surcharge q (kPa)</label><input type="range" id="wq" min="0" max="50" step="5" value="0"><output id="owq"></output></div><div class="res" id="wres"></div></div>
+<svg class="fig" id="wcv" viewBox="0 0 360 300" role="img" aria-label="Active pressure diagram on a retaining wall"></svg></div></div></section>
+
+<section class="slide l" data-t="Homework"><div class="in"><span class="tag">Practice</span><h2>Homework assignment</h2>
+<div class="g"><div class="c"><h3>Problem 1</h3><p>Direct shear on dry sand: σ = 100 kPa gives τ<sub>f</sub> = 70 kPa. Find φ (c = 0).</p><button class="btn" data-show>Show answer</button><div class="rev">φ = tan⁻¹(0.70) = <b>35°</b></div></div>
+<div class="c wt"><h3>Problem 2</h3><p>A 5 m smooth wall retains sand: γ = 18 kN/m³, φ = 30°. Find P<sub>a</sub> and where it acts.</p><button class="btn" data-show>Show answer</button><div class="rev">K<sub>a</sub> = 1/3 → P<sub>a</sub> = ½ × ⅓ × 18 × 25 = <b>75 kN/m</b> at <b>1.67 m</b> above the base</div></div>
+<div class="c ms"><h3>Problem 3</h3><p>Triaxial: c = 0, φ = 30°, σ₃ = 100 kPa. Find σ₁ at failure.</p><button class="btn" data-show>Show answer</button><div class="rev">σ₁ = 100 × tan² 60° = <b>300 kPa</b></div></div></div></div></section>
+
+<section class="slide d" data-t="References"><div class="in"><h2>References and further reading</h2><ol class="ref">
+<li>Prof. Sree. <i>Soil Mechanics: Shear Strength of Soil and Lateral Earth Pressure</i>. Lecture slides, Ajou University in Tashkent.</li>
+<li>Coulomb, C. A. (1776). Essai sur une application des règles de maximis et minimis à quelques problèmes de statique relatifs à l'architecture.</li>
+<li>Rankine, W. J. M. (1857). On the stability of loose earth. <i>Philosophical Transactions of the Royal Society</i>, 147.</li>
+<li>Murthy, V. N. S. <i>Geotechnical Engineering</i>. CRC Press.</li></ol></div></section>
+
+<section class="slide l" data-t="Learning lab"><div class="in"><h2>Interactive learning lab</h2><div id="quiz"></div></div></section>
+</main>
+<div id="menu" role="menu"></div>
+<nav id="bar" aria-label="Presentation controls">
+<a href="index.html" title="Back to The Soil Lab">⛰ Soil Lab</a><button onclick="go(i-1)" aria-label="Previous slide">◀</button><span id="num">1 / 1</span><button onclick="go(i+1)" aria-label="Next slide">▶</button>
+<button onclick="menu.classList.toggle('open')">☰ Slides</button><button class="hide-s" onclick="fs()">⛶ Full</button>
+<button class="hide-s" onclick="snd=!snd;this.textContent='Sound '+(snd?'on':'off')">Sound off</button><a class="hide-s" href="soil-calculator.html">🧮 Calculator</a><span class="sp"></span>
+<button onclick="narr()">🔊 Narrate</button><span id="nar"><button onclick="speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()" aria-label="Pause or resume">⏯</button><button onclick="stopN()" aria-label="Stop">■</button>
+<select id="vs" aria-label="Voice"></select><input id="sp" type="range" min=".6" max="1.4" step=".1" value="1" aria-label="Speed"></span>
+<a href="soil-quiz.html">Final quiz →</a></nav>
+<script src="assets/deck.js"></script>
+<script>const rad=d=>d*Math.PI/180,deg=r=>r*180/Math.PI;const DS=[[180,140],[360,235],[540,330]];
+$('#dtab').innerHTML='<tr><th>Test</th><th>Normal load N (N)</th><th>Peak shear T (N)</th></tr>'+DS.map((d,k)=>`<tr><td>${k+1}</td><td><input class="ins" data-n="${k}" type="number" value="${d[0]}"></td><td><input class="ins" data-t="${k}" type="number" value="${d[1]}"></td></tr>`).join('');
+function dsh(){const A=36e-4,P=[...document.querySelectorAll('[data-n]')].map((x,k)=>[+x.value/A/1000,+document.querySelector(`[data-t="${k}"]`).value/A/1000]);const n=P.length,mx=P.reduce((s,p)=>s+p[0],0)/n,my=P.reduce((s,p)=>s+p[1],0)/n;let sxy=0,sxx=0;P.forEach(p=>{sxy+=(p[0]-mx)*(p[1]-my);sxx+=(p[0]-mx)**2});let b=sxy/sxx,a=my-b*mx;if(a<0){a=0;b=P.reduce((s,p)=>s+p[0]*p[1],0)/P.reduce((s,p)=>s+p[0]*p[0],0)}
+const m=Math.max(...P.map(p=>p[0]))*1.2,X=v=>40+v/m*320,Y=v=>230-v/m*200;let s=`<rect x="40" y="20" width="320" height="210" fill="#fffaf3" stroke="#bba"/>`;for(let v=0;v<=m;v+=50)s+=`<text x="${X(v)}" y="246" font-size="10" text-anchor="middle" fill="#7a6650">${v}</text><text x="34" y="${Y(v)+4}" font-size="10" text-anchor="end" fill="#7a6650">${v}</text>`;
+s+=`<line x1="${X(0)}" y1="${Y(a)}" x2="${X(m)}" y2="${Y(a+b*m)}" stroke="#D9793B" stroke-width="2.5"/>`+P.map(p=>`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="5" fill="#A4501C"/>`).join('')+`<text x="200" y="258" font-size="10" text-anchor="middle" fill="#7a6650">normal stress σ (kPa)</text><text x="12" y="125" font-size="10" fill="#7a6650" transform="rotate(-90 12 125)" text-anchor="middle">shear stress τ (kPa)</text>`;$('#dcv').innerHTML=s;
+$('#dres').innerHTML=`<div><small>Cohesion c</small><b>${fx(a,1)} kPa</b></div><div><small>Friction angle φ</small><b>${fx(deg(Math.atan(b)),1)}°</b></div><div><small>Test stresses σ / τ</small><b style="font-size:.85rem">${P.map(p=>p[0].toFixed(0)+'/'+p[1].toFixed(0)).join(' · ')}</b></div>`}
+document.querySelectorAll('#dtab input').forEach(x=>x.oninput=dsh);dsh();
+function mohr(){let s3=+$('#m3').value,s1=+$('#m1').value;if(s1<s3){s1=s3;$('#m1').value=s1}const c=+$('#mc').value,p=+$('#mp').value;['m3','m1','mc','mp'].forEach(k=>$('#o'+k).textContent=$('#'+k).value);
+const C=(s1+s3)/2,R=(s1-s3)/2,t=Math.tan(rad(p)),Np=Math.tan(rad(45+p/2))**2,s1f=s3*Np+2*c*Math.sqrt(Np);const dist=(c*Math.cos(rad(p))+C*Math.sin(rad(p))),FS=R>0?dist/R:Infinity;
+const m=Math.max(s1,s1f,300)*1.05,X=v=>30+v/m*360,Y=v=>215-v/m*360;let sv=`<path d="M30 215H392M30 215V10" stroke="#B9A48D"/>`;
+sv+=`<path d="M${X(s3)} 215A${R/m*360} ${R/m*360} 0 0 1 ${X(s1)} 215" fill="${FS<1?'#B43A3A33':'#5DB4DB33'}" stroke="${FS<1?'#E06A6A':'#5DB4DB'}" stroke-width="2.5"/>`;
+sv+=`<path d="M${X(s3)} 215A${(s1f-s3)/2/m*360} ${(s1f-s3)/2/m*360} 0 0 1 ${X(s1f)} 215" fill="none" stroke="#F2CD8E" stroke-dasharray="5 4"/>`;
+sv+=`<line x1="${X(0)}" y1="${Y(c)}" x2="${X(m)}" y2="${Y(c+t*m)}" stroke="#D9793B" stroke-width="2.5"/><text x="388" y="232" font-size="10" text-anchor="end" fill="#B9A48D">σ (kPa)</text><text x="36" y="20" font-size="10" fill="#B9A48D">τ</text>`;$('#mcv').innerHTML=sv;
+$('#mout').innerHTML=`<div class="res"><div><small>σ₁ at failure for this σ₃</small><b>${fx(s1f,0)} kPa</b></div><div><small>Factor of safety (R<sub>f</sub>/R)</small><b>${FS>50?'∞':fx(FS,2)}</b></div><div><small>Failure plane angle</small><b>${fx(45+p/2,1)}°</b></div></div><p>${FS<1?'<b>The circle cuts the envelope: the sample has failed.</b>':FS<1.05?'<b>The circle touches the envelope: failure.</b>':'The circle lies below the envelope: <b>safe</b>. The dashed circle shows the failure state at the same σ₃.'}</p>`;if(FS<1.05)tick(220)}
+['m3','m1','mc','mp'].forEach(k=>$('#'+k).oninput=mohr);mohr();
+function wall(){const H=+$('#wh').value,g=+$('#wg').value,p=+$('#wp').value,c=+$('#wc').value,q=+$('#wq').value;['wh','wg','wp','wc','wq'].forEach(k=>$('#o'+k).textContent=$('#'+k).value);
+const Ka=Math.tan(rad(45-p/2))**2,Kp=1/Ka,K0=1-Math.sin(rad(p)),pa=z=>Ka*(g*z+q)-2*c*Math.sqrt(Ka);let P=0,M=0;const N=400;for(let k=0;k<N;k++){const z=(k+.5)/N*H,v=Math.max(0,pa(z));P+=v*H/N;M+=v*H/N*(H-z)}const ybar=P>0?M/P:0,zc=c>0?Math.max(0,(2*c/Math.sqrt(Ka)-Ka*q)/(Ka*g)):0;
+const Pp=.5*Kp*g*H*H+2*c*Math.sqrt(Kp)*H+Kp*q*H;
+const top=40,sc=230/H,pm=Math.max(Math.abs(pa(H)),Math.abs(pa(0)),1),pw=170/pm,Xw=130;let s=`<rect x="${Xw-24}" y="${top-6}" width="24" height="${H*sc+6}" fill="#9b938a" stroke="#1B140F"/><rect x="${Xw-70}" y="${top+H*sc}" width="110" height="16" fill="#9b938a" stroke="#1B140F"/>`;
+s+=`<rect x="${Xw}" y="${top}" width="${400}" height="${H*sc}" fill="#9C5B3B22"/>`;if(q>0)s+=Array.from({length:8},(_,k)=>`<path d="M${Xw+15+k*25} ${top-22}v16" stroke="#F2CD8E" stroke-width="2"/><path d="M${Xw+11+k*25} ${top-10}l4 6 4-6" fill="#F2CD8E"/>`).join('');
+const pts=[];for(let k=0;k<=60;k++){const z=k/60*H;pts.push(`${Xw+pa(z)*pw},${top+z*sc}`)}s+=`<polygon points="${Xw},${top} ${pts.join(' ')} ${Xw},${top+H*sc}" fill="#D9793B55" stroke="#D9793B" stroke-width="2"/>`;
+if(P>0)s+=`<path d="M${Xw+pm*pw*.75} ${top+(H-ybar)*sc}H${Xw+4}" stroke="#F3E9DC" stroke-width="3"/><path d="M${Xw+14} ${top+(H-ybar)*sc-6}l-10 6 10 6" fill="#F3E9DC"/><text x="${Xw+pm*pw*.75+6}" y="${top+(H-ybar)*sc+4}" font-size="12" fill="#F3E9DC">Pa</text>`;
+s+=`<text x="${Xw+pa(H)*pw+4}" y="${top+H*sc-4}" font-size="11" fill="#F2CD8E">${fx(pa(H),1)} kPa</text>`;if(zc>0)s+=`<path d="M${Xw} ${top+zc*sc}h140" stroke="#5DB4DB" stroke-dasharray="4 3"/><text x="${Xw+144}" y="${top+zc*sc+4}" font-size="11" fill="#5DB4DB">tension crack z꜀ = ${fx(zc,2)} m</text>`;$('#wcv').innerHTML=s;
+$('#wres').innerHTML=[['K<sub>a</sub>',fx(Ka,3)],['K₀',fx(K0,3)],['K<sub>p</sub>',fx(Kp,2)],['Active thrust P<sub>a</sub>',fx(P,1)+' kN/m'],['Acts above base',fx(ybar,2)+' m'],['Passive P<sub>p</sub> (full H)',fx(Pp,0)+' kN/m']].map(r=>`<div><small>${r[0]}</small><b>${r[1]}</b></div>`).join('')}
+['wh','wg','wp','wc','wq'].forEach(k=>$('#'+k).oninput=wall);wall();
+quiz('#quiz',[['Mohr–Coulomb strength is…',['τ = c + σ tan φ','τ = σ / c','τ = c − σ tan φ','τ = k·i'],0,'c is the intercept, φ the slope.'],['A standard direct shear box is…',['6 × 6 cm, 2 cm thick','10 × 10 cm, 10 cm thick','30 × 30 cm always','a cylinder'],0,'30 × 30 cm is used for gravelly soils.'],['Which test measures pore pressure and controls drainage?',['Triaxial','Direct shear','Sieve analysis','Proctor'],0,'UU, CU and CD variants.'],['For φ = 30°, Ka equals…',['1/3','3','0.5','1'],0,'tan²(45 − 15) = tan² 30° = 1/3.'],['A cantilever retaining wall is shaped like…',['an inverted T','a circle','an arch','a triangle'],0,'Stem plus base slab.'],['The active thrust of a cohesionless backfill acts at…',['H/3 above the base','H/2','2H/3 above the base','the top'],0,'The pressure diagram is triangular.']]);
+</script>
+</body></html>

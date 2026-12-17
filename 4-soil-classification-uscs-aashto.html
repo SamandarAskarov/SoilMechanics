@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soil Classification: USCS & AASHTO – Soil Mechanics, Unit 4 · The Soil Lab</title>
+<meta name="description" content="Interactive Soil Mechanics presentation: Soil Classification: USCS & AASHTO.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B140F'/%3E%3Cpath d='M8 30q12-6 24 0t24 0v8H8z' fill='%23F2CD8E'/%3E%3Cpath d='M8 38q12-5 24 0t24 0v9H8z' fill='%23D9793B'/%3E%3Cpath d='M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z' fill='%236B3E22'/%3E%3Cpath d='M32 29V15' stroke='%239DC45F' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z' fill='%239DC45F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css"></head>
+<body>
+<div id="prog"></div><main id="deck">
+<section class="slide d" data-t="Title"><div class="in hero">
+<p class="kicker">Soil Mechanics · Unit 4 · Classification</p>
+<h1>USCS &amp; AASHTO Classification</h1>
+<p class="sub">Giving every soil a label that predicts how it will behave.</p>
+<p>Particle-size systems, the Unified Soil Classification System, the AASHTO highway system and the group index.<br><span class="cap">Классификация грунтов · Gruntlarni tasniflash</span></p>
+<p><button class="btn" onclick="go(1)">Begin the unit →</button></p></div></section>
+
+<section class="slide l" data-t="Why classify?"><div class="in"><span class="tag">Introduction</span><h2>Why classify soils?</h2>
+<p class="lead"><b>Soil classification</b> is the arrangement of soils into groups so that the soils in one group <b>behave similarly</b>. It is a labelling system: studying the behaviour of groups is easier than studying every individual soil.</p>
+<h3>A useful system should…</h3>
+<div class="g"><div class="c"><p><b>1.</b> Have a <b>limited number</b> of groups.</p></div><div class="c wt"><p><b>2.</b> Be based on the <b>engineering properties</b> most relevant to its purpose.</p></div><div class="c ms"><p><b>3.</b> Be <b>simple</b>, with terms that are easily understood.</p></div></div>
+<p>Both main systems use the same two inputs: the <b>particle size distribution</b> (Unit 3, sieve analysis) and the <b>Atterberg limits</b> (LL and PI).</p></div></section>
+
+<section class="slide d" data-t="Particle-size systems"><div class="in"><span class="tag">Size only</span><h2>Particle-size classification systems</h2>
+<div class="tw"><table class="t" style="font-size:.88rem"><tr><th>System</th><th>Gravel (mm)</th><th>Sand (mm)</th><th>Silt (mm)</th><th>Clay (mm)</th></tr>
+<tr><td>MIT</td><td>&gt; 2</td><td>0.06 – 2</td><td>0.002 – 0.06</td><td>&lt; 0.002</td></tr>
+<tr><td>International</td><td>&gt; 2</td><td>0.02 – 2</td><td>0.002 – 0.02</td><td>&lt; 0.002</td></tr>
+<tr><td>U.S. Bureau of Soils (USDA)</td><td>&gt; 2</td><td>0.05 – 2</td><td>0.002 – 0.05</td><td>&lt; 0.002</td></tr>
+<tr><td>Indian Standard (IS 1498)</td><td>4.75 – 80</td><td>0.075 – 4.75</td><td>0.002 – 0.075</td><td>&lt; 0.002</td></tr>
+<tr><td>AASHTO</td><td>2 – 75</td><td>0.075 – 2</td><td>0.002 – 0.075</td><td>&lt; 0.002</td></tr>
+<tr><td>USCS</td><td>4.75 – 75</td><td>0.075 – 4.75</td><td colspan="2">fines &lt; 0.075 (silt or clay by plasticity)</td></tr></table></div>
+<div class="c"><p>Size-only systems work well for <b>coarse</b> soils but can mislead for fine soils, whose behaviour depends on plasticity. A “clay-size” particle may not behave like clay, so say <i>clay size</i>, not clay.</p></div></div></section>
+
+<section class="slide l" data-t="USCS symbols"><div class="in"><span class="tag">USCS</span><h2>The Unified Soil Classification System</h2>
+<p>Developed by <b>Casagrande (1948)</b> for airfields, modified in <b>1952</b> by the U.S. Bureau of Reclamation and the Corps of Engineers, and adopted by ASTM (D2487). It is the most widely used system for all kinds of engineering work.</p>
+<div class="g2"><div><table class="t"><tr><th colspan="2">First letter (main type)</th></tr><tr><td><b>G</b></td><td>Gravel</td></tr><tr><td><b>S</b></td><td>Sand</td></tr><tr><td><b>M</b></td><td>Silt (Swedish <i>mo</i>)</td></tr><tr><td><b>C</b></td><td>Clay</td></tr><tr><td><b>O</b></td><td>Organic</td></tr><tr><td><b>Pt</b></td><td>Peat</td></tr></table></div>
+<div><table class="t"><tr><th colspan="2">Second letter (modifier)</th></tr><tr><td><b>W</b></td><td>Well graded</td></tr><tr><td><b>P</b></td><td>Poorly graded</td></tr><tr><td><b>M</b></td><td>With silty fines</td></tr><tr><td><b>C</b></td><td>With clayey fines</td></tr><tr><td><b>L</b></td><td>Low plasticity (LL &lt; 50)</td></tr><tr><td><b>H</b></td><td>High plasticity (LL ≥ 50)</td></tr></table></div></div></div></section>
+
+<section class="slide d" data-t="USCS coarse soils"><div class="in"><span class="tag">USCS · coarse-grained</span><h2>Coarse-grained soils: more than 50% retained on 75 µ</h2>
+<div class="flow"><span>&gt; 50% retained on 75 µ?</span><i>→</i><span>Gravel if &gt; 50% of the coarse fraction is retained on 4.75 mm, else Sand</span><i>→</i><span>Check fines %</span></div>
+<div class="tw"><table class="t"><tr><th>Fines (passing 75 µ)</th><th>Gravel</th><th>Sand</th></tr>
+<tr><td>&lt; 5% (clean)</td><td><b>GW</b> if Cu ≥ 4 and 1 ≤ Cc ≤ 3, else <b>GP</b></td><td><b>SW</b> if Cu ≥ 6 and 1 ≤ Cc ≤ 3, else <b>SP</b></td></tr>
+<tr><td>&gt; 12% (dirty)</td><td><b>GM</b> (fines below A-line or PI &lt; 4) · <b>GC</b> (above A-line, PI &gt; 7) · GC-GM</td><td><b>SM</b> · <b>SC</b> · SC-SM</td></tr>
+<tr><td>5 – 12% (borderline)</td><td>Dual symbol: GW-GM, GP-GC …</td><td>Dual symbol: SW-SM, SP-SC …</td></tr></table></div>
+<p class="cap">Cu = coefficient of uniformity, Cc = coefficient of curvature (Unit 3).</p></div></section>
+
+<section class="slide l" data-t="Plasticity chart"><div class="in"><span class="tag">USCS · fine-grained</span><h2>Fine-grained soils and the plasticity chart</h2>
+<div class="g2" style="align-items:start"><svg class="fig" id="pch" viewBox="0 0 420 300" role="img" aria-label="Casagrande plasticity chart" style="cursor:crosshair"></svg>
+<div><p>Fine-grained: <b>50% or more passes 75 µ</b>. Plot LL against PI:</p><ul><li><b>A-line:</b> PI = 0.73 (LL − 20). Clays above, silts below.</li><li><b>LL = 50</b> separates low (L) from high (H) plasticity.</li><li><b>U-line:</b> PI = 0.9 (LL − 8), the upper limit for real soils.</li><li>Organic (OL, OH) if LL after oven-drying &lt; 0.75 × LL; highly organic fibrous soil is <b>Pt</b>.</li></ul>
+<p>Enter values or click the chart:</p><p>LL <input class="ins" id="cll" type="number" value="45"> PI <input class="ins" id="cpi" type="number" value="22"></p><div class="panel" id="cout"></div></div></div></div></section>
+
+<section class="slide d" data-t="AASHTO system"><div class="in"><span class="tag">AASHTO</span><h2>The AASHTO system: soils for highways</h2>
+<p>American Association of State Highway and Transportation Officials. Seven groups <b>A-1 to A-7</b>, judged as <b>subgrade</b> for roads. Work through the table <b>from left to right</b>; the first group that fits is the answer.</p>
+<div class="tw"><table class="t" style="font-size:.8rem"><tr><th>Group</th><th>% passing 2 mm (No. 10)</th><th>0.425 mm (No. 40)</th><th>0.075 mm (No. 200)</th><th>LL</th><th>PI</th><th>Material</th></tr>
+<tr><td>A-1-a</td><td>≤ 50</td><td>≤ 30</td><td>≤ 15</td><td>—</td><td>≤ 6</td><td>Stone, gravel, sand</td></tr><tr><td>A-1-b</td><td>—</td><td>≤ 50</td><td>≤ 25</td><td>—</td><td>≤ 6</td><td>Gravel and sand</td></tr>
+<tr><td>A-3</td><td>—</td><td>≥ 51</td><td>≤ 10</td><td>—</td><td>NP</td><td>Fine sand</td></tr>
+<tr><td>A-2-4 / A-2-5</td><td>—</td><td>—</td><td>≤ 35</td><td>≤ 40 / ≥ 41</td><td>≤ 10</td><td>Silty gravel and sand</td></tr><tr><td>A-2-6 / A-2-7</td><td>—</td><td>—</td><td>≤ 35</td><td>≤ 40 / ≥ 41</td><td>≥ 11</td><td>Clayey gravel and sand</td></tr>
+<tr><td>A-4 / A-5</td><td>—</td><td>—</td><td>≥ 36</td><td>≤ 40 / ≥ 41</td><td>≤ 10</td><td>Silty soils</td></tr><tr><td>A-6 / A-7</td><td>—</td><td>—</td><td>≥ 36</td><td>≤ 40 / ≥ 41</td><td>≥ 11</td><td>Clayey soils</td></tr></table></div>
+<p><b>Granular</b> (A-1 to A-3, ≤ 35% fines): excellent to good subgrade. <b>Silt-clay</b> (A-4 to A-7, &gt; 35% fines): fair to poor. A-7-5 if PI ≤ LL − 30, A-7-6 if PI &gt; LL − 30.</p></div></section>
+
+<section class="slide l" data-t="Group index"><div class="in"><span class="tag">AASHTO</span><h2>The group index (GI)</h2>
+<span class="eq" style="font-size:1.1rem"><b>GI = (F − 35)[0.2 + 0.005(LL − 40)] + 0.01(F − 15)(PI − 10)</b></span>
+<p>F = % passing 75 µ. GI is written in brackets after the group, e.g. <b>A-6(5)</b>. The <b>higher the GI, the poorer the subgrade</b>.</p>
+<div class="g"><div class="c"><h3>Rules</h3><ul><li>Negative GI is taken as 0</li><li>Round to the nearest whole number</li><li>A-1, A-3, A-2-4, A-2-5: GI = 0</li><li>A-2-6, A-2-7: use only the second term</li></ul></div>
+<div class="c wt"><h3>Example</h3><p>F = 58%, LL = 35, PI = 12 → silt-clay, LL ≤ 40, PI ≥ 11 → <b>A-6</b></p><button class="btn" data-show>Compute GI</button><div class="rev">(58 − 35)(0.2 − 0.025) = 4.03 · 0.01(43)(2) = 0.86 · GI = 4.89 → <b>A-6(5)</b></div></div></div></div></section>
+
+<section class="slide d" data-t="USCS vs AASHTO"><div class="in"><span class="tag">Comparison</span><h2>USCS vs AASHTO</h2>
+<div class="tw"><table class="t"><tr><th></th><th>USCS</th><th>AASHTO</th></tr>
+<tr><td>Purpose</td><td>All engineering work: foundations, dams, earthworks</td><td>Suitability as <b>highway subgrade</b> only</td></tr>
+<tr><td>Coarse / fine boundary</td><td>50% passing 75 µ</td><td>35% passing 75 µ</td></tr>
+<tr><td>Gravel / sand boundary</td><td>4.75 mm</td><td>2 mm</td></tr>
+<tr><td>Labels</td><td>Two-letter symbols: SW, CL, MH…</td><td>A-1 to A-7 plus group index</td></tr>
+<tr><td>Plasticity</td><td>Plasticity chart with A-line</td><td>LL and PI limits in a table</td></tr>
+<tr><td>Organic soils</td><td>OL, OH, Pt</td><td>Not covered in detail</td></tr></table></div></div></section>
+
+<section class="slide l" data-t="Field identification"><div class="in"><span class="tag">On site</span><h2>Field identification without a lab</h2>
+<p>Spread the soil on a flat surface. If more than 50% of the particles are visible to the naked eye, it is <b>coarse-grained</b>; otherwise <b>fine-grained</b>.</p>
+<div class="g"><div class="c"><h3>Coarse soils</h3><p>Estimate gravel (4.75–80 mm), sand (75 µ–4.75 mm) and fines. More gravel than sand → gravel. Clean if fines &lt; 5%, dirty if &gt; 12%.</p></div>
+<div class="c wt"><h3>Dispersion test</h3><p>Pour a spoonful into a jar of water: fine sand settles in about a minute, silt takes 15 minutes or more.</p></div>
+<div class="c ms"><h3>Dilatancy (shaking)</h3><p>Shake a wet pat: silt shows water on the surface quickly; clay shows no reaction.</p></div>
+<div class="c"><h3>Toughness and dry strength</h3><p>Clay threads near the PL are tough; dry lumps of clay are hard to crush, silt lumps powder easily.</p></div></div></div></section>
+
+<section class="slide d" data-t="Classification lab"><div class="in"><span class="tag">Interactive</span><h2>Classification lab: name these soils (USCS)</h2><div id="srt"></div></div></section>
+
+<section class="slide l" data-t="References"><div class="in"><h2>References and further reading</h2><ol class="ref">
+<li>Prof. Sree. <i>Soil Classification Systems: Engineering Application of USCS and AASHTO Systems</i>. Lecture slides, Ajou University in Tashkent.</li>
+<li>ASTM D2487. Standard Practice for Classification of Soils for Engineering Purposes (USCS).</li>
+<li>AASHTO M 145. Classification of Soils and Soil-Aggregate Mixtures for Highway Construction Purposes.</li>
+<li>IS 1498. Classification and Identification of Soils for General Engineering Purposes.</li></ol></div></section>
+
+<section class="slide d" data-t="Learning lab"><div class="in"><h2>Interactive learning lab</h2><div id="quiz"></div></div></section>
+</main>
+<div id="menu" role="menu"></div>
+<nav id="bar" aria-label="Presentation controls">
+<a href="index.html" title="Back to The Soil Lab">⛰ Soil Lab</a><button onclick="go(i-1)" aria-label="Previous slide">◀</button><span id="num">1 / 1</span><button onclick="go(i+1)" aria-label="Next slide">▶</button>
+<button onclick="menu.classList.toggle('open')">☰ Slides</button><button class="hide-s" onclick="fs()">⛶ Full</button>
+<button class="hide-s" onclick="snd=!snd;this.textContent='Sound '+(snd?'on':'off')">Sound off</button><a class="hide-s" href="soil-calculator.html">🧮 Calculator</a><span class="sp"></span>
+<button onclick="narr()">🔊 Narrate</button><span id="nar"><button onclick="speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()" aria-label="Pause or resume">⏯</button><button onclick="stopN()" aria-label="Stop">■</button>
+<select id="vs" aria-label="Voice"></select><input id="sp" type="range" min=".6" max="1.4" step=".1" value="1" aria-label="Speed"></span>
+<a href="5-soil-compaction.html">Next unit →</a></nav>
+<script src="assets/deck.js"></script>
+<script>const aLine=L=>.73*(L-20),uLine=L=>.9*(L-8);
+function fineG(L,P){const A=aLine(L);if(L<50){if(P>7&&P>=A)return['CL','Lean clay: inorganic clay of low plasticity'];if(P>=4&&P<=7&&P>=A)return['CL-ML','Silty clay (hatched zone)'];return['ML','Silt of low plasticity']}return P>=A?['CH','Fat clay: inorganic clay of high plasticity']:['MH','Elastic silt of high plasticity']}
+const X=L=>40+L/100*370,Y=P=>270-P/60*250;
+function chart(L,P){let s=`<rect x="40" y="20" width="370" height="250" fill="#fffaf3" stroke="#bba"/>`;for(let l=0;l<=100;l+=10)s+=`<line x1="${X(l)}" y1="20" x2="${X(l)}" y2="270" stroke="#eee2cf"/><text x="${X(l)}" y="284" font-size="10" text-anchor="middle" fill="#7a6650">${l}</text>`;for(let p=0;p<=60;p+=10)s+=`<text x="34" y="${Y(p)+4}" font-size="10" text-anchor="end" fill="#7a6650">${p}</text>`;
+s+=`<polygon points="${X(4/.73+20)},${Y(4)} ${X(7/.73+20)},${Y(7)} ${X(7/.9+8)},${Y(7)} ${X(4/.9+8)},${Y(4)}" fill="#C99A3A55"/>`;
+s+=`<line x1="${X(20)}" y1="${Y(0)}" x2="${X(100)}" y2="${Y(58.4)}" stroke="#A4501C" stroke-width="2.5"/><line x1="${X(8)}" y1="${Y(0)}" x2="${X(74.7)}" y2="${Y(60)}" stroke="#5DB4DB" stroke-width="2" stroke-dasharray="6 4"/><line x1="${X(50)}" y1="20" x2="${X(50)}" y2="270" stroke="#6E7F3A" stroke-width="2"/>
+<text x="${X(88)}" y="${Y(54)}" font-size="11" fill="#A4501C">A-line</text><text x="${X(56)}" y="${Y(54)}" font-size="11" fill="#5DB4DB">U-line</text>
+<g font-size="15" font-weight="700" fill="#6b5640"><text x="${X(33)}" y="${Y(22)}">CL</text><text x="${X(70)}" y="${Y(42)}">CH</text><text x="${X(38)}" y="${Y(4)}">ML</text><text x="${X(78)}" y="${Y(18)}">MH</text></g>
+<text x="225" y="298" font-size="10" text-anchor="middle" fill="#7a6650">liquid limit LL</text><text x="12" y="145" font-size="10" fill="#7a6650" transform="rotate(-90 12 145)" text-anchor="middle">plasticity index PI</text>`;
+if(isFinite(L)&&isFinite(P))s+=`<circle cx="${X(L)}" cy="${Y(P)}" r="7" fill="#D9793B" stroke="#1B140F" stroke-width="2"/>`;$('#pch').innerHTML=s}
+function cl(){const L=+$('#cll').value,P=+$('#cpi').value;chart(L,P);if(P>uLine(L)+.5){$('#cout').innerHTML='<b>Above the U-line.</b> No real soil plots here: check the test results.';return}const g=fineG(L,P);$('#cout').innerHTML=`<h3 style="margin:0">${g[0]}</h3><p>${g[1]}. A-line at LL ${L}: PI = ${aLine(L).toFixed(1)}; your PI ${P} is ${P>=aLine(L)?'on or above':'below'} it.</p>`;tick(600)}
+$('#cll').oninput=$('#cpi').oninput=cl;$('#pch').onclick=e=>{const r=$('#pch').getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*420,sy=(e.clientY-r.top)/r.height*300;const L=Math.round((sx-40)/370*100),P=Math.round((270-sy)/250*60);if(L<0||L>100||P<0||P>60)return;$('#cll').value=L;$('#cpi').value=P;cl()};cl();
+sorter('#srt',['GW','GP','SW','SP','SM','SC','CL','CH','ML','MH'],[
+['Fines 3%, gravel 60% of coarse fraction, Cu = 8, Cc = 1.8','GW','Clean gravel, Cu ≥ 4 and Cc between 1 and 3.'],
+['Fines 2%, sand 90% of coarse fraction, Cu = 2.1, Cc = 0.9','SP','Uniform clean sand: Cu < 6.'],
+['Fines 4%, sand 70% of coarse fraction, Cu = 9, Cc = 1.4','SW','Clean sand meeting both grading criteria.'],
+['Fines 25%, mostly sand, fines LL = 30, PI = 3','SM','Dirty sand; PI < 4 → silty fines.'],
+['Fines 30%, mostly sand, fines LL = 38, PI = 18','SC','Dirty sand; fines plot above the A-line with PI > 7.'],
+['Fines 80%, LL = 40, PI = 22','CL','LL < 50 and PI above the A-line (14.6).'],
+['Fines 95%, LL = 72, PI = 45','CH','LL ≥ 50 and above the A-line (37.96).'],
+['Fines 70%, LL = 32, PI = 2','ML','PI < 4: silt of low plasticity.'],
+['Fines 90%, LL = 65, PI = 20','MH','LL ≥ 50 but below the A-line (32.85).']]);
+quiz('#quiz',[['USCS calls a soil coarse-grained when…',['more than 50% is retained on the 75 µ sieve','more than 35% passes 75 µ','LL is below 50','it contains gravel'],0,'AASHTO uses 35% instead.'],['The A-line equation is…',['PI = 0.73(LL − 20)','PI = 0.9(LL − 8)','PI = LL − PL','PI = 0.5 LL'],0,'Clays plot above, silts below.'],['A clean sand with Cu = 3 is…',['SP','SW','SM','GP'],0,'Cu < 6, so poorly graded.'],['In AASHTO, a higher group index means…',['a poorer subgrade','a better subgrade','more gravel','lower LL'],0,'GI rises with fines and plasticity.'],['The AASHTO system is mainly used for…',['highway subgrades','dam cores','building foundations only','tunnels'],0,'It rates soils as road subgrade.'],['A soil with LL = 60 and PI = 40 is…',['CH','MH','CL','OL'],0,'A-line at LL 60 is 29.2; PI 40 is above it and LL ≥ 50.']]);
+</script>
+</body></html>

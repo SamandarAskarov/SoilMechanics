@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Soil Lab · An Interactive Journey Through Soil Mechanics</title>
+<meta name="claude:search" content="An interactive study website for a university Soil Mechanics course, with ten slide presentations, live labs, a step-by-step engineering calculator and a final quiz. Earthy clay and sand colours over a dark soil-profile background. Also called a geotechnical engineering course site or e-learning portal.">
+<meta name="description" content="Ten interactive Soil Mechanics presentations, a step-by-step soil mechanics calculator and a final quiz. Prepared by Askarov Samandar, C204 Group, for Professor Sree Kumar.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B140F'/%3E%3Cpath d='M8 30q12-6 24 0t24 0v8H8z' fill='%23F2CD8E'/%3E%3Cpath d='M8 38q12-5 24 0t24 0v9H8z' fill='%23D9793B'/%3E%3Cpath d='M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z' fill='%236B3E22'/%3E%3Cpath d='M32 29V15' stroke='%239DC45F' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z' fill='%239DC45F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B140F;--ink2:#2A1F17;--ink3:#3E2D20;--clay:#D9793B;--clay2:#A4501C;--sand:#F2CD8E;--water:#5DB4DB;--moss:#9DC45F;--paper:#F5EDE0;--text:#2A1D13;--muted:#B9A48D;--h:"Space Grotesk",system-ui,sans-serif;--m:"JetBrains Mono",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top))}
+body{background:var(--ink);color:#F3E9DC;font:400 16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden;overflow-wrap:break-word}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+h1,h2,h3,.num{font-family:var(--h);line-height:1.08;letter-spacing:-.015em}
+h2{font-size:clamp(2rem,5.5vw,3.2rem)}
+.wrap{width:min(1160px,100% - 36px);margin:auto}
+section{padding:clamp(56px,9vw,104px) 0}
+.sub{color:var(--muted);margin:8px 0 36px}
+header{position:sticky;top:0;z-index:9;background:#1B140Ff0;backdrop-filter:blur(8px);border-bottom:1px solid #D9793B33;padding-top:env(safe-area-inset-top)}
+nav{display:flex;align-items:center;justify-content:space-between;min-height:62px}
+.brand{font:700 1.15rem var(--h);text-decoration:none;color:var(--clay);display:flex;gap:10px;align-items:center}
+#menu{list-style:none;display:flex;gap:22px}
+#menu a{display:block;text-decoration:none;padding:10px 0;font-size:.92rem;border-bottom:2px solid transparent}
+#menu a.on,#menu a:hover{border-color:var(--clay)}
+#burger{display:none;background:none;border:1px solid var(--clay);color:var(--clay);width:46px;height:44px;font-size:1.3rem;border-radius:8px}
+#bar{position:absolute;left:0;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--clay),var(--sand),var(--water));width:0}
+.hero{position:relative;background:radial-gradient(circle at 80% 30%,#D9793B30,transparent 50%),radial-gradient(circle at 10% 90%,#5DB4DB1c,transparent 45%),var(--ink);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;opacity:.7;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90'%3E%3Cg fill='%23D9793B' fill-opacity='.08'%3E%3Ccircle cx='12' cy='14' r='5'/%3E%3Ccircle cx='52' cy='30' r='3'/%3E%3Ccircle cx='75' cy='68' r='6'/%3E%3Ccircle cx='28' cy='60' r='2.5'/%3E%3Ccircle cx='62' cy='8' r='2'/%3E%3Ccircle cx='8' cy='82' r='3.5'/%3E%3C/g%3E%3C/svg%3E")}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;position:relative}
+.hero h1{font-size:clamp(3rem,9vw,6.2rem);margin:14px 0;animation:rise 1s both}
+.hero h1 span{background:linear-gradient(90deg,var(--clay),var(--sand) 55%,var(--water));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h2{color:var(--sand);font-size:clamp(1.4rem,3.6vw,2.1rem);font-weight:500}
+.hero p{margin-top:18px;max-width:58ch}
+.label{color:var(--moss);font-size:.8rem;letter-spacing:.12em;font-weight:600}
+.credit{color:#E2D3C0;font-size:.92rem;border-left:3px solid var(--water);padding-left:14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{padding:13px 24px;border:1.5px solid var(--clay);text-decoration:none;font-weight:700;border-radius:10px;transition:.2s}
+.btn:hover{background:#D9793B22}.btn.fill{background:var(--clay);color:var(--ink)}.btn.fill:hover{background:var(--sand)}
+.art{width:100%;max-height:520px}
+.art .pulse{animation:pulse 3.2s ease-in-out infinite;transform-origin:250px 150px}.art .drop{animation:drop 3s linear infinite}.art .sink{animation:sink 6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.25;transform:scale(.96)}50%{opacity:.7;transform:scale(1.03)}}@keyframes drop{from{transform:translateX(-40px);opacity:0}20%{opacity:1}to{transform:translateX(160px);opacity:0}}@keyframes sink{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.light{background:var(--paper);color:var(--text)}.light .sub{color:#6b5640}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.card{background:#fffaf3;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 #0001,0 12px 30px -18px #2A1D1366;transition:transform .25s,box-shadow .25s;border:1px solid #eadcc6}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -20px #2A1D1388}
+.card .pic{height:150px;display:grid;place-items:center;position:relative;overflow:hidden}
+.card .pic::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='46' viewBox='0 0 90 90'%3E%3Cg fill='%23fff' fill-opacity='.09'%3E%3Ccircle cx='12' cy='14' r='5'/%3E%3Ccircle cx='52' cy='30' r='3'/%3E%3Ccircle cx='75' cy='68' r='6'/%3E%3C/g%3E%3C/svg%3E")}
+.card .pic svg{width:110px;height:110px;position:relative;z-index:1}
+.card .body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card .num{font-size:1.6rem;color:var(--c);font-weight:700}
+.card small{display:block;color:#7a6650;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.card h3{font-size:1.35rem;margin:6px 0 8px}
+.card p{color:#5a4632;font-size:.95rem;flex:1}
+.card a{margin-top:16px;font-weight:700;text-decoration:none;color:var(--clay2)}.card a span{display:inline-block;transition:transform .2s}.card:hover a span{transform:translateX(4px)}
+.card.wide{grid-column:1/-1;flex-direction:row;background:var(--ink2);color:#F3E9DC;border:0}
+.card.wide .pic{height:auto;min-width:300px;flex:0 0 38%}.card.wide p{color:#D8C8B4}.card.wide small{color:var(--moss)}.card.wide a{color:var(--sand)}.card.wide .num{color:var(--water)}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:82%;position:relative;z-index:1}.tools i{font:600 .68rem var(--m);font-style:normal;padding:8px 6px;border-radius:8px;background:#ffffff10;border:1px solid #D9793B55;text-align:center;color:#F2CD8E}
+.qcta{background:linear-gradient(135deg,var(--ink2),var(--ink))}
+.box{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;border:1px solid #D9793B55;border-radius:20px;padding:clamp(24px,4vw,44px);background:#ffffff06}
+.seal{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;font:700 2.6rem var(--h);color:var(--ink);background:conic-gradient(var(--clay),var(--sand),var(--water),var(--moss),var(--clay))}
+.box ul{list-style:none;display:flex;gap:28px;flex-wrap:wrap;margin-top:6px}.box li{color:var(--muted);font-size:.9rem}.box li b{display:block;font:700 1.8rem var(--h);color:#fff}
+.path{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;counter-reset:s}
+.path li{position:relative;padding:18px 16px;border-radius:14px;background:#ffffff08;border:1px solid #D9793B33}
+.path li::before{counter-increment:s;content:"0" counter(s);font:700 .8rem var(--m);color:var(--water)}
+.path b{display:block;font:600 1.1rem var(--h);margin:4px 0}.path span{color:var(--muted);font-size:.86rem}.path a{display:block;margin-top:8px;color:var(--sand);font-size:.86rem;text-decoration:none}.path a:hover{text-decoration:underline}
+.stats{background:var(--clay);color:var(--ink)}.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:44px 0}.stats b{display:block;font:700 2.6rem var(--h)}.stats div{font-size:.92rem;font-weight:500}
+.topics{columns:2 380px;column-gap:28px;list-style:none;counter-reset:t}.topics li{break-inside:avoid;display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid #d9c7ad}.topics li::before{counter-increment:t;content:counter(t,decimal-leading-zero);font:700 .78rem var(--m);color:var(--clay2);min-width:22px}.topics a{text-decoration:none;flex:1}.topics a:hover{color:var(--clay2)}.topics em{font-style:normal;font-size:.75rem;color:#7a6650;white-space:nowrap}
+.about p{max-width:72ch;margin-bottom:14px;font-size:1.05rem}
+.panel{border:1px solid #D9793B55;border-radius:20px;padding:clamp(24px,4vw,48px);background:linear-gradient(135deg,#2A1F17,#1B140F)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin:26px 0}
+dt{color:var(--moss);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600}dd{font:600 1.35rem var(--h);margin-top:4px}dd small{display:block;font:400 .9rem Inter;color:var(--muted)}
+footer{text-align:center;padding:44px 18px;color:var(--muted);border-top:1px solid #D9793B33;font-size:.92rem}footer strong{color:var(--clay);font-family:var(--h);letter-spacing:.06em}footer a{color:var(--sand)}
+.js .rv{opacity:0;transform:translateY(26px)}.rv.in{opacity:1;transform:none;transition:opacity .7s,transform .7s}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.art{max-height:300px}#burger{display:block}#menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--ink);padding:8px 18px 18px;border-bottom:1px solid #D9793B55}#menu.open{display:flex}.box{grid-template-columns:1fr}.stats .wrap{grid-template-columns:1fr 1fr}.card.wide{flex-direction:column}.card.wide .pic{min-width:0;height:200px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<script>document.documentElement.className='js'</script>
+<header id="top"><nav class="wrap" aria-label="Main">
+<a class="brand" href="#home"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30q12-6 24 0t24 0v8H8z" fill="#F2CD8E"/><path d="M8 38q12-5 24 0t24 0v9H8z" fill="#D9793B"/><path d="M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="#6B3E22"/><path d="M32 29V15" stroke="#9DC45F" stroke-width="3" stroke-linecap="round"/><path d="M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z" fill="#9DC45F"/></svg>The Soil Lab</a>
+<button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Toggle menu">☰</button>
+<ul id="menu"><li><a href="#home">Home</a></li><li><a href="#collection">The Collection</a></li><li><a href="soil-calculator.html">Calculator</a></li><li><a href="#journey">Learning Path</a></li><li><a href="#topics">Topics</a></li><li><a href="#about">About</a></li><li><a href="#credits">Academic Credits</a></li></ul>
+</nav><div id="bar"></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div><div class="label">UNIVERSITY SOIL MECHANICS PROJECT · RETAKE COURSE</div>
+<h1>THE <span>SOIL</span> LAB</h1><h2>An Interactive Journey Through Soil Mechanics</h2>
+<p>Ten academic presentations that follow the ground from weathered rock to retaining walls: phase relations, classification, compaction, seepage, stresses, settlement and shear strength, with live laboratories, a step-by-step engineering calculator and a final quiz.</p>
+<p class="credit"><strong>Prepared by Askarov Samandar · C204 Group</strong><br>An academic presentation collection prepared by Askarov Samandar, C204 Group, for the Retake Course under the guidance of Professor Sree Kumar.</p>
+<div class="btns"><a class="btn fill" href="#collection">Explore the Lab</a><a class="btn" href="soil-calculator.html">Open the Calculator</a><a class="btn" href="#credits">About This Project</a></div></div>
+<svg class="art" viewBox="0 0 500 500" role="img" aria-label="Animated cross-section: a building on layered soil with a pressure bulb and seeping groundwater">
+<defs><radialGradient id="gl" cx="50%" cy="40%" r="55%"><stop offset="0" stop-color="#D9793B" stop-opacity=".28"/><stop offset="1" stop-color="#D9793B" stop-opacity="0"/></radialGradient><clipPath id="cp"><rect x="30" y="150" width="440" height="320" rx="18"/></clipPath></defs>
+<circle cx="250" cy="250" r="235" fill="url(#gl)"/>
+<g clip-path="url(#cp)"><rect x="30" y="150" width="440" height="60" fill="#5a3d24"/><path d="M30 210q110-14 220 0t220 0v80H30z" fill="#9C5B3B"/><path d="M30 290q110-12 220 0t220 0v90H30z" fill="#C99A63"/><path d="M30 380q110-10 220 0t220 0v90H30z" fill="#6e6259"/>
+<g fill="#7d4a2a" opacity=".6"><circle cx="70" cy="240" r="4"/><circle cx="140" cy="260" r="3"/><circle cx="380" cy="250" r="5"/><circle cx="430" cy="270" r="3"/></g><g fill="#a9835a"><circle cx="80" cy="330" r="7"/><circle cx="120" cy="350" r="5"/><circle cx="390" cy="340" r="8"/><circle cx="440" cy="320" r="5"/><circle cx="330" cy="360" r="4"/></g>
+<path d="M30 300H470" stroke="#5DB4DB" stroke-width="2" stroke-dasharray="8 6"/><text x="452" y="294" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="12" fill="#5DB4DB">▽ water table</text>
+<g class="drop"><circle cx="80" cy="318" r="3.5" fill="#5DB4DB"/><circle cx="60" cy="328" r="2.5" fill="#5DB4DB"/></g><g class="drop" style="animation-delay:1.5s"><circle cx="120" cy="322" r="3" fill="#5DB4DB"/></g>
+<g class="pulse"><ellipse cx="250" cy="250" rx="70" ry="80" fill="#F2CD8E" fill-opacity=".18" stroke="#F2CD8E" stroke-width="2"/><ellipse cx="250" cy="225" rx="44" ry="52" fill="none" stroke="#F2CD8E" stroke-width="2"/><ellipse cx="250" cy="200" rx="24" ry="28" fill="none" stroke="#F2CD8E" stroke-width="2"/></g></g>
+<g class="sink"><rect x="200" y="62" width="100" height="88" fill="#2A1F17" stroke="#F3E9DC" stroke-width="3"/><g fill="#F2CD8E"><rect x="214" y="76" width="16" height="14"/><rect x="242" y="76" width="16" height="14"/><rect x="270" y="76" width="16" height="14"/><rect x="214" y="104" width="16" height="14"/><rect x="242" y="104" width="16" height="14"/><rect x="270" y="104" width="16" height="14"/></g><rect x="236" y="128" width="28" height="22" fill="#D9793B"/><rect x="190" y="148" width="120" height="10" fill="#9b938a"/></g>
+<text x="250" y="40" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="17" fill="#F2CD8E">τ = c + σ′ tan φ′</text>
+<text x="250" y="492" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#B9A48D">σ′ = σ − u</text></svg>
+</div></section>
+
+<section class="light" id="collection"><div class="wrap">
+<h2>Explore the Collection</h2><p class="sub">Ten units. One journey from rock to retaining wall.</p>
+<div class="grid" id="cards"></div></div></section>
+
+<section class="qcta" aria-labelledby="quiz-title"><div class="wrap">
+<div class="box rv"><div class="seal" aria-hidden="true">?</div>
+<div><span class="label">INTERACTIVE LEARNING · AFTER THE PRESENTATIONS</span>
+<h2 id="quiz-title">Ultimate Soil Mechanics Quiz</h2>
+<p class="sub" style="margin-bottom:10px">Test your knowledge across all ten units, with an explanation for every answer.</p>
+<ul><li><b>118</b>questions</li><li><b>10</b>topics</li><li><b>3</b>quiz modes</li></ul></div>
+<div class="btns"><a class="btn fill" href="soil-quiz.html">Start the Quiz <span>→</span></a></div></div></div></section>
+
+<section id="journey"><div class="wrap">
+<h2>The Path Through the Ground</h2><p class="sub">Each step builds on the one before. Follow the path, or jump to any unit.</p>
+<ol class="path">
+<li class="rv"><b>Origin</b><span>Rock, weathering, clay minerals</span><a href="1-origin-of-soil.html">01 · Origin of soil</a></li>
+<li class="rv"><b>Phases</b><span>Solids, water, air</span><a href="2-weight-volume-relationships.html">02 · Weight–volume</a></li>
+<li class="rv"><b>Identity</b><span>Grain size, limits, labels</span><a href="3-particle-size-and-atterberg-limits.html">03 · Index properties</a><a href="4-soil-classification-uscs-aashto.html">04 · USCS &amp; AASHTO</a></li>
+<li class="rv"><b>Improvement</b><span>Making soil denser</span><a href="5-soil-compaction.html">05 · Compaction</a></li>
+<li class="rv"><b>Water</b><span>Flow, flow nets, piping</span><a href="6-permeability-and-seepage.html">06–07 · Seepage</a></li>
+<li class="rv"><b>Stress</b><span>Loads spreading down</span><a href="8-stresses-in-soil-mass.html">08 · Stresses</a></li>
+<li class="rv"><b>Settlement</b><span>How much, how fast</span><a href="9-compressibility-of-soil.html">09 · Compressibility</a><a href="10-consolidation-theory.html">10 · Consolidation</a></li>
+<li class="rv"><b>Strength</b><span>Failure and walls</span><a href="11-shear-strength-and-earth-pressure.html">11 · Shear &amp; earth pressure</a></li>
+</ol></div></section>
+
+<div class="stats"><div class="wrap">
+<div><b data-n="10">10</b>Academic Presentations</div>
+<div><b data-n="9">9</b>Calculator Tools with Full Working</div>
+<div><b data-n="118">118</b>Quiz Questions</div>
+<div><b data-n="28">28</b>Course Presentation Topics Mapped</div>
+</div></div>
+
+<section class="light" id="topics"><div class="wrap">
+<h2>Course Presentation Topics</h2><p class="sub">The 28 presentation topics of the course, each linked to the unit that covers it.</p>
+<ol class="topics" id="tlist"></ol></div></section>
+
+<section class="about" id="about"><div class="wrap">
+<h2>About This Academic Project</h2><br>
+<p>This digital laboratory brings together ten university-level presentations for the Soil Mechanics course, following the order of Professor Sree Kumar's units: the origin of soil, phase relationships, index properties, classification, compaction, permeability and seepage, stresses in the soil mass, compressibility, consolidation, and shear strength with lateral earth pressure.</p>
+<p>Every unit ends with an interactive lab: a soil-horizon explorer, a live phase diagram, an editable sieve analysis, a plasticity chart, a Proctor curve plotter, a permeameter and flow-net calculator, a Boussinesq stress explorer with pressure bulbs, Terzaghi's spring model and isochrones, a Mohr circle and a Rankine wall-pressure lab. The <a href="soil-calculator.html" style="color:var(--sand)">Soil Mechanics Calculator</a> solves nine kinds of problems step by step, from USCS and AASHTO classification to settlement time and wall thrust.</p>
+</div></section>
+
+<section id="credits"><div class="wrap panel">
+<h2>Academic Credits</h2>
+<dl>
+<div><dt>Prepared by</dt><dd>Askarov Samandar<small>C204 Group Student</small></dd></div>
+<div><dt>Course</dt><dd>Soil Mechanics<small>Prepared as part of the Retake Course.</small></dd></div>
+<div><dt>Prepared for</dt><dd>Professor Sree Kumar<small>Ajou University in Tashkent</small></dd></div>
+</dl>
+<p>Prepared with academic respect and appreciation for Professor Sree Kumar.</p>
+</div></section>
+</main>
+
+<footer><strong>THE SOIL LAB</strong><br>An Academic Soil Mechanics Presentation Collection<br>Prepared by Askarov Samandar · C204 Group<br>Prepared for Professor Sree Kumar<br>Retake Course<br>© 2026 · Academic Project<br><a href="#top">Back to Top ↑</a></footer>
+
+<script>
+const $=s=>document.querySelectorAll(s),m=menu,b=burger;
+const L=[{"file": "1-origin-of-soil.html", "title": "Introduction & Origin of Soil", "unit": "Unit 1", "tag": "Foundations", "color": "#8A5A33", "desc": "What soil mechanics studies, how rock weathers into soil, soil horizons, the rock cycle, residual and transported soils, and the three key clay minerals."}, {"file": "2-weight-volume-relationships.html", "title": "Weight–Volume Relationships", "unit": "Unit 2", "tag": "Phase Relations", "color": "#B86B2E", "desc": "The three-phase soil model, void ratio, porosity, saturation, water content, the five unit weights and relative density, with a live phase-diagram lab."}, {"file": "3-particle-size-and-atterberg-limits.html", "title": "Particle Size Distribution & Atterberg Limits", "unit": "Unit 3", "tag": "Index Properties", "color": "#C99A3A", "desc": "Sieve and hydrometer analysis, the gradation curve, Cu and Cc, the four consistency states, LL, PL, SL and the plasticity indices, with a live sieve lab."}, {"file": "4-soil-classification-uscs-aashto.html", "title": "Soil Classification: USCS & AASHTO", "unit": "Unit 4", "tag": "Classification", "color": "#6E7F3A", "desc": "Particle-size systems, the Unified Soil Classification System with the plasticity chart, the AASHTO highway system and group index, and field identification."}, {"file": "5-soil-compaction.html", "title": "Soil Compaction Theory", "unit": "Unit 5", "tag": "Compaction", "color": "#9C5B3B", "desc": "Standard and modified Proctor tests, the compaction curve, optimum moisture content, the zero-air-voids line, field equipment and density control, with a Proctor lab."}, {"file": "6-permeability-and-seepage.html", "title": "Permeability & Seepage", "unit": "Units 6–7", "tag": "Water in Soil", "color": "#3F86A8", "desc": "Hydraulic head, Darcy's law, constant and falling head tests, stratified soils, flow nets, uplift pressure, exit gradient, piping and seepage control, with a permeameter lab."}, {"file": "8-stresses-in-soil-mass.html", "title": "Stresses in Soil Mass", "unit": "Unit 8", "tag": "Stress Distribution", "color": "#7A5C8C", "desc": "Geostatic and effective stress, Boussinesq and Westergaard solutions for a point load, pressure bulbs, loaded areas and the 2:1 method, with a live stress explorer."}, {"file": "9-compressibility-of-soil.html", "title": "Compressibility of Soil", "unit": "Unit 9", "tag": "Settlement", "color": "#5E6B7A", "desc": "Why soils compress, elastic versus consolidation settlement, initial, primary and secondary consolidation, the e–log σ′ curve, Cc, OCR and a settlement calculator."}, {"file": "10-consolidation-theory.html", "title": "Consolidation Theory", "unit": "Unit 10", "tag": "Time Rate", "color": "#40707A", "desc": "Terzaghi's one-dimensional consolidation theory, isochrones, the time factor, the oedometer test step by step, and finding cv by the root-time and log-time methods."}, {"file": "11-shear-strength-and-earth-pressure.html", "title": "Shear Strength & Lateral Earth Pressure", "unit": "Unit 11", "tag": "Strength & Walls", "color": "#8C3B3B", "desc": "Mohr–Coulomb failure, direct shear, triaxial and vane tests, Mohr circles, retaining walls and Rankine's active and passive pressures, with a wall-pressure lab."}];
+const IC=[
+'<path d="M15 70q17-8 35 0t35 0v15H15z" fill="#F2CD8E"/><path d="M30 70l12-30 10 14 8-20 14 36" fill="#fff" fill-opacity=".85"/><circle cx="72" cy="28" r="7" fill="#FFD27A"/>',
+'<rect x="32" y="14" width="36" height="18" fill="#fff"/><rect x="32" y="32" width="36" height="22" fill="#5DB4DB"/><rect x="32" y="54" width="36" height="32" fill="#F2CD8E"/><path d="M28 14v72M72 14v72" stroke="#fff" stroke-width="2"/>',
+'<path d="M14 80C35 78 40 40 60 30S80 20 88 18" fill="none" stroke="#fff" stroke-width="5"/><path d="M14 84h76M14 84V14" stroke="#F2CD8E" stroke-width="3"/>',
+'<path d="M14 86h72M14 86V14" stroke="#F2CD8E" stroke-width="3"/><path d="M28 86L86 30" stroke="#fff" stroke-width="4"/><text x="34" y="52" font-family="Space Grotesk" font-weight="700" font-size="16" fill="#fff">CL</text><text x="60" y="76" font-family="Space Grotesk" font-weight="700" font-size="16" fill="#F2CD8E">ML</text>',
+'<rect x="38" y="10" width="24" height="26" rx="3" fill="#fff"/><path d="M50 36v14" stroke="#fff" stroke-width="5"/><rect x="26" y="52" width="48" height="34" rx="3" fill="#F2CD8E"/><path d="M26 64h48M26 75h48" stroke="#9C5B3B" stroke-width="2"/>',
+'<rect x="12" y="48" width="76" height="38" fill="#F2CD8E"/><rect x="40" y="20" width="20" height="40" fill="#fff"/><path d="M20 66c10 10 20 12 30 12s20-2 30-12" fill="none" stroke="#5DB4DB" stroke-width="4"/><path d="M12 32h28" stroke="#5DB4DB" stroke-width="4"/>',
+'<path d="M50 8v20" stroke="#fff" stroke-width="5"/><path d="M43 22l7 10 7-10z" fill="#fff"/><ellipse cx="50" cy="55" rx="34" ry="34" fill="none" stroke="#F2CD8E" stroke-width="3"/><ellipse cx="50" cy="48" rx="20" ry="22" fill="none" stroke="#fff" stroke-width="3"/>',
+'<rect x="28" y="16" width="44" height="30" fill="#fff"/><path d="M14 52h72" stroke="#F2CD8E" stroke-width="4"/><path d="M14 60q36 8 72 0M14 70q36 12 72 0" stroke="#fff" stroke-width="3" fill="none"/><path d="M50 50v30" stroke="#F2CD8E" stroke-width="3" stroke-dasharray="4 3"/>',
+'<path d="M18 18h64M18 82h64" stroke="#5DB4DB" stroke-width="6"/><path d="M18 22C60 30 66 50 66 50S60 70 18 78" fill="none" stroke="#fff" stroke-width="4"/><path d="M18 30C42 36 46 50 46 50S42 64 18 70" fill="none" stroke="#F2CD8E" stroke-width="3"/>',
+'<path d="M14 82h74M14 82V14" stroke="#F2CD8E" stroke-width="3"/><path d="M14 64L88 26" stroke="#fff" stroke-width="4"/><path d="M30 82a22 22 0 0 1 44 0" fill="none" stroke="#5DB4DB" stroke-width="4"/>'];
+cards.innerHTML=L.map((d,k)=>`<article class="card rv" style="--c:${d.color}"><div class="pic" style="background:linear-gradient(135deg,${d.color},#1B140F)"><svg viewBox="0 0 100 100" aria-hidden="true">${IC[k]}</svg></div><div class="body"><span class="num">${d.unit}</span><small>${d.tag}</small><h3>${d.title}</h3><p>${d.desc}</p><a href="${d.file}">Explore Presentation <span>→</span></a></div></article>`).join('')+
+`<article class="card wide rv"><div class="pic" style="background:radial-gradient(circle at 30% 30%,#3E2D20,#1B140F)"><div class="tools" aria-hidden="true">${['e · n · S','USCS','AASHTO','LL · PL','Proctor','k','σz','Sc · t','Pa · σ₁'].map(x=>'<i>'+x+'</i>').join('')}</div></div><div class="body"><span class="num">🧮</span><small>Problem Solver</small><h3>The Soil Mechanics Calculator</h3><p>Nine tools with full step-by-step working: phase relations, USCS classification, AASHTO group index, Atterberg indices, field compaction control, permeability (constant head, falling head, layered soils), stresses under loads, consolidation settlement and time, and shear strength with Rankine wall thrust. Copy any solution for homework and lab reports.</p><a href="soil-calculator.html">Open the Calculator <span>→</span></a></div></article>`;
+const TP=[['Physical and Chemical Weathering Processes in Soil Formation',0],['The Rock Cycle and Origin of Residual vs. Transported Soils',0],['Clay Mineralogy: Structure and Behavior of Kaolinite and Illite',0],['Clay Mineralogy: Montmorillonite Swelling and Diffuse Double Layer',0],['Three-Phase Soil System and Phase Diagrams',1],['Void Ratio, Porosity, and Degree of Saturation Interrelationships',1],['Bulk, Dry, Saturated, and Submerged Unit Weight Calculations',1],['Relative Density of Cohesionless Soils and Practical Applications',1],['Sieve Analysis and Particle Size Distribution Curves',2],['Hydrometer Analysis for Fine-Grained Soils (Stokes’ Law)',2],['Atterberg Limits: Liquid Limit, Plastic Limit, and Shrinkage Limit',2],['Plasticity Index, Liquidity Index, and Consistency Behavior',2],['Unified Soil Classification System (USCS) for Coarse-Grained Soils',3],['Unified Soil Classification System (USCS) for Fine-Grained & Organic Soils',3],['AASHTO Soil Classification System and Group Index',3],['Comparison of USCS and AASHTO Systems in Civil Engineering',3],['Standard vs. Modified Proctor Compaction Tests and Curves',4],['Zero Air Voids Line and Factors Affecting Compaction',4],['Effect of Compaction on Soil Structure and Engineering Properties',4],['Field Compaction Equipment and In-Situ Density Control',4],['Hydraulic Head, Gradient, and Darcy’s Law Assumptions',5],['Constant Head and Falling Head Permeability Tests',5],['Equivalent Hydraulic Conductivity in Stratified Soils',5],['One-Dimensional Seepage Analysis and Field Permeability Methods',5],['Laplace’s Equation and Graphical Construction of Flow Nets',5],['Seepage Discharge and Uplift Pressure Under Hydraulic Structures',5],['Exit Gradient, Piping Phenomenon, and Seepage Control Measures',5],['Seepage Control Measures: Protective Filters, Cutoff Walls, and Relief Wells',5]];
+tlist.innerHTML=TP.map(t=>`<li><a href="${L[t[1]].file}">${t[0]}</a><em>${L[t[1]].unit}</em></li>`).join('');
+const shut=()=>{m.classList.remove('open');b.setAttribute('aria-expanded','false')};
+b.onclick=()=>b.setAttribute('aria-expanded',m.classList.toggle('open'));
+m.onclick=e=>{if(e.target.closest('a'))shut()};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('open')){shut();b.focus()}});
+const spy=()=>{bar.style.width=scrollY/(document.documentElement.scrollHeight-innerHeight)*100+'%';
+ let id='home';$('section[id]').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)id=s.id});
+ $('#menu a').forEach(a=>{const on=a.hash==='#'+id;a.classList.toggle('on',on);on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})};
+addEventListener('scroll',spy,{passive:true});spy();
+if('IntersectionObserver'in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;io.unobserve(t);
+  if(t.classList.contains('rv')){t.classList.add('in');setTimeout(()=>t.classList.remove('rv','in'),700)}
+  else if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const N=+t.dataset.n,st=Math.max(1,Math.round(N/25));let n=0;const i=setInterval(()=>{n=Math.min(N,n+st);t.textContent=n;if(n>=N)clearInterval(i)},50)}}));
+ $('.rv,[data-n]').forEach(x=>io.observe(x));
+}else $('.rv').forEach(x=>x.classList.remove('rv'));
+</script>
+</body>
+</html>

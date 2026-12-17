@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Permeability & Seepage – Soil Mechanics, Units 6–7 · The Soil Lab</title>
+<meta name="description" content="Interactive Soil Mechanics presentation: Permeability & Seepage.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B140F'/%3E%3Cpath d='M8 30q12-6 24 0t24 0v8H8z' fill='%23F2CD8E'/%3E%3Cpath d='M8 38q12-5 24 0t24 0v9H8z' fill='%23D9793B'/%3E%3Cpath d='M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z' fill='%236B3E22'/%3E%3Cpath d='M32 29V15' stroke='%239DC45F' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z' fill='%239DC45F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css"></head>
+<body>
+<div id="prog"></div><main id="deck">
+<section class="slide d" data-t="Title"><div class="in hero">
+<p class="kicker">Soil Mechanics · Units 6 &amp; 7 · Water in soil</p>
+<h1>Permeability &amp; Seepage</h1>
+<p class="sub">How water finds its way through the ground, and what it does on the way.</p>
+<p>Darcy's law, hydraulic conductivity, one- and two-dimensional flow, flow nets, uplift pressure and piping.<br><span class="cap">Водопроницаемость и фильтрация · Suv o'tkazuvchanlik va filtratsiya</span></p>
+<p><button class="btn" onclick="go(1)">Begin the unit →</button></p></div></section>
+
+<section class="slide l" data-t="Permeability"><div class="in"><span class="tag">Introduction</span><h2>What is permeability?</h2>
+<p class="lead">All soils are permeable. <b>Permeability</b> is the property of a soil that lets water (or any other liquid) flow through it: <b>the ease with which water flows</b> through the connected voids.</p>
+<div class="g"><div class="c wt"><h3>Seepage</h3><p>Quantity of water lost under dams and through embankments, cofferdams and canal banks.</p></div><div class="c"><h3>Stability</h3><p>Uplift under structures, piping, and slope failures caused by seepage forces.</p></div><div class="c ms"><h3>Settlement time</h3><p>Clay consolidates slowly because its permeability is very low (Unit 10).</p></div><div class="c"><h3>Construction</h3><p>Dewatering excavations, designing drains, wells and filters.</p></div></div></div></section>
+
+<section class="slide d" data-t="Head and gradient"><div class="in"><span class="tag">Hydraulics</span><h2>Hydraulic head and hydraulic gradient</h2>
+<div class="g2" style="align-items:center"><svg class="fig" viewBox="0 0 380 250" role="img" aria-label="Flow through a soil sample between two piezometers">
+<rect x="70" y="150" width="240" height="60" fill="#B86B2E" stroke="#1B140F"/><text x="190" y="185" text-anchor="middle" fill="#fff" font-size="13">soil sample, length L</text>
+<rect x="70" y="60" width="14" height="90" fill="#5DB4DB"/><rect x="296" y="110" width="14" height="40" fill="#5DB4DB"/><path d="M70 20v130M84 20v130M296 20v130M310 20v130" stroke="#F3E9DC"/>
+<path d="M50 60H100M280 110H330" stroke="#5DB4DB" stroke-width="2" stroke-dasharray="4 3"/><path d="M110 60V110" stroke="#F2CD8E" stroke-width="2"/><text x="118" y="90" fill="#F2CD8E" font-size="13">Δh</text>
+<path d="M120 230H260" stroke="#D9793B" stroke-width="2"/><path d="M250 224l10 6-10 6" fill="#D9793B"/><text x="190" y="246" text-anchor="middle" fill="#D9793B" font-size="12">flow</text><text x="40" y="55" fill="#F3E9DC" font-size="12">h₁</text><text x="336" y="106" fill="#F3E9DC" font-size="12">h₂</text></svg>
+<div><p><b>Total head</b> at a point = elevation head + pressure head (+ velocity head, negligible in soils):</p><span class="eq"><b>h = z + u / γw</b></span><p>Water always flows from <b>higher total head</b> to lower total head. The head lost per unit length of flow path is the <b>hydraulic gradient</b>:</p><span class="eq"><b>i = Δh / L</b></span></div></div></div></section>
+
+<section class="slide l" data-t="Darcy's law"><div class="in"><span class="tag">The law</span><h2>Darcy's law (1856)</h2>
+<p>Henry Darcy showed experimentally that for <b>laminar flow</b> in a homogeneous soil the flow velocity is proportional to the hydraulic gradient:</p>
+<span class="eq" style="font-size:1.25rem"><b>v = k · i</b> &nbsp;&nbsp;and&nbsp;&nbsp; <b>q = k · i · A</b></span>
+<div class="g"><div class="c"><h3>Symbols</h3><p>v = discharge (superficial) velocity · k = coefficient of permeability (hydraulic conductivity) · i = hydraulic gradient · A = total cross-section · q = flow rate.</p></div>
+<div class="c wt"><h3>Assumptions</h3><ul><li>Flow is laminar (Reynolds number &lt; 1)</li><li>Soil is saturated and homogeneous</li><li>Steady flow; water and soil incompressible</li><li>Continuity: flow in = flow out</li></ul></div>
+<div class="c ms"><h3>Units</h3><p>k has the units of velocity: m/s, cm/s or mm/s. 1 cm/s = 10 mm/s = 0.01 m/s.</p></div></div></div></section>
+
+<section class="slide d" data-t="Typical k values"><div class="in"><span class="tag">Reference</span><h2>Typical values of k</h2>
+<div class="tw"><table class="t"><tr><th>Soil type</th><th>k (mm/s)</th><th>Drainage</th></tr>
+<tr><td>Clean gravel</td><td>10¹ – 10²</td><td>Very good</td></tr><tr><td>Coarse and medium sands</td><td>10⁻² – 10¹</td><td>Good</td></tr><tr><td>Fine sands, loose silt</td><td>10⁻⁴ – 10⁻²</td><td>Fair</td></tr><tr><td>Dense silt, clayey silts</td><td>10⁻⁵ – 10⁻⁴</td><td>Poor</td></tr><tr><td>Silty clay, clay</td><td>10⁻⁸ – 10⁻⁵</td><td>Very poor</td></tr></table></div>
+<h3>Factors affecting permeability</h3><div class="g"><div class="c"><p><b>Grain size:</b> Hazen: k ≈ C · D₁₀² (k in cm/s, D₁₀ in cm, C ≈ 100).</p></div><div class="c"><p><b>Void ratio:</b> looser soil, larger pores, higher k.</p></div><div class="c wt"><p><b>Fluid:</b> k ∝ γw / η, so warmer water flows more easily.</p></div><div class="c ms"><p><b>Structure, saturation, entrapped air</b> and stratification.</p></div></div></div></section>
+
+<section class="slide l" data-t="Laboratory tests"><div class="in"><span class="tag">Measurement</span><h2>Constant-head and falling-head tests</h2>
+<div class="g2"><div class="c"><h3>Constant-head test: pervious soils</h3><p>Water flows through the sample under a <b>constant head h</b>; collect volume Q in time t. Permeameter mould: 100 mm diameter, 127.3 mm high, 1000 ml. Porous discs at least ten times more permeable than the soil; the sample must be fully saturated.</p><span class="eq"><b>k = Q · L / (A · h · t)</b></span></div>
+<div class="c wt"><h3>Falling (variable) head test: less pervious soils</h3><p>Water enters from a standpipe of area <b>a</b>; the head falls from h₁ to h₂ in time t.</p><span class="eq"><b>k = 2.303 · (a L / A t) · log₁₀(h₁ / h₂)</b></span></div></div>
+<h3>Other methods</h3><p><b>Field:</b> pumping-out tests (large area, overall k) and pumping-in tests (small area near the hole). <b>Indirect:</b> from particle size or specific surface, or from consolidation data: k = cv · mv · γw. <b>Capillarity-permeability test</b> for unsaturated soil.</p></div></section>
+
+<section class="slide d" data-t="Permeameter lab"><div class="in"><span class="tag">Interactive tool</span><h2>Permeameter lab</h2>
+<div class="chips" id="pm"></div><div class="panel" id="pin"></div><div id="pout"></div></div></section>
+
+<section class="slide l" data-t="Stratified soils"><div class="in"><span class="tag">Layered deposits</span><h2>Equivalent permeability of stratified soils</h2>
+<div class="g2"><div class="c"><h3>Flow parallel to the layers (horizontal)</h3><p>Same gradient in every layer; flows add up.</p><span class="eq"><b>k<sub>h</sub> = Σ(k<sub>i</sub> H<sub>i</sub>) / ΣH<sub>i</sub></b></span></div>
+<div class="c wt"><h3>Flow normal to the layers (vertical)</h3><p>Same flow through every layer; head losses add up.</p><span class="eq"><b>k<sub>v</sub> = ΣH<sub>i</sub> / Σ(H<sub>i</sub> / k<sub>i</sub>)</b></span></div></div>
+<p>k<sub>h</sub> is controlled by the <b>most</b> permeable layer, k<sub>v</sub> by the <b>least</b> permeable one, so always <b>k<sub>h</sub> &gt; k<sub>v</sub></b>.</p>
+<div class="c ms"><p><b>Example:</b> 2 m with k = 10⁻⁴ cm/s, 1 m with k = 10⁻⁶ cm/s, 3 m with k = 10⁻³ cm/s.</p><button class="btn" data-show>Show k<sub>h</sub> and k<sub>v</sub></button><div class="rev">k<sub>h</sub> = (2×10⁻⁴ + 1×10⁻⁶ + 3×10⁻³) / 6 = <b>5.34 × 10⁻⁴ cm/s</b> · k<sub>v</sub> = 6 / (20 000 + 1 000 000 + 3 000) = <b>5.87 × 10⁻⁶ cm/s</b>. One thin clay layer cuts vertical flow almost a hundred times.</div></div></div></section>
+
+<section class="slide d" data-t="Seepage velocity"><div class="in"><span class="tag">One-dimensional flow</span><h2>Seepage velocity and field methods</h2>
+<div class="g2"><div class="c wt"><h3>Seepage velocity</h3><p>Water can only move through the voids, so its average forward speed is higher than the discharge velocity:</p><span class="eq"><b>v<sub>s</sub> = v / n</b></span><p>Microscopically the path is winding (tortuous); v<sub>s</sub> is a macroscopic average.</p></div>
+<div class="c"><h3>Pumping-out test (unconfined aquifer)</h3><p>Pump at a steady rate q and read water levels h₁, h₂ in observation wells at r₁, r₂:</p><span class="eq"><b>k = q · ln(r₂ / r₁) / [π (h₂² − h₁²)]</b></span></div></div>
+<p class="q">The discharge velocity tells how much water flows; the seepage velocity tells how fast a pollutant travels.</p></div></section>
+
+<section class="slide l" data-t="Flow nets"><div class="in"><span class="tag">Two-dimensional flow</span><h2>Laplace's equation and flow nets</h2>
+<p>For steady 2D flow in a homogeneous, isotropic soil, continuity plus Darcy's law give <b>Laplace's equation</b>:</p>
+<span class="eq"><b>∂²h/∂x² + ∂²h/∂z² = 0</b></span>
+<div class="g2" style="align-items:center"><svg class="fig" viewBox="0 0 420 230" role="img" aria-label="Flow net under a dam with sheet pile">
+<rect x="0" y="70" width="420" height="160" fill="#E7D6BC"/><path d="M0 70H150M270 70H420" stroke="#8a6a46" stroke-width="2"/><rect x="0" y="30" width="150" height="40" fill="#5DB4DB88"/><rect x="270" y="58" width="150" height="12" fill="#5DB4DB88"/>
+<path d="M150 70V20H270V70z" fill="#9b938a" stroke="#1B140F"/><path d="M175 70v70" stroke="#1B140F" stroke-width="4"/>
+<g fill="none" stroke="#3F86A8" stroke-width="1.8"><path d="M120 70C130 120 160 160 175 160S230 120 300 70"/><path d="M80 70C95 150 150 190 175 190S260 160 340 70"/><path d="M40 70C55 185 140 220 175 220S300 200 385 70"/></g>
+<g fill="none" stroke="#A4501C" stroke-width="1.5" stroke-dasharray="5 3"><path d="M160 70C150 110 130 170 120 228"/><path d="M168 140C150 170 130 200 115 228"/><path d="M183 140C200 170 220 200 240 228"/><path d="M200 70C210 110 230 170 250 228"/><path d="M240 70C255 110 290 170 320 228"/></g>
+<text x="20" y="50" font-size="12" fill="#1B140F">H (upstream)</text><text x="300" y="52" font-size="11" fill="#1B140F">tailwater</text><text x="260" y="140" font-size="11" fill="#3F86A8">flow lines</text><text x="300" y="215" font-size="11" fill="#A4501C">equipotentials</text></svg>
+<div><ul><li><b>Flow lines</b>: paths of water particles.</li><li><b>Equipotential lines</b>: points of equal total head.</li><li>They cross at <b>right angles</b> and form curvilinear <b>squares</b>.</li><li>The same head is lost between neighbouring equipotentials.</li></ul>
+<span class="eq" style="font-size:1.1rem"><b>q = k · H · N<sub>f</sub> / N<sub>d</sub></b></span><p class="cap">N<sub>f</sub> = number of flow channels, N<sub>d</sub> = number of equipotential drops, H = total head loss. q per metre length of the structure.</p></div></div></div></section>
+
+<section class="slide d" data-t="Uplift pressure"><div class="in"><span class="tag">Hydraulic structures</span><h2>Seepage discharge and uplift pressure</h2>
+<p><b>Uplift pressure</b> is the upward water pressure on the base of a dam, weir or wall, caused by water seeping from the high upstream side to the low downstream side through the foundation.</p>
+<div class="g2"><div class="panel"><h3>Flow-net calculator</h3>
+<div class="ctl"><label>k (m/s)</label><input class="ins" id="fk" value="2e-6" style="width:110px"><span></span></div>
+<div class="ctl"><label for="fh">Head loss H (m)</label><input type="range" id="fh" min="1" max="20" value="8"><output id="ofh"></output></div>
+<div class="ctl"><label for="fnf">Flow channels N<sub>f</sub></label><input type="range" id="fnf" min="2" max="8" value="4"><output id="ofnf"></output></div>
+<div class="ctl"><label for="fnd">Potential drops N<sub>d</sub></label><input type="range" id="fnd" min="4" max="20" value="12"><output id="ofnd"></output></div>
+<div class="ctl"><label for="fj">Point on base after drop no.</label><input type="range" id="fj" min="0" max="12" value="5"><output id="ofj"></output></div>
+<div class="ctl"><label for="fz">Depth of base below tailwater (m)</label><input type="range" id="fz" min="0" max="5" step=".5" value="1"><output id="ofz"></output></div></div>
+<div id="fout"></div></div></div></section>
+
+<section class="slide l" data-t="Exit gradient & piping"><div class="in"><span class="tag">Failure</span><h2>Exit gradient and piping</h2>
+<p>Where seepage <b>leaves</b> the ground downstream, water flows upward. If the upward seepage force equals the buoyant weight of the soil, the effective stress becomes zero: the soil “boils” (<b>quick condition</b>).</p>
+<span class="eq" style="font-size:1.15rem"><b>i<sub>c</sub> = (Gs − 1) / (1 + e) = γ′ / γw ≈ 1</b></span>
+<div class="g"><div class="c"><h3>Exit gradient</h3><p>i<sub>e</sub> = Δh / l of the last flow-net square at the exit point.</p><span class="eq">FS = i<sub>c</sub> / i<sub>e</sub></span><p>Designers commonly require a factor of safety of 3–4 or more.</p></div>
+<div class="c wt"><h3>Piping</h3><p>Grains are washed out at the exit, the seepage path shortens, the gradient rises, and an eroded “pipe” grows backwards under the structure until it collapses.</p></div>
+<div class="c ms"><h3>Example</h3><p>Gs = 2.67, e = 0.67 → i<sub>c</sub> = 1.67/1.67 = <b>1.0</b>. With i<sub>e</sub> = 0.25, FS = <b>4.0</b>.</p></div></div></div></section>
+
+<section class="slide d" data-t="Seepage control"><div class="in"><span class="tag">Design</span><h2>Seepage control measures</h2>
+<div class="g"><div class="c"><h3>Lengthen the path</h3><p>Upstream impervious blanket; cutoff walls and sheet piles below the structure; grout curtains in rock.</p></div>
+<div class="c wt"><h3>Relieve the pressure</h3><p>Drainage blankets, toe drains and <b>relief wells</b> downstream collect water safely and reduce uplift.</p></div>
+<div class="c ms"><h3>Protective filters</h3><p>Graded layers that let water out but keep soil in (Terzaghi criteria):</p><span class="eq">D₁₅(filter) / D₈₅(soil) &lt; 4–5 &nbsp;(no piping)</span><span class="eq">D₁₅(filter) / D₁₅(soil) &gt; 4–5 &nbsp;(free drainage)</span></div></div></div></section>
+
+<section class="slide l" data-t="Homework"><div class="in"><span class="tag">Practice</span><h2>Homework assignment</h2>
+<div class="g"><div class="c"><h3>Problem 1</h3><p>Constant-head test: L = 15 cm, A = 80 cm², h = 40 cm, Q = 300 ml in 5 min. Find k.</p><button class="btn" data-show>Show answer</button><div class="rev">k = 300 × 15 / (80 × 40 × 300) = <b>4.69 × 10⁻³ cm/s</b> (medium sand)</div></div>
+<div class="c wt"><h3>Problem 2</h3><p>Flow net: k = 5 × 10⁻⁶ m/s, H = 10 m, N<sub>f</sub> = 4, N<sub>d</sub> = 16. Seepage per metre?</p><button class="btn" data-show>Show answer</button><div class="rev">q = 5 × 10⁻⁶ × 10 × 4/16 = <b>1.25 × 10⁻⁵ m³/s per m</b> ≈ 1.08 m³ per day per metre</div></div>
+<div class="c ms"><h3>Problem 3</h3><p>v = 2 × 10⁻⁴ m/s, n = 0.40. Seepage velocity?</p><button class="btn" data-show>Show answer</button><div class="rev">v<sub>s</sub> = 2 × 10⁻⁴ / 0.40 = <b>5 × 10⁻⁴ m/s</b></div></div></div></div></section>
+
+<section class="slide d" data-t="References"><div class="in"><h2>References and further reading</h2><ol class="ref">
+<li>Prof. Sree. <i>Soil Mechanics, Units 6 &amp; 7: Permeability, Seepage and Two-Dimensional Seepage</i>. Lecture slides, Ajou University in Tashkent.</li>
+<li>Darcy, H. (1856). <i>Les Fontaines publiques de la ville de Dijon</i>. Paris.</li>
+<li>Cedergren, H. R. <i>Seepage, Drainage and Flow Nets</i>. Wiley.</li>
+<li>IS 2720 (Part 17): Laboratory determination of permeability.</li></ol></div></section>
+
+<section class="slide l" data-t="Learning lab"><div class="in"><h2>Interactive learning lab</h2><div id="quiz"></div></div></section>
+</main>
+<div id="menu" role="menu"></div>
+<nav id="bar" aria-label="Presentation controls">
+<a href="index.html" title="Back to The Soil Lab">⛰ Soil Lab</a><button onclick="go(i-1)" aria-label="Previous slide">◀</button><span id="num">1 / 1</span><button onclick="go(i+1)" aria-label="Next slide">▶</button>
+<button onclick="menu.classList.toggle('open')">☰ Slides</button><button class="hide-s" onclick="fs()">⛶ Full</button>
+<button class="hide-s" onclick="snd=!snd;this.textContent='Sound '+(snd?'on':'off')">Sound off</button><a class="hide-s" href="soil-calculator.html">🧮 Calculator</a><span class="sp"></span>
+<button onclick="narr()">🔊 Narrate</button><span id="nar"><button onclick="speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()" aria-label="Pause or resume">⏯</button><button onclick="stopN()" aria-label="Stop">■</button>
+<select id="vs" aria-label="Voice"></select><input id="sp" type="range" min=".6" max="1.4" step=".1" value="1" aria-label="Speed"></span>
+<a href="8-stresses-in-soil-mass.html">Next unit →</a></nav>
+<script src="assets/deck.js"></script>
+<script>const KT=[[1e1,'clean gravel','very good'],[1e-2,'coarse to medium sand','good'],[1e-4,'fine sand or loose silt','fair'],[1e-5,'dense silt or clayey silt','poor'],[0,'silty clay or clay','very poor']];
+const kcls=kmm=>KT.find(t=>kmm>=t[0]);let pmode='c';
+const F={c:[['L','Sample length L (cm)',12.73],['D','Sample diameter (cm)',10],['h','Constant head h (cm)',50],['Q','Volume collected Q (ml)',150],['t','Time t (s)',300]],f:[['L','Sample length L (cm)',12.73],['D','Sample diameter (cm)',10],['d','Standpipe diameter (cm)',1],['h1','Initial head h₁ (cm)',100],['h2','Final head h₂ (cm)',60],['t','Time t (s)',1800]]};
+$('#pm').innerHTML='<button class="btn" data-m="c">Constant head</button><button class="btn" data-m="f">Falling head</button>';
+function pform(){[...$('#pm').children].forEach(b=>b.classList.toggle('on-b',b.dataset.m==pmode));$('#pin').innerHTML=F[pmode].map(f=>`<span style="display:inline-block;margin:4px 14px 4px 0">${f[1]}<br><input class="ins" data-p="${f[0]}" type="number" step="any" value="${f[2]}"></span>`).join('');document.querySelectorAll('[data-p]').forEach(x=>x.oninput=pcalc);pcalc()}
+$('#pm').onclick=e=>{const b=e.target.closest('[data-m]');if(b){pmode=b.dataset.m;pform();tick()}};
+function pcalc(){const v={};document.querySelectorAll('[data-p]').forEach(x=>v[x.dataset.p]=+x.value);const A=Math.PI*v.D*v.D/4;let k,st;
+if(pmode=='c'){k=v.Q*v.L/(A*v.h*v.t);st=`A = π × ${v.D}² / 4 = ${fx(A,2)} cm²<br>k = Q·L / (A·h·t) = ${v.Q} × ${v.L} / (${fx(A,2)} × ${v.h} × ${v.t})`}
+else{const a=Math.PI*v.d*v.d/4;k=2.303*a*v.L/(A*v.t)*Math.log10(v.h1/v.h2);st=`a = ${fx(a,4)} cm², A = ${fx(A,2)} cm²<br>k = 2.303 × ${fx(a,4)} × ${v.L} / (${fx(A,2)} × ${v.t}) × log(${v.h1}/${v.h2})`}
+const c=kcls(k*10);$('#pout').innerHTML=`<p>${st}</p><div class="res"><div><small>k</small><b>${k.toExponential(2)} cm/s</b></div><div><small>k</small><b>${(k*10).toExponential(2)} mm/s</b></div><div><small>k</small><b>${(k/100).toExponential(2)} m/s</b></div></div><p>This value is typical of <b>${c[1]}</b>, with <b>${c[2]}</b> drainage.${pmode=='c'&&k*10<1e-4?' For such a low value, a falling-head test would be more accurate.':''}</p>`}
+pform();
+function fn(){const k=+$('#fk').value,H=+$('#fh').value,Nf=+$('#fnf').value,Nd=+$('#fnd').value;$('#fj').max=Nd;const j=Math.min(+$('#fj').value,Nd),z=+$('#fz').value;['fh','fnf','fnd','fj','fz'].forEach(x=>$('#o'+x).textContent=$('#'+x).value);
+const q=k*H*Nf/Nd,dh=H/Nd,hr=H-j*dh,u=9.81*(hr+z);
+$('#fout').innerHTML=`<div class="res"><div><small>Seepage per metre run</small><b>${q.toExponential(2)} m³/s</b></div><div><small>Per day per metre</small><b>${fx(q*86400,3)} m³</b></div><div><small>Head lost per drop Δh</small><b>${fx(dh,3)} m</b></div><div><small>Uplift at that point</small><b>${fx(u,1)} kPa</b></div></div>
+<p>After ${j} of ${Nd} drops, the remaining head above tailwater is ${fx(hr,2)} m. The pressure head at a base ${z} m below tailwater is ${fx(hr,2)} + ${z} = ${fx(hr+z,2)} m, so u = γw × ${fx(hr+z,2)} = <b>${fx(u,1)} kPa</b>.</p>
+<p class="cap">The more drops (longer seepage path), the smaller Δh and the safer the exit gradient.</p>`}
+['fk','fh','fnf','fnd','fj','fz'].forEach(x=>$('#'+x).oninput=fn);fn();
+quiz('#quiz',[['Darcy’s law states that…',['v = k·i','v = i/k','q = k/A','h = z·u'],0,'Velocity is proportional to hydraulic gradient.'],['The falling-head test is suited to…',['less pervious soils such as silts and clays','clean gravels','dry sands','rock'],0,'Small flows are measured by the falling standpipe.'],['For layered soil, which is true?',['kh > kv','kv > kh','kh = kv always','k does not depend on layering'],0,'The least permeable layer controls vertical flow.'],['Seepage velocity equals…',['v / n','v · n','v / e','k · n'],0,'Water moves only through the voids.'],['In a flow net, flow lines and equipotential lines meet at…',['right angles','45°','they never meet','60°'],0,'They are orthogonal and form squares.'],['The critical hydraulic gradient for most soils is about…',['1','0.1','10','0'],0,'ic = (Gs − 1)/(1 + e) ≈ 1.']]);
+</script>
+</body></html>

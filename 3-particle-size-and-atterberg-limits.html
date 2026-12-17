@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Particle Size Distribution & Atterberg Limits – Soil Mechanics, Unit 3 · The Soil Lab</title>
+<meta name="description" content="Interactive Soil Mechanics presentation: Particle Size Distribution & Atterberg Limits.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B140F'/%3E%3Cpath d='M8 30q12-6 24 0t24 0v8H8z' fill='%23F2CD8E'/%3E%3Cpath d='M8 38q12-5 24 0t24 0v9H8z' fill='%23D9793B'/%3E%3Cpath d='M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z' fill='%236B3E22'/%3E%3Cpath d='M32 29V15' stroke='%239DC45F' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z' fill='%239DC45F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css"></head>
+<body>
+<div id="prog"></div><main id="deck">
+<section class="slide d" data-t="Title"><div class="in hero">
+<p class="kicker">Soil Mechanics · Unit 3 · Index properties</p>
+<h1>Particle Size &amp; Atterberg Limits</h1>
+<p class="sub">How big are the grains, and how does the soil react to water?</p>
+<p>Sieve and hydrometer analysis, the gradation curve, and the consistency limits of fine-grained soils.<br><span class="cap">Гранулометрический состав и пределы Аттерберга · Granulometrik tarkib va Atterberg chegaralari</span></p>
+<p><button class="btn" onclick="go(1)">Begin the unit →</button></p></div></section>
+
+<section class="slide l" data-t="Particle size distribution"><div class="in"><span class="tag">Theory</span><h2>The particle size distribution curve</h2>
+<p>The <b>gradation curve</b> shows the distribution of particles of different sizes in a soil. It is obtained by <b>mechanical analysis</b>.</p>
+<div class="g2"><div class="c"><h3>Vertical axis: N (%)</h3><p>Cumulative <b>percentage finer</b> by weight: the percentage of particles smaller than a given size. Natural scale.</p></div>
+<div class="c wt"><h3>Horizontal axis: D (mm)</h3><p>Particle size on a <b>logarithmic scale</b>, so that coarse gravel and ultra-fine clay fit on one graph.</p></div></div>
+<div class="g2"><div class="c ms"><h3>Sieve analysis</h3><p>For coarse particles retained on the <b>75 µ</b> sieve. The soil is shaken through a stack of sieves.</p></div>
+<div class="c"><h3>Sedimentation (hydrometer) analysis</h3><p>For fines passing 75 µ, roughly <b>0.2 mm to 0.0002 mm</b>, using the settling speed of particles in water.</p></div></div></div></section>
+
+<section class="slide d" data-t="Sieve data sheet"><div class="in"><span class="tag">Observation sheet</span><h2>Sieve analysis: sample No. 1 (1000 g dry soil)</h2>
+<div class="tw"><table class="t" style="font-size:.86rem"><tr><th>IS sieve</th><th>D (mm)</th><th>Mass retained (g)</th><th>% retained</th><th>Cumulative % retained</th><th>% finer N</th></tr>
+<tr><td>19 mm</td><td>19</td><td>33</td><td>3.3</td><td>3.3</td><td>96.7</td></tr><tr><td>10 mm</td><td>10</td><td>49</td><td>4.9</td><td>8.2</td><td>91.8</td></tr><tr><td>4.75 mm</td><td>4.75</td><td>85</td><td>8.5</td><td>16.7</td><td>83.3</td></tr><tr><td>2 mm</td><td>2</td><td>140</td><td>14.0</td><td>30.7</td><td>69.3</td></tr><tr><td>1 mm</td><td>1</td><td>160</td><td>16.0</td><td>46.7</td><td>53.3</td></tr><tr><td>600 µ</td><td>0.600</td><td>142</td><td>14.2</td><td>60.9</td><td>39.1</td></tr><tr><td>425 µ</td><td>0.425</td><td>118</td><td>11.8</td><td>72.7</td><td>27.3</td></tr><tr><td>300 µ</td><td>0.300</td><td>82</td><td>8.2</td><td>80.9</td><td>19.1</td></tr><tr><td>212 µ</td><td>0.212</td><td>56</td><td>5.6</td><td>86.5</td><td>13.5</td></tr><tr><td>150 µ</td><td>0.150</td><td>35</td><td>3.5</td><td>90.0</td><td>10.0</td></tr><tr><td>75 µ</td><td>0.075</td><td>23</td><td>2.3</td><td>92.3</td><td>7.7</td></tr></table></div>
+<p class="cap">Mass retained on 4.75 mm = 167 g (gravel 16.7%) · mass passing 75 µ = 77 g (fines 7.7%).</p></div></section>
+
+<section class="slide l" data-t="Sieve lab"><div class="in"><span class="tag">Interactive tool</span><h2>Live sieve lab: edit the masses</h2>
+<p>Change any mass retained. The curve, D₁₀, D₃₀, D₆₀, Cu, Cc and the grading verdict update at once.</p>
+<div class="g2" style="align-items:start"><div class="tw"><table class="t" id="stab" style="font-size:.86rem"></table></div>
+<div><svg class="fig" id="gcv" viewBox="0 0 420 280" role="img" aria-label="Particle size distribution curve"></svg><div class="res" id="gres"></div><p id="gver"></p></div></div></div></section>
+
+<section class="slide d" data-t="Reading the curve"><div class="in"><span class="tag">Inference</span><h2>Reading the shape of the curve</h2>
+<div class="g2" style="align-items:center"><svg class="fig" viewBox="0 0 400 240" role="img" aria-label="Well graded, uniform and gap graded curves">
+<path d="M40 20v190h350" stroke="#B9A48D" fill="none"/><text x="215" y="232" fill="#B9A48D" font-size="11" text-anchor="middle">particle size (log scale) →</text><text x="14" y="115" fill="#B9A48D" font-size="11" transform="rotate(-90 14 115)" text-anchor="middle">% finer</text>
+<path d="M60 205C120 200 140 140 200 100S300 30 370 25" stroke="#D9793B" stroke-width="3" fill="none"/><text x="275" y="48" fill="#D9793B" font-size="12">well graded</text>
+<path d="M190 205C215 200 222 40 250 25" stroke="#5DB4DB" stroke-width="3" fill="none"/><text x="160" y="40" fill="#5DB4DB" font-size="12">uniform</text>
+<path d="M70 205C100 190 110 130 140 125L270 118C300 110 320 40 370 30" stroke="#9DC45F" stroke-width="3" fill="none" stroke-dasharray="1 0"/><text x="190" y="140" fill="#9DC45F" font-size="12">gap graded</text></svg>
+<ol><li>Curve high and to the <b>left</b>: fine-grained soil.</li><li>Curve to the <b>right</b>: coarse-grained soil.</li><li>Wide, gently sloping curve: <b>well graded</b> (many sizes).</li><li>Steep curve: <b>poorly / uniformly graded</b> (one size).</li><li>Flat portion: a size range is missing, <b>gap (skip) graded</b>.</li></ol></div></div></section>
+
+<section class="slide l" data-t="Cu and Cc"><div class="in"><span class="tag">Grading</span><h2>Coefficient of uniformity and curvature</h2>
+<div class="g2"><div class="c"><span class="eq" style="font-size:1.15rem"><b>Cu = D₆₀ / D₁₀</b></span><p>D₆₀: size at 60% finer. D₁₀: size at 10% finer, the <b>effective size</b>.</p><ul><li>Cu = 1: all grains the same size</li><li>Cu &lt; 4: poorly (uniformly) graded</li><li>Cu ≥ 4: well-graded <b>gravel</b> (if Cc OK)</li><li>Cu ≥ 6: well-graded <b>sand</b> (if Cc OK)</li></ul></div>
+<div class="c wt"><span class="eq" style="font-size:1.15rem"><b>Cc = D₃₀² / (D₁₀ · D₆₀)</b></span><p>Describes the shape of the curve between D₁₀ and D₆₀.</p><p>Well graded requires <b>1 ≤ Cc ≤ 3</b> as well as the Cu limit.</p></div></div>
+<h3>Sample No. 1</h3><p>From the data sheet (log interpolation): D₁₀ = 0.150 mm, D₃₀ ≈ 0.46 mm, D₆₀ ≈ 1.34 mm.</p><button class="btn" data-show>Show Cu, Cc and the verdict</button><div class="rev"><span class="eq">Cu = 1.34 / 0.150 = <b>8.9</b> ≥ 6 &nbsp;·&nbsp; Cc = 0.46² / (0.150 × 1.34) = <b>1.05</b>, between 1 and 3</span> Sand (75.6%) outweighs gravel (16.7%) and fines are 7.7%, so in USCS this is a <b>well-graded sand with fines: SW-SM or SW-SC</b> (Unit 4).</div></div></section>
+
+<section class="slide d" data-t="Hydrometer & Stokes"><div class="in"><span class="tag">Fine particles</span><h2>Hydrometer analysis and Stokes' law</h2>
+<p>Particles finer than 75 µ are too small for sieves. They are dispersed in water and allowed to settle. Larger particles fall faster.</p>
+<span class="eq" style="font-size:1.1rem"><b>v = (γs − γw) · D² / (18 η)</b> &nbsp;→&nbsp; <b>D = √(18 η v / (γs − γw))</b></span>
+<div class="g"><div class="c"><h3>Symbols</h3><p>v = terminal settling velocity, D = particle diameter, η = viscosity of water, γs, γw = unit weights of solids and water.</p></div>
+<div class="c wt"><h3>How the hydrometer helps</h3><p>The hydrometer reads the density of the suspension at a known depth and time, which gives the percentage of particles still in suspension (finer than D).</p></div>
+<div class="c ms"><h3>Assumptions</h3><p>Spherical particles, settling independently in still water; valid roughly from 0.2 mm down to 0.0002 mm. A dispersing agent (sodium hexametaphosphate) separates clay flocs.</p></div></div></div></section>
+
+<section class="slide l" data-t="Consistency states"><div class="in"><span class="tag">Atterberg limits</span><h2>The four states of consistency</h2>
+<p>Developed by Swedish chemist <b>Albert Atterberg</b> and standardised by <b>Arthur Casagrande</b>, the limits are the water contents at which a fine-grained soil changes state.</p>
+<div class="flow"><span>Solid</span><i>SL →</i><span>Semi-solid</span><i>PL →</i><span>Plastic</span><i>LL →</i><span>Liquid</span></div>
+<div class="g"><div class="c"><h3>Solid</h3><p>Very low water content; behaves like a hard block.</p></div><div class="c"><h3>Semi-solid</h3><p>Softens slightly but crumbles when moulded.</p></div><div class="c ms"><h3>Plastic</h3><p>Can be moulded and reshaped without cracking, like modelling clay.</p></div><div class="c wt"><h3>Liquid</h3><p>Loses shear strength and flows under its own weight.</p></div></div></div></section>
+
+<section class="slide d" data-t="LL, PL and SL"><div class="in"><span class="tag">Atterberg limits</span><h2>The three fundamental limits</h2>
+<div class="g"><div class="c wt"><h3>Liquid limit (LL)</h3><p>Minimum water content at which the soil flows like a liquid. In the <b>Casagrande cup</b>, it is the water content at which a standard groove closes over about 13 mm after <b>25 blows</b>. The cone penetrometer is an alternative.</p></div>
+<div class="c ms"><h3>Plastic limit (PL)</h3><p>Minimum water content at which the soil can be rolled into threads of <b>3 mm diameter</b> without crumbling. Boundary between semi-solid and plastic.</p></div>
+<div class="c"><h3>Shrinkage limit (SL)</h3><p>The water content below which further drying causes <b>no further decrease in volume</b>; air replaces water in the pores.</p></div></div>
+<h3>Liquid limit from the flow curve</h3><p>Plot water content against log(number of blows) for 4–5 trials; the LL is read at N = 25.</p><div class="panel" id="flow"></div></div></section>
+
+<section class="slide l" data-t="Plasticity indices"><div class="in"><span class="tag">Indices</span><h2>Plasticity, liquidity and consistency indices</h2>
+<div class="g"><div class="c"><h3>Plasticity index</h3><span class="eq"><b>PI = LL − PL</b></span><p>The range of water content over which the soil is plastic.</p><p>PI = 0 non-plastic · &lt; 7 low · 7–17 medium · &gt; 17 high plasticity</p></div>
+<div class="c wt"><h3>Liquidity index</h3><span class="eq"><b>LI = (w − PL) / PI</b></span><p>LI &lt; 0 hard / solid · 0–1 plastic · &gt; 1 liquid (quick, sensitive clay)</p></div>
+<div class="c ms"><h3>Consistency index</h3><span class="eq"><b>CI = (LL − w) / PI</b></span><p>CI = 1 at the plastic limit, 0 at the liquid limit. Note LI + CI = 1.</p></div></div>
+<div class="c"><h3>Activity (Skempton)</h3><p>A = PI / (% clay finer than 2 µ). A &lt; 0.75 inactive (kaolinite) · 0.75–1.25 normal (illite) · &gt; 1.25 active (montmorillonite).</p></div></div></section>
+
+<section class="slide d" data-t="Consistency lab"><div class="in"><span class="tag">Interactive tool</span><h2>Consistency lab</h2><p>Set the limits and the natural water content. Where does the soil sit?</p>
+<div class="ctl"><label for="ll">Liquid limit LL (%)</label><input type="range" id="ll" min="20" max="100" value="48"><output id="oll"></output></div>
+<div class="ctl"><label for="pl">Plastic limit PL (%)</label><input type="range" id="pl" min="10" max="60" value="22"><output id="opl"></output></div>
+<div class="ctl"><label for="wn">Natural water content w (%)</label><input type="range" id="wn" min="0" max="120" value="30"><output id="own"></output></div>
+<svg class="fig" id="cbar" viewBox="0 0 600 90" style="max-width:none"></svg><div class="res" id="cres"></div></div></section>
+
+<section class="slide l" data-t="Homework"><div class="in"><span class="tag">Practice</span><h2>Homework assignment</h2>
+<div class="g"><div class="c"><h3>Problem 1</h3><p>D₁₀ = 0.12 mm, D₃₀ = 0.30 mm, D₆₀ = 0.85 mm. Find Cu and Cc. Is a sand with these values well graded?</p><button class="btn" data-show>Show answer</button><div class="rev">Cu = 7.08 · Cc = 0.09 / 0.102 = <b>0.88</b>. Cc &lt; 1, so <b>poorly graded (SP)</b> despite Cu ≥ 6.</div></div>
+<div class="c wt"><h3>Problem 2</h3><p>LL = 45%, PL = 25%, w = 35%. Find PI, LI and CI and the state.</p><button class="btn" data-show>Show answer</button><div class="rev">PI = 20 · LI = 10/20 = <b>0.5</b> · CI = <b>0.5</b> → plastic state (medium-stiff clay).</div></div>
+<div class="c ms"><h3>Problem 3</h3><p>A clay has PI = 60% and 40% clay fraction. Find its activity.</p><button class="btn" data-show>Show answer</button><div class="rev">A = 60 / 40 = <b>1.5</b> → active clay, probably montmorillonite: expect swelling.</div></div></div></div></section>
+
+<section class="slide d" data-t="References"><div class="in"><h2>References and further reading</h2><ol class="ref">
+<li>Prof. Sree. <i>Soil Mechanics, Unit 3: Particle Size Distribution and Atterberg Limits Theory</i>. Lecture slides, Ajou University in Tashkent.</li>
+<li>IS 2720 (Part 4): Grain size analysis; IS 2720 (Part 5): Liquid and plastic limits. Bureau of Indian Standards.</li>
+<li>ASTM D6913 (sieve analysis), ASTM D7928 (hydrometer), ASTM D4318 (Atterberg limits).</li>
+<li>Arora, K. R. <i>Soil Mechanics and Foundation Engineering</i>. Standard Publishers, Delhi.</li></ol></div></section>
+
+<section class="slide l" data-t="Learning lab"><div class="in"><h2>Interactive learning lab</h2><div id="quiz"></div></div></section>
+</main>
+<div id="menu" role="menu"></div>
+<nav id="bar" aria-label="Presentation controls">
+<a href="index.html" title="Back to The Soil Lab">⛰ Soil Lab</a><button onclick="go(i-1)" aria-label="Previous slide">◀</button><span id="num">1 / 1</span><button onclick="go(i+1)" aria-label="Next slide">▶</button>
+<button onclick="menu.classList.toggle('open')">☰ Slides</button><button class="hide-s" onclick="fs()">⛶ Full</button>
+<button class="hide-s" onclick="snd=!snd;this.textContent='Sound '+(snd?'on':'off')">Sound off</button><a class="hide-s" href="soil-calculator.html">🧮 Calculator</a><span class="sp"></span>
+<button onclick="narr()">🔊 Narrate</button><span id="nar"><button onclick="speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()" aria-label="Pause or resume">⏯</button><button onclick="stopN()" aria-label="Stop">■</button>
+<select id="vs" aria-label="Voice"></select><input id="sp" type="range" min=".6" max="1.4" step=".1" value="1" aria-label="Speed"></span>
+<a href="4-soil-classification-uscs-aashto.html">Next unit →</a></nav>
+<script src="assets/deck.js"></script>
+<script>const SV=[19,10,4.75,2,1,.6,.425,.3,.212,.15,.075],M0=[33,49,85,140,160,142,118,82,56,35,23];
+const Dx=(D,N,p)=>{for(let k=0;k<D.length-1;k++){if(N[k]>=p&&N[k+1]<=p){if(N[k]==N[k+1])return D[k];const f=(p-N[k+1])/(N[k]-N[k+1]);return Math.pow(10,Math.log10(D[k+1])+f*(Math.log10(D[k])-Math.log10(D[k+1])))}}return NaN};
+$('#stab').innerHTML='<tr><th>Sieve (mm)</th><th>Retained (g)</th><th>% finer</th></tr>'+SV.map((d,k)=>`<tr><td>${d}</td><td><input class="ins" style="width:80px;padding:4px 6px" type="number" min="0" value="${M0[k]}" data-k="${k}"></td><td id="nf${k}"></td></tr>`).join('')+'<tr><td>Total</td><td><input class="ins" style="width:80px;padding:4px 6px" type="number" id="tot" value="1000"></td><td id="pan"></td></tr>';
+function gl(){const T=+$('#tot').value||1,m=[...document.querySelectorAll('#stab [data-k]')].map(x=>+x.value||0);let c=0;const N=m.map(v=>{c+=v;return Math.max(0,100-c/T*100)});N.forEach((v,k)=>$('#nf'+k).textContent=v.toFixed(1));$('#pan').textContent='pan '+Math.max(0,T-c).toFixed(0)+' g';
+const X=d=>40+(Math.log10(100)-Math.log10(d))/(Math.log10(100)-Math.log10(.01))*370,Y=p=>250-p*2.2;let s=`<rect x="40" y="30" width="370" height="220" fill="none" stroke="#bba"/>`;
+[100,10,1,.1,.01].forEach(d=>s+=`<line x1="${X(d)}" y1="30" x2="${X(d)}" y2="250" stroke="#d8c8b0"/><text x="${X(d)}" y="265" font-size="10" text-anchor="middle" fill="#7a6650">${d}</text>`);
+[0,20,40,60,80,100].forEach(p=>s+=`<line x1="40" y1="${Y(p)}" x2="410" y2="${Y(p)}" stroke="#e5d8c4"/><text x="34" y="${Y(p)+4}" font-size="10" text-anchor="end" fill="#7a6650">${p}</text>`);
+s+=`<text x="225" y="278" font-size="10" text-anchor="middle" fill="#7a6650">particle size D (mm, log scale)</text>`;
+const pts=SV.map((d,k)=>[X(d),Y(N[k])]);s+=`<polyline points="${pts.join(' ')}" fill="none" stroke="#D9793B" stroke-width="2.5"/>`+pts.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="3.2" fill="#A4501C"/>`).join('');
+const d10=Dx(SV,N,10),d30=Dx(SV,N,30),d60=Dx(SV,N,60);[[10,d10],[30,d30],[60,d60]].forEach(([p,d])=>{if(isFinite(d))s+=`<path d="M40 ${Y(p)}H${X(d)}V250" stroke="#5DB4DB" stroke-dasharray="4 3" fill="none"/>`});$('#gcv').innerHTML=s;
+const Cu=d60/d10,Cc=d30*d30/(d10*d60),F=N[10],G=100-N[2],Sd=100-G-F;
+$('#gres').innerHTML=[['D₁₀',fx(d10,3)+' mm'],['D₃₀',fx(d30,3)+' mm'],['D₆₀',fx(d60,3)+' mm'],['Cu',fx(Cu,2)],['Cc',fx(Cc,2)],['Gravel / sand / fines',G.toFixed(0)+' / '+Sd.toFixed(0)+' / '+F.toFixed(0)+' %']].map(r=>`<div><small>${r[0]}</small><b>${r[1]}</b></div>`).join('');
+const sand=Sd>=G,lim=sand?6:4,wg=Cu>=lim&&Cc>=1&&Cc<=3;$('#gver').innerHTML=isFinite(Cu)?`Coarse fraction is mainly <b>${sand?'sand':'gravel'}</b>: needs Cu ≥ ${lim} and 1 ≤ Cc ≤ 3 → <b>${wg?'well graded':'poorly graded'}</b>${F>=5?` (fines ${F.toFixed(1)}%: check plasticity for a dual or M/C symbol)`:''}.`:'D₁₀ cannot be read: more than 10% passes the 75 µ sieve, so use a hydrometer test.'}
+document.querySelectorAll('#stab input').forEach(x=>x.oninput=gl);gl();
+(()=>{const T=[[15,46.2],[21,44.1],[29,42.0],[38,40.5]];const xs=T.map(t=>Math.log10(t[0])),ys=T.map(t=>t[1]),n=T.length,mx=xs.reduce((a,b)=>a+b)/n,my=ys.reduce((a,b)=>a+b)/n;let sxy=0,sxx=0;xs.forEach((x,k)=>{sxy+=(x-mx)*(ys[k]-my);sxx+=(x-mx)**2});const b=sxy/sxx,a=my-b*mx,LL=a+b*Math.log10(25);
+$('#flow').innerHTML=`<table class="t"><tr><th>Blows N</th>${T.map(t=>'<td>'+t[0]+'</td>').join('')}</tr><tr><th>w (%)</th>${T.map(t=>'<td>'+t[1]+'</td>').join('')}</tr></table><button class="btn" data-show>Find the liquid limit</button><div class="rev">Best-fit line: w = ${a.toFixed(1)} − ${(-b).toFixed(1)}·log N. At N = 25: <b>LL = ${LL.toFixed(1)}%</b>. Flow index I<sub>f</sub> = ${(-b).toFixed(1)} (the slope per log cycle).</div>`})();
+function cs(){let LL=+$('#ll').value,PL=+$('#pl').value;if(PL>=LL){PL=LL-1;$('#pl').value=PL}const w=+$('#wn').value,PI=LL-PL,LI=(w-PL)/PI,CI=(LL-w)/PI;$('#oll').textContent=LL;$('#opl').textContent=PL;$('#own').textContent=w;
+const st=w<PL?(w<PL*.6?'solid / semi-solid (hard)':'semi-solid (stiff)'):w<=LL?'plastic':'liquid';const X=v=>20+v/120*560;
+$('#cbar').innerHTML=`<rect x="20" y="20" width="${X(PL)-20}" height="34" fill="#8A5A33"/><rect x="${X(PL)}" y="20" width="${X(LL)-X(PL)}" height="34" fill="#C99A3A"/><rect x="${X(LL)}" y="20" width="${580-X(LL)}" height="34" fill="#5DB4DB"/>
+<text x="${(20+X(PL))/2}" y="42" fill="#fff" font-size="12" text-anchor="middle">solid · semi-solid</text><text x="${(X(PL)+X(LL))/2}" y="42" fill="#1B140F" font-size="12" text-anchor="middle">plastic</text><text x="${(X(LL)+580)/2}" y="42" fill="#1B140F" font-size="12" text-anchor="middle">liquid</text>
+<text x="${X(PL)}" y="72" fill="#F2CD8E" font-size="11" text-anchor="middle">PL ${PL}</text><text x="${X(LL)}" y="72" fill="#F2CD8E" font-size="11" text-anchor="middle">LL ${LL}</text><path d="M${X(w)} 10v54" stroke="#F3E9DC" stroke-width="3"/><text x="${X(w)}" y="86" fill="#F3E9DC" font-size="12" text-anchor="middle">w = ${w}%</text>`;
+const pc=PI<7?'low':PI<=17?'medium':'high';$('#cres').innerHTML=[['PI',PI+'%',pc+' plasticity'],['LI',LI.toFixed(2),st],['CI',CI.toFixed(2),'consistency index']].map(r=>`<div><small>${r[2]}</small><b>${r[0]} = ${r[1]}</b></div>`).join('')}
+['ll','pl','wn'].forEach(k=>$('#'+k).oninput=cs);cs();
+quiz('#quiz',[['On the gradation curve, particle size is plotted on…',['a logarithmic scale','a natural scale','a polar scale','a time scale'],0,'A log scale fits sizes from boulders to clay.'],['D₁₀ is also called…',['the effective size','the mean size','the maximum size','the uniformity size'],0,'Hazen used D₁₀ as the effective size.'],['A sand is well graded if…',['Cu ≥ 6 and 1 ≤ Cc ≤ 3','Cu = 1','Cu < 4','Cc > 5'],0,'Both conditions are needed.'],['Hydrometer analysis is based on…',['Stokes’ law','Darcy’s law','Hooke’s law','Coulomb’s law'],0,'Settling velocity depends on D².'],['The plastic limit is the water content at which soil threads crumble at a diameter of…',['3 mm','13 mm','25 mm','0.075 mm'],0,'The standard thread is 3 mm.'],['If w > LL, the liquidity index is…',['greater than 1','between 0 and 1','negative','zero'],0,'LI = (w − PL)/PI exceeds 1 above the liquid limit.']]);
+</script>
+</body></html>

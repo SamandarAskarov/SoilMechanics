@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weight–Volume Relationships – Soil Mechanics, Unit 2 · The Soil Lab</title>
+<meta name="description" content="Interactive Soil Mechanics presentation: Weight–Volume Relationships.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B140F'/%3E%3Cpath d='M8 30q12-6 24 0t24 0v8H8z' fill='%23F2CD8E'/%3E%3Cpath d='M8 38q12-5 24 0t24 0v9H8z' fill='%23D9793B'/%3E%3Cpath d='M8 47q12-4 24 0t24 0v5a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z' fill='%236B3E22'/%3E%3Cpath d='M32 29V15' stroke='%239DC45F' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 20q-9-1-10-8 8 0 10 8zM32 17q8-1 10-8-8 0-10 8z' fill='%239DC45F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css"></head>
+<body>
+<div id="prog"></div><main id="deck">
+<section class="slide d" data-t="Title"><div class="in hero">
+<p class="kicker">Soil Mechanics · Unit 2 · Phase relations</p>
+<h1>Weight–Volume Relationships</h1>
+<p class="sub">Solids, water and air: the arithmetic behind every soil calculation.</p>
+<p>The phase diagram, the volumetric ratios, the five unit weights and relative density, with a live calculator.<br><span class="cap">Соотношения массы и объёма · Og'irlik va hajm munosabatlari</span></p>
+<p><button class="btn" onclick="go(1)">Begin the unit →</button></p></div></section>
+
+<section class="slide l" data-t="Why phase relations?"><div class="in"><span class="tag">Introduction</span><h2>Soil is a three-phase material</h2>
+<p class="lead">Soil is made of <b>solid mineral particles</b> with <b>voids</b> between them, filled with <b>water</b>, <b>air</b> or both.</p>
+<p>The relative proportions of solids, water and air directly control a soil's strength, compressibility and settlement. In real soil the three phases are randomly mixed, so engineers use an idealised <b>phase diagram</b> (block diagram) that separates them into layers.</p>
+<div class="g"><div class="c"><h3>General soil</h3><p>Three phases: solids + water + air.</p></div><div class="c ms"><h3>Dry soil</h3><p>Two phases: solids + air. Total mass = mass of solids.</p></div><div class="c wt"><h3>Saturated soil</h3><p>Two phases: solids + water. All voids are full of water.</p></div></div></div></section>
+
+<section class="slide d" data-t="Phase diagram"><div class="in"><span class="tag">The model</span><h2>Reading the phase diagram</h2>
+<div class="g2" style="align-items:center"><svg class="fig" viewBox="0 0 360 300" role="img" aria-label="Phase diagram with air, water and solids">
+<text x="60" y="16" fill="#F2CD8E" font-size="13" text-anchor="middle">VOLUMES</text><text x="300" y="16" fill="#F2CD8E" font-size="13" text-anchor="middle">MASSES</text>
+<rect x="120" y="30" width="120" height="60" fill="#E9E2D6" stroke="#1B140F"/><text x="180" y="65" text-anchor="middle" font-size="15" fill="#1B140F">Air</text>
+<rect x="120" y="90" width="120" height="70" fill="#5DB4DB" stroke="#1B140F"/><text x="180" y="130" text-anchor="middle" font-size="15" fill="#1B140F">Water</text>
+<rect x="120" y="160" width="120" height="120" fill="#B86B2E" stroke="#1B140F"/><text x="180" y="225" text-anchor="middle" font-size="15" fill="#fff">Solids</text>
+<g fill="#F3E9DC" font-size="13" font-family="JetBrains Mono,monospace"><text x="100" y="64" text-anchor="end">Va</text><text x="100" y="129" text-anchor="end">Vw</text><text x="100" y="224" text-anchor="end">Vs</text><text x="38" y="100" text-anchor="middle">Vv</text><text x="38" y="190" text-anchor="middle">V</text>
+<text x="260" y="64">Ma = 0</text><text x="260" y="129">Mw</text><text x="260" y="224">Ms</text><text x="330" y="190">M</text></g>
+<path d="M50 30v130M45 30h10M45 160h10M26 30v250M21 30h10M21 280h10M320 90v190M315 90h10M315 280h10" stroke="#D9793B" stroke-width="2"/></svg>
+<div><ul><li><b>Left side = volumes</b>: Va, Vw, Vs. Voids Vv = Va + Vw.</li><li><b>Right side = masses</b> (or weights): air has zero mass.</li><li>Total: V = Vv + Vs and M = Mw + Ms.</li></ul><p class="q">An artificial concept that makes the mathematics easy.</p></div></div></div></section>
+
+<section class="slide l" data-t="Void ratio & porosity"><div class="in"><span class="tag">Volumetric relations</span><h2>Void ratio and porosity</h2>
+<div class="g2"><div class="c"><h3>Void ratio, e</h3><span class="eq"><b>e = Vv / Vs</b></span><p>Expressed as a decimal (0.4, 0.65…). Usually smaller for coarse soils than for fine soils, and it <b>can exceed 1</b> (soft clays).</p></div>
+<div class="c wt"><h3>Porosity, n</h3><span class="eq"><b>n = Vv / V</b></span><p>Usually given in %, used as a ratio in equations. It can never exceed 100%. Also called <i>percentage voids</i>.</p></div></div>
+<h3>Inter-relationship</h3><p>Since 1/n = V/Vv = (Vv + Vs)/Vv = 1 + 1/e:</p><span class="eq"><b>e = n / (1 − n)</b> &nbsp;&nbsp;·&nbsp;&nbsp; <b>n = e / (1 + e)</b></span>
+<div class="c"><p><b>Try it:</b> n = 40% → e = 0.40 / 0.60 = <b>0.667</b>.</p></div></div></section>
+
+<section class="slide d" data-t="Saturation & air"><div class="in"><span class="tag">Volumetric relations</span><h2>Degree of saturation, air voids and air content</h2>
+<div class="g"><div class="c wt"><h3>Degree of saturation, S</h3><span class="eq"><b>S = Vw / Vv</b></span><p>0 for dry soil, 100% for fully saturated soil.</p></div>
+<div class="c"><h3>Percentage air voids, nₐ</h3><span class="eq"><b>nₐ = Va / V</b></span><p>Air volume as a fraction of the <b>total</b> volume.</p></div>
+<div class="c ms"><h3>Air content, a꜀</h3><span class="eq"><b>a꜀ = Va / Vv</b></span><p>Air volume as a fraction of the <b>voids</b>. Note that a꜀ = 1 − S.</p></div></div>
+<span class="eq">nₐ = n · a꜀ &nbsp;&nbsp;(both are zero when the soil is saturated)</span>
+<p class="cap">Some authors call Va/V the “air content”; here it is called percentage air voids.</p></div></section>
+
+<section class="slide l" data-t="Water content & Gs"><div class="in"><span class="tag">Mass relations</span><h2>Water content and specific gravity</h2>
+<div class="g2"><div class="c"><h3>Water (moisture) content, w</h3><span class="eq"><b>w = Mw / Ms</b></span><p>Mass of water divided by mass of <b>solids</b> (not total mass), so w can exceed 100% in very soft clays. Found by oven-drying at 105–110 °C.</p></div>
+<div class="c wt"><h3>Specific gravity of solids, Gs</h3><span class="eq"><b>Gs = ρs / ρw = Ms / (Vs · ρw)</b></span><p>Typical values: sand ≈ 2.65, silt ≈ 2.68, clay ≈ 2.70–2.80, organic soils lower.</p></div></div>
+<h3>The most useful equation in the unit</h3><span class="eq" style="font-size:1.25rem"><b>S · e = w · Gs</b></span><p>It links the volume side (S, e) to the mass side (w, Gs). For a saturated soil S = 1, so <b>e = w · Gs</b>.</p></div></section>
+
+<section class="slide d" data-t="Unit weights"><div class="in"><span class="tag">Volume–mass relations</span><h2>The five densities (unit weights)</h2>
+<div class="tw"><table class="t"><tr><th>Quantity</th><th>Definition</th><th>In terms of Gs, e, S</th></tr>
+<tr><td>Bulk (wet) unit weight γ</td><td>W / V</td><td class="f">(Gs + S·e)·γw / (1 + e)</td></tr>
+<tr><td>Dry unit weight γd</td><td>Ws / V</td><td class="f">Gs·γw / (1 + e) = γ / (1 + w)</td></tr>
+<tr><td>Saturated unit weight γsat</td><td>Wsat / V</td><td class="f">(Gs + e)·γw / (1 + e)</td></tr>
+<tr><td>Submerged (buoyant) γ′</td><td>Wsub / V</td><td class="f">γsat − γw = (Gs − 1)·γw / (1 + e)</td></tr>
+<tr><td>Unit weight of solids γs</td><td>Ws / Vs</td><td class="f">Gs·γw</td></tr></table></div>
+<p>Mass densities (ρ) follow the same formulas with ρw = 1 g/cm³ = 1 Mg/m³ = 1000 kg/m³. Unit weights use γw = 9.81 kN/m³.</p>
+<div class="c wt"><p><b>Archimedes:</b> below the water table each solid grain is pushed up by the water it displaces, so γ′ is roughly <b>half</b> of γsat.</p></div></div></section>
+
+<section class="slide l" data-t="Relative density"><div class="in"><span class="tag">Cohesionless soils</span><h2>Relative density (density index)</h2>
+<p>Void ratio alone does not tell how dense a <b>sand</b> is; it must be compared with its loosest and densest possible states.</p>
+<span class="eq" style="font-size:1.15rem"><b>Dr = (e<sub>max</sub> − e) / (e<sub>max</sub> − e<sub>min</sub>) × 100%</b></span>
+<div class="g2"><div><table class="t"><tr><th>Dr (%)</th><th>Denseness</th></tr><tr><td>0 – 15</td><td>Very loose</td></tr><tr><td>15 – 35</td><td>Loose</td></tr><tr><td>35 – 65</td><td>Medium dense</td></tr><tr><td>65 – 85</td><td>Dense</td></tr><tr><td>85 – 100</td><td>Very dense</td></tr></table></div>
+<div class="c ms"><h3>Why it matters</h3><p>Loose saturated sands can liquefy in earthquakes and settle under vibration. Specifications for fills often demand Dr ≥ 70%.</p><p>Quick check: e<sub>max</sub> = 0.90, e<sub>min</sub> = 0.45, e = 0.60 → Dr = 0.30 / 0.45 = <b>66.7%</b>, dense.</p></div></div></div></section>
+
+<section class="slide d" data-t="Phase diagram lab"><div class="in"><span class="tag">Interactive tool</span><h2>Live phase-diagram lab</h2>
+<div class="g2" style="align-items:start"><div>
+<div class="ctl"><label for="gs">Specific gravity Gs</label><input type="range" id="gs" min="2.4" max="2.9" step=".01" value="2.70"><output id="ogs"></output></div>
+<div class="ctl"><label for="ee">Void ratio e</label><input type="range" id="ee" min=".2" max="1.6" step=".01" value=".70"><output id="oee"></output></div>
+<div class="ctl"><label for="ss">Saturation S (%)</label><input type="range" id="ss" min="0" max="100" step="1" value="60"><output id="oss"></output></div>
+<div class="res" id="pres"></div></div>
+<svg class="fig" id="pd" viewBox="0 0 320 300" style="max-width:340px" role="img" aria-label="Phase diagram drawn to scale"></svg></div>
+<p class="cap">The diagram is drawn to scale for Vs = 1. Unit weights use γw = 9.81 kN/m³.</p></div></section>
+
+<section class="slide l" data-t="Worked example"><div class="in"><span class="tag">Worked example</span><h2>A core sample from site</h2>
+<p>A soil sample has a volume of <b>1000 cm³</b> and a mass of <b>1850 g</b>. After oven-drying its mass is <b>1600 g</b>. Gs = <b>2.70</b>. Find w, ρ, ρd, e, n and S.</p>
+<div class="g"><div class="c"><p><b>Water content</b></p><button class="btn" data-show>Show</button><div class="rev">Mw = 1850 − 1600 = 250 g → w = 250 / 1600 = <b>15.6%</b></div></div>
+<div class="c"><p><b>Densities</b></p><button class="btn" data-show>Show</button><div class="rev">ρ = 1850 / 1000 = <b>1.85 g/cm³</b> · ρd = 1600 / 1000 = <b>1.60 g/cm³</b></div></div>
+<div class="c wt"><p><b>Void ratio and porosity</b></p><button class="btn" data-show>Show</button><div class="rev">e = Gs·ρw/ρd − 1 = 2.70/1.60 − 1 = <b>0.688</b> · n = e/(1+e) = <b>0.407</b></div></div>
+<div class="c ms"><p><b>Degree of saturation</b></p><button class="btn" data-show>Show</button><div class="rev">S = w·Gs/e = 0.156 × 2.70 / 0.688 = <b>61.4%</b></div></div></div></div></section>
+
+<section class="slide d" data-t="Homework"><div class="in"><span class="tag">Practice</span><h2>Homework assignment</h2>
+<div class="g"><div class="c"><h3>Problem 1</h3><p>A soil has e = 0.60. Find its porosity.</p><button class="btn" data-show>Show answer</button><div class="rev">n = 0.60 / 1.60 = <b>0.375 (37.5%)</b></div></div>
+<div class="c wt"><h3>Problem 2</h3><p>A saturated clay has w = 20% and Gs = 2.70. Find e.</p><button class="btn" data-show>Show answer</button><div class="rev">S·e = w·Gs → e = 0.20 × 2.70 = <b>0.54</b></div></div>
+<div class="c ms"><h3>Problem 3</h3><p>Gs = 2.65 and e = 0.65. Find γd, γsat and γ′.</p><button class="btn" data-show>Show answer</button><div class="rev">γd = 2.65 × 9.81 / 1.65 = <b>15.76 kN/m³</b> · γsat = 3.30 × 9.81 / 1.65 = <b>19.62 kN/m³</b> · γ′ = 19.62 − 9.81 = <b>9.81 kN/m³</b> (exactly half!)</div></div></div></div></section>
+
+<section class="slide l" data-t="References"><div class="in"><h2>References and further reading</h2><ol class="ref">
+<li>Prof. Sree. <i>Soil Mechanics, Unit 2: Weight–Volume Relationships</i>. Lecture slides, Ajou University in Tashkent.</li>
+<li>Arora, K. R. <i>Soil Mechanics and Foundation Engineering</i>. Standard Publishers, Delhi.</li>
+<li>Das, B. M., Sobhan, K. <i>Principles of Geotechnical Engineering</i>. Cengage.</li></ol></div></section>
+
+<section class="slide d" data-t="Learning lab"><div class="in"><h2>Interactive learning lab</h2><div id="quiz"></div></div></section>
+</main>
+<div id="menu" role="menu"></div>
+<nav id="bar" aria-label="Presentation controls">
+<a href="index.html" title="Back to The Soil Lab">⛰ Soil Lab</a><button onclick="go(i-1)" aria-label="Previous slide">◀</button><span id="num">1 / 1</span><button onclick="go(i+1)" aria-label="Next slide">▶</button>
+<button onclick="menu.classList.toggle('open')">☰ Slides</button><button class="hide-s" onclick="fs()">⛶ Full</button>
+<button class="hide-s" onclick="snd=!snd;this.textContent='Sound '+(snd?'on':'off')">Sound off</button><a class="hide-s" href="soil-calculator.html">🧮 Calculator</a><span class="sp"></span>
+<button onclick="narr()">🔊 Narrate</button><span id="nar"><button onclick="speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()" aria-label="Pause or resume">⏯</button><button onclick="stopN()" aria-label="Stop">■</button>
+<select id="vs" aria-label="Voice"></select><input id="sp" type="range" min=".6" max="1.4" step=".1" value="1" aria-label="Speed"></span>
+<a href="3-particle-size-and-atterberg-limits.html">Next unit →</a></nav>
+<script src="assets/deck.js"></script>
+<script>function ph(){const G=+$('#gs').value,e=+$('#ee').value,S=+$('#ss').value/100,gw=9.81;$('#ogs').textContent=G.toFixed(2);$('#oee').textContent=e.toFixed(2);$('#oss').textContent=Math.round(S*100)+'%';
+const n=e/(1+e),w=S*e/G,g=(G+S*e)*gw/(1+e),gd=G*gw/(1+e),gs=(G+e)*gw/(1+e),na=n*(1-S);
+$('#pres').innerHTML=[['n',fx(n*100,1)+'%','porosity'],['w',fx(w*100,1)+'%','water content'],['nₐ',fx(na*100,1)+'%','air voids'],['γ',fx(g,2),'bulk, kN/m³'],['γd',fx(gd,2),'dry, kN/m³'],['γsat',fx(gs,2),'saturated, kN/m³'],['γ′',fx(gs-gw,2),'submerged, kN/m³']].map(r=>`<div><small>${r[2]}</small><b>${r[0]} = ${r[1]}</b></div>`).join('');
+const H=260,tot=1+e,sc=H/tot,ys=20+H-sc,hv=e*sc,hw=S*hv,ha=hv-hw;let s='';
+const blk=(y,h,c,t,tc)=>h>0.5?`<rect x="110" y="${y}" width="110" height="${h}" fill="${c}" stroke="#1B140F"/>`+(h>16?`<text x="165" y="${y+h/2+5}" text-anchor="middle" font-size="13" fill="${tc}">${t}</text>`:''):'';
+s+=blk(20,ha,'#E9E2D6','Air','#1B140F')+blk(20+ha,hw,'#5DB4DB','Water','#1B140F')+blk(ys,sc,'#B86B2E','Solids','#fff');
+s+=`<g font-family="JetBrains Mono,monospace" font-size="12" fill="#F3E9DC"><text x="100" y="${20+hv/2+4}" text-anchor="end">Vv = ${e.toFixed(2)}</text><text x="100" y="${ys+sc/2+4}" text-anchor="end">Vs = 1</text>
+<text x="230" y="${20+ha+hw/2+4}">${hw>12?'Mw = '+(w*G).toFixed(2):''}</text><text x="230" y="${ys+sc/2+4}">Ms = ${G.toFixed(2)}</text></g>`;$('#pd').innerHTML=s}
+['gs','ee','ss'].forEach(k=>$('#'+k).oninput=ph);ph();
+quiz('#quiz',[['Void ratio is defined as…',['Vv / Vs','Vv / V','Vw / Vv','Ws / V'],0,'e compares voids with solids.'],['If n = 0.5, the void ratio e is…',['1.0','0.5','0.33','2.0'],0,'e = n/(1−n) = 0.5/0.5 = 1.'],['Water content w is the mass of water divided by…',['the mass of solids','the total mass','the volume of voids','the mass of air'],0,'w = Mw/Ms, so it can exceed 100%.'],['For a saturated soil, e equals…',['w·Gs','Gs/w','w/Gs','1 − w'],0,'S·e = w·Gs with S = 1.'],['The submerged unit weight is…',['γsat − γw','γd − γw','γ + γw','γsat / γw'],0,'Buoyancy removes γw.'],['A sand with Dr = 20% is…',['loose','very dense','dense','medium dense'],0,'15–35% is loose.']]);
+</script>
+</body></html>
